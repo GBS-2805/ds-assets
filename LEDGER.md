@@ -13,7 +13,7 @@ Every zuli pack claimed through the free/sample checkout on [zuli.gumroad.com](h
 - **6 Oversize Hoodies Mockups Kit 4K (free version)** - 411.1 MB - https://gumroad.com/d/a53e067022c346b23d0162071c070d19
 - **Dust Text Effects** - 204 MB (download link is in its receipt)
 
-## Claimed, size not yet checked ({len(unchecked)})
+## Claimed, size not yet checked (48)
 
 Any of these whose sample zip fits the pull route gets converted (WebP q90 for photo-like images, lossless for alpha graphics) and moved up into "In repo."
 analog-textures, chromtype, crtpixel, crttextures, cweub, dither, dithertone, emboss-effect, freesofttextures, glasstexture, halftonepack, halftonetxteffect, hoodiemockup, inkbleed, jpskp, mockups, modeledmockups, nokiacrt, npxfqh, oversizetshirtmockup, papertextuersv04, papertexturespack, papertexturesv3, photocopy, plastisol, polomockup, printscannedtex, printscannedv2, pscdmockup, shortsmockup, socialmediatemplatsv2, sreczg, stampsmockup, teemockup, tshirtmockup, wxuvx, y2kchrome, y2kstickers, freeclothingbrandstoolkit, holographiccolorg, papercutouteffect, papergrunge, scannedprintereffects, designeffectstoolkit, hoodiesmockup, halftoneeffect, logoelementsv3, 8tshirtmockups
