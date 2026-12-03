@@ -5,7 +5,8 @@
  "types": {
   "elements": 184,
   "textures": 24,
-  "overlays": 15
+  "overlays": 15,
+  "effects": 3
  },
  "files": [
   {
@@ -1991,37 +1992,62 @@
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "type": "effects",
+   "pack": "bitmap-effect",
+   "path": "effects/zuli/bitmap-effect/BitMap Demo.atn",
+   "bytes": 376
+  },
+  {
+   "brand": "zuli",
+   "type": "effects",
+   "pack": "bitmap-effect",
+   "path": "effects/zuli/bitmap-effect/EXAMPLE 1.webp",
+   "bytes": 1240290,
+   "w": 2135,
+   "h": 2673
+  },
+  {
+   "brand": "zuli",
+   "type": "effects",
+   "pack": "bitmap-effect",
+   "path": "effects/zuli/bitmap-effect/EXAMPLE 2.webp",
+   "bytes": 532052,
+   "w": 2135,
+   "h": 3203
+  },
+  {
+   "brand": "zuli",
+   "type": "effects",
    "pack": "plastisol-effects",
-   "path": "textures/zuli/plastisol-effects/Plastisol Effects Pack [FREE].atn",
+   "path": "effects/zuli/plastisol-effects/Plastisol Effects Pack [FREE].atn",
    "bytes": 19769
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "type": "effects",
    "pack": "plastisol-effects",
-   "path": "textures/zuli/plastisol-effects/Patterns Textures.pat",
+   "path": "effects/zuli/plastisol-effects/Patterns Textures.pat",
    "bytes": 23035861
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "type": "effects",
    "pack": "plastisol-effects",
-   "path": "textures/zuli/plastisol-effects/Plastisol Color Gradients.grd",
+   "path": "effects/zuli/plastisol-effects/Plastisol Color Gradients.grd",
    "bytes": 4595
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "type": "effects",
    "pack": "plastisol-effects",
-   "path": "textures/zuli/plastisol-effects/Help.pdf",
+   "path": "effects/zuli/plastisol-effects/Help.pdf",
    "bytes": 1590
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "type": "effects",
    "pack": "plastisol-effects",
-   "path": "textures/zuli/plastisol-effects/Guidelines.pdf",
+   "path": "effects/zuli/plastisol-effects/Guidelines.pdf",
    "bytes": 298186
   },
   {

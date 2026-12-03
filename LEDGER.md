@@ -1,52 +1,73 @@
-# ds-assets ledger
+# zuli pack ledger
 
-Claim-and-pipeline log for the free asset sweep (zuli Gumroad store + zuliassets.com freebies).
-Target repo: github.com/GBS-2805/ds-assets (branch main). Raw originals stay in the user's local zip archive; the repo holds processed webp + small tooling.
+Every zuli pack claimed through the free/sample checkout on [zuli.gumroad.com](https://zuli.gumroad.com), and where it lives. Claims are tied to the purchase email Gumroad has on file; every claimed pack stays downloadable from its gumroad.com/d link at any time.
 
-## zuliassets.com site orders (all $0.00, placed Dec 2, 2026, all Fulfilled)
+## In repo (3)
 
-| # | Pack | Order |
-|---|------|-------|
-| 1 | Free Analog Textures Pack | #12652 |
-| 2 | Sample Pack +10 Scanned-Printer Effects | #12653 |
-| 3 | Sample Pack 100 CRT Scanned Textures V.02 | #12654 |
-| 4 | Free Paper Textures Toolkit V.04 | #12655 |
-| 5 | CRTPixel Lite Version - Free +50 CRT Effects Plugin | #12656 |
-| 6 | Sample +8 Realistic Mockups Sets V.02 | #12659 |
-| 7 | Free Realistic 8 Mockups Oversize T-Shirts | #12660 |
-| 8 | Free Realistic 10 Mockups Oversize Hoodies | #12661 |
-| 9 | Free Realistic T-Shirts&Hoodies Mockups Sets | #12662 |
-| 10 | Free Oversized T-Shirt Mockup 5K (Customized) | #12663 |
-| 11 | Free Realistic Oversize T-Shirt Mockup | #12664 |
-| 12 | Free 10 Oversized T-Shirts Mockups + Bonus | #12665 |
-| 13 | Free Hoodies & T-Shirts Modeled Mockups | #12666 |
-| 14 | Free Plastisol Effects Pack | #12667 |
-| 15 | Free Version - Social Posts Pack Vol.01 | #12668 |
+- **Bitmap Effect (sample)** - `effects/zuli/bitmap-effect/` - Photoshop action + 2 example renders, WebP q90. Download page: https://gumroad.com/d/59e351a0deeb4725ab1fd50d3eb962e0
+- **Plastisol Effects Pack** - `effects/zuli/plastisol-effects/` - Photoshop tooling (action, 22 MB patterns, gradients), pushed as-shipped; zuliassets order #12667.
+- **CRT Scanned Textures V.02 (sample)** - `textures/zuli/crt-scanned-textures-v02/` - 5 PNG textures as WebP, 55.4 MB zip in, 13.4 MB out; zuliassets order #12654.
 
-## Download size scan (Dec 3, direct CDN reads, no browser needed)
+## Claimed, Gumroad-only (zip over the ~50 MB pull route) (4)
 
-| Pack | Zip size | Status |
-|------|----------|--------|
-| Plastisol Effects Pack | 8.5 MB | pushed (PS tooling, as-shipped) |
-| CRT Scanned Textures V.02 sample | 55.4 MB | pulled Dec 3, converted |
-| Scanned-Printer Effects sample | 94.8 MB | held (oversize) |
-| +8 Mockups Sets V.02 sample | 75.8 MB | held (oversize) |
-| Social Posts Vol.01 | 82.8 MB | held (oversize) |
-| R8 Oversize T-Shirts mockups | 138.0 MB | held (oversize) |
-| R10 Oversize Hoodies mockups | 115.9 MB | held (oversize) |
-| T-Shirts&Hoodies Mockups Sets | 240.6 MB | held (oversize) |
-| Oversize T-Shirt Mockup 5K | 183.7 MB | held (oversize) |
-| Oversize T-Shirt Mockup [FREE] | 165.9 MB | held (oversize) |
+- **Realistic Mirror Mockups Pack** - 117.4 MB - https://gumroad.com/d/4ad6739ce04f5d86375628486e06e9da
+- **200 Grainy Film Frames Textures V.02 (sample)** - 230.9 MB - https://gumroad.com/d/b742011080d82e04990ea4c57dcdfea2
+- **6 Oversize Hoodies Mockups Kit 4K (free version)** - 411.1 MB - https://gumroad.com/d/a53e067022c346b23d0162071c070d19
+- **Dust Text Effects** - 204 MB (download link is in its receipt)
 
-Download-only PDFs (Analog, Paper Toolkit, CRTPixel, 10 T-Shirts Bonus, Hoodies Modeled): guidelines, no images to convert; originals kept locally.
+## Claimed via Gumroad receipts, Dec 2-3 (14)
 
-## Gumroad lane (zuli.gumroad.com)
+Every one of these came through on the purchase inbox; downloads stay live on their gumroad.com/d receipt links.
 
-Claimed packs with receipts relayed Dec 2-3: y2k color gradients, glitch textures map, halftone map, plastisol effects, 130 abstract logo elements, 420 logo elements V.02, 200 futuristic Y2k vector shapes, +110 plastisol textures kit V.02, dust map, +70 Y2k shapes, black torn paper textures, +70 heatmap color gradients, 750+ color gradients pack, metal scratches brushes.
+- **+110 Plastisol Textures Kit V.02** - `plastisoltextures`
+- **Dust Map** - `dustmap`
+- **+70 Free Y2k Shapes Pack** - `y2kvector`
+- **130 Abstract Logo Elements** - `abstractlogoelements`
+- **420 Logo Elements V.02** - `logoelements`
+- **+120 Y2k Color Gradients Free** - `y2kcolorgradients`
+- **Black Torn Paper Textures** - `blacktornpaper`
+- **Free 200 Futuristic Y2k Vector Shapes** - `futuristicy2k`
+- **Halftone Map** - `halftonemap`
+- **Plastisol Effects Pack** - `plastisoleffects`
+- **+70 HeatMap Color Gradients Free** - `heatmap`
+- **750+ Color Gradients Pack** - `750colorgradients`
+- **Free Metal Scratches Brushes Pack** - `metalbrush`
+- **Glitch Textures Map** - `glitchtexmap`
 
-Full-pack downloads pending: sample zips pulled where small (y2kcolorgradients-sample in local archive). The 50 MB download cap that bound the browser lane does not bind direct downloads; big full packs are pulled only on the user's say-so.
+## Claimed, size not yet checked (48)
 
-## Open user decisions
+Any of these whose sample zip fits the pull route gets converted (WebP q90 for photo-like images, lossless for alpha graphics) and moved up into "In repo."
+analog-textures, chromtype, crtpixel, crttextures, cweub, dither, dithertone, emboss-effect, freesofttextures, glasstexture, halftonepack, halftonetxteffect, hoodiemockup, inkbleed, jpskp, mockups, modeledmockups, nokiacrt, npxfqh, oversizetshirtmockup, papertextuersv04, papertexturespack, papertexturesv3, photocopy, plastisol, polomockup, printscannedtex, printscannedv2, pscdmockup, shortsmockup, socialmediatemplatsv2, sreczg, stampsmockup, teemockup, tshirtmockup, wxuvx, y2kchrome, y2kstickers, freeclothingbrandstoolkit, holographiccolorg, papercutouteffect, papergrunge, scannedprintereffects, designeffectstoolkit, hoodiesmockup, halftoneeffect, logoelementsv3, 8tshirtmockups
 
-- Analog Textures: 3.7 GB Drive zip, download attempted then deleted. Pull whole or skip?
-- Big mockup packs: bulk is PSD files (GitHub rejects >100 MB files); convertible part is the JPG previews. Pull previews only?
+## Queued to claim (38)
+
+Checkout URLs for these live in the sweep's working queue file.
+
+plastic, egypt-textures, analogtexturesv2, fisheye-textures, canvastextures, zunk, printed-textures, y2kcollection, luter, lightningtextures, socialposts, pngstamps, glassdisplacement, grungetexteffect, shirtmockup, wixu, liquidmap, halftonev2, aurix, Ciux, 10tshirtsmockups, tshirtcustommockup, y2kpack, ovtshirtmockup, dusttexturespack, y2kcrt, halftone-typeface, crtpack, crtimgeffect, y2ktexturespack, filmtextures, freey2ktypeface, advhoodiemockup, postermockup, grmap, y2keffect, aley, plastictexmap
+
+
+## Not claimable at sweep time
+
+- Sold out at first pass: inkt, inkttypeface, hoodieapparelmockups, zubis
+- mockupssetsv2 (sample pack sold out, 0 left, skipped)
+
+## zuliassets.com site orders (Dec 2, 2026, all $0.00, all Fulfilled)
+
+#12652 Free Analog Textures Pack - #12653 Scanned-Printer Effects sample - #12654 CRT Scanned Textures V.02 sample - #12655 Paper Textures Toolkit V.04 - #12656 CRTPixel Lite plugin - #12659 +8 Mockups Sets V.02 sample - #12660 R8 Oversize T-Shirts - #12661 R10 Oversize Hoodies - #12662 T-Shirts&Hoodies Mockups Sets - #12663 Oversize T-Shirt Mockup 5K - #12664 Oversize T-Shirt Mockup FREE - #12665 10 Oversized T-Shirts + Bonus - #12666 Hoodies & T-Shirts Modeled - #12667 Plastisol Effects - #12668 Social Posts Vol.01.
+
+## zuliassets.com direct-download size scan (Dec 3, CDN content-length, no browser needed)
+
+| Pack | Zip | Status |
+|---|---|---|
+| Plastisol Effects | 8.5 MB | in repo |
+| CRT Scanned Textures V.02 sample | 55.4 MB | in repo |
+| +8 Mockups Sets V.02 sample | 75.8 MB | held |
+| Social Posts Vol.01 | 82.8 MB | held |
+| Scanned-Printer Effects sample | 94.8 MB | held |
+| R10 Oversize Hoodies | 115.9 MB | held |
+| R8 Oversize T-Shirts | 138.0 MB | held |
+| Oversize T-Shirt Mockup FREE | 165.9 MB | held |
+| Oversize T-Shirt Mockup 5K | 183.7 MB | held |
+| T-Shirts&Hoodies Mockups Sets | 240.6 MB | held |
+
+Held = over the 50 MB pull cap. The cap was a browser-download guard; direct CDN downloads no longer hit it, but the held mockup packs are PSD-heavy (GitHub rejects files over 100 MB), so pulling them is the user's call. Analog Textures 3.7 GB Drive zip also sits here, skip-or-pull still open.
