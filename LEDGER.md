@@ -175,3 +175,8 @@ Curl confirm-redirect recipe still works; the POST now needs the X-Requested-Wit
 SKIPPED over the 100 MB/file cap (single-file zips, noted not silently dropped): grungetexteffect Sample Pack zip 195.9 MB (d/8d6da5a75a3c9416ef8ceb53be59f527), tshirtcustommockup Sample Pack PSD 120.2 MB, advhoodiemockup Sample Pack PSD 115.9 MB.
 PULLED BUT RAR-LOCKED (RAR5 v6 method, unsupported by local tooling; d-links live on the receipts): liquidmap 208 MB rar (10 liquid psd, d/8be3cb9b8af0546ff7693f34f5f77046), lallemand heatmaps rar (Acid Design Gradients grd, d/2d668d90d36148ee4f0623cf345cc5e7, rar kept at sweep/heatmaps.rar).
 Manifest 491 -> 574 files.
+
+## Dec 3 07:47 UTC - leftover overnight zips processed (batch 2)
+- textures/zuli/paper-textures-v04 - Free Paper Textures V.04: 16 png across 5 subfolders (Corision Printer, Essential Rust, Light-Noise, Hard-Noise, Hard-Corision) -> webp, 473 MB down to ~95 MB
+- effects/zuli/crtpixel-lite-plugin - CRTPixel Lite Plugin V.1.0: .ccx plugin + Guidelines + License pdfs kept; 226.7 MB Tutorial.mp4 dropped
+- Deleted processed/dup zips from the workspace: crt-v02.zip (already in repo), plastisol.zip (byte-dup of plastisol-effects), y2kcolorgradients-sample.zip (dup), plus paper.zip and crtpixel.zip after conversion
