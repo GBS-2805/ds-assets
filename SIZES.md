@@ -140,3 +140,15 @@ textures/zuli/grainy-film-frames 123M (7 webp)
 - effects/zuli/metal-scratches-brushes - 1.5 MB - Metal Scratches Brushes, 1 abr
 | 52.1 | analogtexturesv2 | Free 100 Analog Textures Pack V.02 | Sample Pack | claimed+pulled Dec 3 |
 | 134.6 | egypt-textures | Free Egypt Scanned Textures Pack | Sample Pack | claimed+pulled Dec 3 |
+
+## Dec 3 07:45 UTC - overnight batch 1 (10 packs)
+- type/zuli/tunr - 2 MB - 8 files
+- type/zuli/y2k-typeface - 1 MB - 7 files
+- effects/zuli/gradient-map-500 - 1 MB - 1 files
+- textures/zuli/crt-textures-sample - 32 MB - 3 files
+- elements/zuli/vintage-stamps - 63 MB - 10 files
+- textures/zuli/glass-displacement - 117 MB - 5 files
+- textures/zuli/printed-paper-textures - 18 MB - 6 files
+- textures/lallemand/plaster-textures - 24 MB - 5 files
+- mockups/zuli/shirt-mockup - 1 MB - 1 files
+- mockups/zuli/a4-poster-mockup - 3 MB - 1 files
