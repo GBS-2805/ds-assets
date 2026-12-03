@@ -108,7 +108,7 @@ advhoodiemockup, chromtype, crtimgeffect, crtpack, dusttexturespack, filmtexture
 Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are duplicate claims of the same product.
 ## Repo footprint (manifest.json)
 
-Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 553 files, 1571.5 MB.
+Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 563 files, 1643.7 MB.
 
 | type/brand/pack | files | MB |
 |---|---|---|
@@ -133,8 +133,8 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | elements/zuli/y2k-vector-shapes | 2 | 1.1 |
 | mockups/zuli/a4-poster-mockup | 1 | 2.3 |
 | mockups/zuli/shirt-mockup | 1 | 0.9 |
-| overlays/design-syndrome/grain | 15 | 19.4 |
-| textures/design-syndrome/papercut | 12 | 65.8 |
+| overlays/design-syndrome/grain | 20 | 32.9 |
+| textures/design-syndrome/papercut | 17 | 124.5 |
 | textures/design-syndrome/street | 12 | 56.2 |
 | textures/lallemand/plaster-textures | 5 | 24.4 |
 | textures/zuli/analog-textures-v02-sample | 6 | 9.7 |
@@ -157,9 +157,9 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | type/zuli/wixu | 4 | 0.0 |
 | type/zuli/y2k-typeface | 7 | 0.4 |
 
-Total: 553 files, 1571.5 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
+Total: 563 files, 1643.7 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
 
-Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 165 PNG/JPG copies that duplicated a same-stem WebP were removed (352.9 MB), so each asset now ships once; the rows above are post-dedupe. Icons `png/12.webp` and `png/13.webp` were also swapped - each held the other's artwork - and are re-exported from their own SVG (4034x4034, 6102 bytes and 4252x4252, 7130 bytes, lossless).
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 677 PNG/JPG copies that duplicated a same-stem WebP were removed (280.8 MB). The ten lossless masters under `ORIGINALS/` were kept because their WebPs are q90/q95 derivatives rather than conversions (72.1 MB), so those pairs intentionally ship as master plus derivative.
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
