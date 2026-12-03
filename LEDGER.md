@@ -180,3 +180,9 @@ Manifest 491 -> 574 files.
 - textures/zuli/paper-textures-v04 - Free Paper Textures V.04: 16 png across 5 subfolders (Corision Printer, Essential Rust, Light-Noise, Hard-Noise, Hard-Corision) -> webp, 473 MB down to ~95 MB
 - effects/zuli/crtpixel-lite-plugin - CRTPixel Lite Plugin V.1.0: .ccx plugin + Guidelines + License pdfs kept; 226.7 MB Tutorial.mp4 dropped
 - Deleted processed/dup zips from the workspace: crt-v02.zip (already in repo), plastisol.zip (byte-dup of plastisol-effects), y2kcolorgradients-sample.zip (dup), plus paper.zip and crtpixel.zip after conversion
+
+
+## Dec 3 08:38 EST - pixelbuddha free-graphics sweep begins (new source brand pixelbuddha)
+- Y2K Icons Collection in: elements/pixelbuddha/y2k-icons-collection/ - 56 SVG + 56 PNG (as webp) + AI + EPS + Pixelbuddha Freebie License pdf, 11 MB. PSD skipped (duplicate of the AI/EPS layered source, not on-aesthetic need), Help/.url files dropped.
+- mockups-design sticker shelf VERDICT: all 7 packs are photo-mockup PSD scenes only, no icons or SVGs. Circle Sticker Mockup unpacked as evidence: 5 PSD 21-36 MB each + JPG previews. SKIPPED as blanks under the PSD rule.
+- pixelbuddha throttles free downloads: first pull succeeded, then make-link returned "Download limit reached" for ~13 rapid requests. Remaining on-aesthetic free items queued for spaced retry (~2 h): y2k-halftone-vector-elements 11524, bugs-dithering-bitmap 17, abstract-dithering-bitmap 168, cyber-y2k-modern-shapes 3648, transparent-tape-pieces 493, ransom-letters-collection 2872, eclectic-collage-elements 14205, holographic-sticker-pack 145, 3d-holographic-blob-shapes 216, neon-pink-cyberpunk-shapes 227, cyber-tribal-stars 10615, ink-roller-strokes 5923, brush-strokes-pack 3772.
