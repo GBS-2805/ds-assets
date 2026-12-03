@@ -142,3 +142,9 @@ NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conve
 - GitHub hard cap: any single file over 100 MB cannot enter the repo; such files get skipped and noted, not silently dropped.
 - Still excluded: crtpack's Gameboy mockup half (textures come in), lallemand's other six mockups (boxy tee, vintage hoodie, tank top, bucket hat, socks, 4K tee), ziehefzie's seven $14.90 fonts, pixelbuddha's $29 effect.
 - Phases: zuli 28 claim+pull at the 1:30 AM EST fire; then lallemand (6: the five textures + zine); then ziehefzie (23 free items on the shelf's first page: ApparelHangTag, ArtExhibition, ArtworkLabelMockup, CarnivalParade, CleaningServices, CoalMining, Cosmetics, ElectronicStoreCeiling, Gelurra, GravethornVol2, HoldingMemberCard, Microfiber, MugMockup, NursingHome, OilandGasCompany, PalmOil, PrintAdsMedia, RoundKeychain, RunningGearStore, SquarePillowMockup, SustainablePackaging, VerticalBannerAdvertising, WeddingInvitation).
+
+## Dec 3 visual gallery (01:17 EST)
+- User asked for full visuals of all 57 pull items, multiple previews per pack collaged into one image, plainest mockups pulled last.
+- Pull order now: zuli textures/effects/type (23) -> lallemand textures (5) -> ziehefzie (23) -> mockups LAST: tshirtcustommockup, advhoodiemockup, zine-mockup, shirtmockup, 10tshirtsmockups, postermockup (plainest last: A4 posters, plain tees at the very end).
+- Collages: _pull-gallery/<slug>.jpg (57 files, ~20 MB, TEMPORARY - delete after the sweep is fully in the repo). Commit f058413.
+- Visual gist (temporary, delete after sweep fully done): gist a6cb4c6845b915a142d69ca86ad23603, pinned render https://gist.githack.com/GBS-2805/a6cb4c6845b915a142d69ca86ad23603/raw/7ca9517be182fe8bdd564420def13cf6ff8222ca/pull-gallery.html
