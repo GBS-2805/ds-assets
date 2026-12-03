@@ -108,19 +108,58 @@ advhoodiemockup, chromtype, crtimgeffect, crtpack, dusttexturespack, filmtexture
 Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are duplicate claims of the same product.
 ## Repo footprint (manifest.json)
 
+Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 714 files, 1924.5 MB.
+
 | type/brand/pack | files | MB |
 |---|---|---|
+| effects/design-syndrome/gradient-map | 4 | 0.7 |
+| effects/zuli/750-color-gradients | 9 | 3.5 |
 | effects/zuli/bitmap-effect | 3 | 1.8 |
+| effects/zuli/crtpixel-lite-plugin | 3 | 5.0 |
+| effects/zuli/gradient-map-500 | 1 | 0.0 |
+| effects/zuli/heatmap-color-gradients | 2 | 0.0 |
+| effects/zuli/metal-scratches-brushes | 1 | 1.6 |
 | effects/zuli/plastisol-effects | 5 | 23.4 |
-| elements/design-syndrome/assembly | 72 | 6.3 |
+| effects/zuli/y2k-color-gradients | 1 | 0.0 |
+| elements/design-syndrome/assembly | 141 | 11.0 |
 | elements/design-syndrome/doodles | 37 | 73.8 |
-| elements/design-syndrome/necronomicon | 75 | 136.0 |
-| overlays/design-syndrome/grain | 15 | 19.4 |
-| textures/design-syndrome/papercut | 12 | 65.8 |
+| elements/design-syndrome/necronomicon | 145 | 214.5 |
+| elements/pixelbuddha/y2k-icons-collection | 115 | 11.1 |
+| elements/zuli/abstract-logo-elements | 2 | 0.8 |
+| elements/zuli/futuristic-y2k-shapes | 2 | 1.5 |
+| elements/zuli/logo-elements-v02 | 25 | 2.1 |
+| elements/zuli/vintage-stamps | 10 | 65.7 |
+| elements/zuli/y2k-collection-samples | 4 | 1.8 |
+| elements/zuli/y2k-vector-shapes | 2 | 1.1 |
+| mockups/zuli/a4-poster-mockup | 1 | 2.3 |
+| mockups/zuli/shirt-mockup | 1 | 0.9 |
+| overlays/design-syndrome/grain | 28 | 117.7 |
+| textures/design-syndrome/papercut | 23 | 236.2 |
 | textures/design-syndrome/street | 12 | 56.2 |
+| textures/lallemand/plaster-textures | 5 | 24.4 |
+| textures/zuli/analog-textures-v02-sample | 6 | 9.7 |
+| textures/zuli/black-torn-paper | 5 | 9.7 |
 | textures/zuli/crt-scanned-textures-v02 | 5 | 12.6 |
+| textures/zuli/crt-textures-sample | 3 | 33.4 |
+| textures/zuli/dust-textures | 10 | 120.4 |
+| textures/zuli/egypt-textures-sample | 10 | 29.6 |
+| textures/zuli/glass-displacement | 5 | 122.6 |
+| textures/zuli/grainy-film-frames | 7 | 128.0 |
+| textures/zuli/halftone-textures-v02 | 6 | 68.3 |
+| textures/zuli/lightning-textures | 10 | 111.0 |
+| textures/zuli/paper-textures-v04 | 16 | 94.4 |
+| textures/zuli/plastic-textures-map | 10 | 302.1 |
+| textures/zuli/plastic-wrap | 5 | 3.3 |
+| textures/zuli/plastisol-textures-sample | 6 | 2.8 |
+| textures/zuli/printed-paper-textures | 6 | 17.8 |
+| type/zuli/luter | 3 | 0.0 |
+| type/zuli/tunr | 8 | 1.5 |
+| type/zuli/wixu | 4 | 0.0 |
+| type/zuli/y2k-typeface | 7 | 0.4 |
 
-Total: 236 files, 395.1 MB
+Total: 714 files, 1924.5 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
+
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above.
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
