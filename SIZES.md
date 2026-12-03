@@ -159,7 +159,7 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 
 Total: 563 files, 1643.7 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
 
-Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 677 PNG/JPG copies that duplicated a same-stem WebP were removed (280.8 MB). The ten lossless masters under `ORIGINALS/` were kept because their WebPs are q90/q95 derivatives rather than conversions (72.1 MB), so those pairs intentionally ship as master plus derivative.
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 155 PNG/JPG copies that duplicated a same-stem WebP were removed (280.8 MB). The ten lossless masters under `ORIGINALS/` were kept because their WebPs are q90/q95 derivatives rather than conversions (72.1 MB), so those pairs intentionally ship as master plus derivative.
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
