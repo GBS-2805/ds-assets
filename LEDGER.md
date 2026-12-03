@@ -148,3 +148,8 @@ NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conve
 - Pull order now: zuli textures/effects/type (23) -> lallemand textures (5) -> ziehefzie (23) -> mockups LAST: tshirtcustommockup, advhoodiemockup, zine-mockup, shirtmockup, 10tshirtsmockups, postermockup (plainest last: A4 posters, plain tees at the very end).
 - Collages: _pull-gallery/<slug>.jpg (57 files, ~20 MB, TEMPORARY - delete after the sweep is fully in the repo). Commit f058413.
 - Visual gist (temporary, delete after sweep fully done): gist a6cb4c6845b915a142d69ca86ad23603, pinned render https://gist.githack.com/GBS-2805/a6cb4c6845b915a142d69ca86ad23603/raw/7ca9517be182fe8bdd564420def13cf6ff8222ca/pull-gallery.html
+
+## Dec 3 pull-list change v2 (01:24 EST, user in chat)
+- User cut the ziehefzie section entirely: "29 down can go, not necessary" (gallery numbering: #29 ApparelHangTag through #51 WeddingInvitation). The 23 ziehefzie free packs are OUT of the pull. Do NOT claim or pull any ziehefzie pack.
+- New pull order (34 packs): textures, maps & type first (zuli 20 non-mockup non-effect + lallemand 5 textures), then effects second-to-last (grungetexteffect, crtimgeffect, y2keffect), then mockups LAST (tshirtcustommockup, advhoodiemockup, zine-mockup, shirtmockup, 10tshirtsmockups, postermockup). This supersedes the earlier "then ziehefzie phase (23 free)" phase line above.
+- Pull gallery gist updated to v2 (34 items, new order). Ziehefzie collages removed from _pull-gallery.
