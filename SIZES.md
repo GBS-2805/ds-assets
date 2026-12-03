@@ -138,3 +138,5 @@ textures/zuli/grainy-film-frames 123M (7 webp)
 - elements/zuli/futuristic-y2k-shapes - 1.4 MB - 200 Futuristic Y2k Vector Shapes sample, 1 ai + 1 png (webp larger, kept png)
 - effects/zuli/750-color-gradients - 3.4 MB - 750+ Color Gradients sample: 5 subpacks (Holographic/Y2k/Heatmap/Vintage/Recommended), 5 grd + 4 webp
 - effects/zuli/metal-scratches-brushes - 1.5 MB - Metal Scratches Brushes, 1 abr
+| 52.1 | analogtexturesv2 | Free 100 Analog Textures Pack V.02 | Sample Pack | claimed+pulled Dec 3 |
+| 134.6 | egypt-textures | Free Egypt Scanned Textures Pack | Sample Pack | claimed+pulled Dec 3 |

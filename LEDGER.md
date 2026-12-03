@@ -124,3 +124,10 @@ NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conve
 - PSD-ONLY packs, skipped under the user rule: dustmap (4 psd, 20.8 MB zip), halftonemap (15 psd, 46.9 MB), glitchtexmap (7 psd, 9.9 MB).
 - Claims of the queued 38: headless chromium is broken this run (missing system libs, no root to install), so claims slide to the next fire; the live browser session (b6dcdca7) is still open and usable as the claim route.
 - Commits: 2e08d84 (d-links ledger), ddecde3 (7 pulls + manifest 423->470 files + SIZES.md).
+
+## Dec 3 04:51 UTC fire — 3 new claims + 2 new pulls
+- Live-browser claims (session b6dcdca7, alias email): plastic-sample (d/ef6769ed71640041f07795f399c5c9c9), egypt-textures (d/160dba8143bdc322f772b373e2e99e1c, ZIP 134.6 MB), analogtexturesv2 (d/c8f16711146899a01bbf5cc5ab979e21, ZIP 52.1 MB). 3 of the queued 38 claimed this fire; remaining 28 queued for the 05:30 UTC continuation.
+- PULLED + PUSHED: Egypt Scanned Textures sample (10 png 2000x3000 -> webp q90, 28.9 MB in textures/zuli/egypt-textures-sample/) and Analog Textures V.02 sample (6 webp, 9.5 MB in textures/zuli/analog-textures-v02-sample/, includes READ ME as 05.webp).
+- SKIPPED as duplicate: plastic sample already in repo (textures/zuli/plastic-wrap/, committed 01:59 UTC at higher res 4267px; fresh claim zip is the same Free Plastic Wrap Textures Pack).
+- RECIPE NOTE: the confirm-redirect CSRF token now comes from the meta csrf-token tag on the /confirm page (data-page props no longer carry it); curl recipe verified again this run on all three tokens.
+- Manifest 475 -> 491 files.
