@@ -3,7 +3,7 @@
  "brands": {"design-syndrome":314,"lallemand":5,"pixelbuddha":115,"zuli":204},
  "entries": [
   {"path":"LEDGER.md","bytes":23638,"width":null,"height":null},
-  {"path":"README.md","bytes":2346,"width":null,"height":null},
+  {"path":"README.md","bytes":2500,"width":null,"height":null},
   {"path":"SIZES.md","bytes":12675,"width":null,"height":null},
   {"path":"convert.py","bytes":1259,"width":null,"height":null},
   {"path":"effects/design-syndrome/gradient-map/Design Syndrome Gradient Map Pack.grd","bytes":82009,"width":null,"height":null},
@@ -649,6 +649,6 @@
  "generated_from_commit": "848d5163bbf9a1d3c5512a7a09919577c44684fc",
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
- "totals": {"bytes":1734243681,"files":642},
+ "totals": {"bytes":1734243835,"files":642},
  "types": {"effects":29,"elements":413,"mockups":2,"overlays":28,"textures":144,"type":22}
 }
