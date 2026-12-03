@@ -2,8 +2,9 @@
 
 Every zuli pack claimed through the free/sample checkout on [zuli.gumroad.com](https://zuli.gumroad.com), and where it lives. Claims are tied to the purchase email Gumroad has on file; every claimed pack stays downloadable from its gumroad.com/d link at any time.
 
-## In repo (6)
+## In repo (7)
 
+- **Plastic Wrap Textures (sample)** - `textures/zuli/plastic-wrap/` - 5 textures as WebP (~620-670 KB each); pulled direct. Download page: https://gumroad.com/d/addeecb3f3f292668b4cab6961aa653c
 - **Bitmap Effect (sample)** - `effects/zuli/bitmap-effect/` - Photoshop action + 2 example renders, WebP q90. Download page: https://gumroad.com/d/59e351a0deeb4725ab1fd50d3eb962e0
 - **Plastisol Effects Pack** - `effects/zuli/plastisol-effects/` - Photoshop tooling (action, 22 MB patterns, gradients), pushed as-shipped; zuliassets order #12667.
 - **CRT Scanned Textures V.02 (sample)** - `textures/zuli/crt-scanned-textures-v02/` - 5 PNG textures as WebP, 55.4 MB zip in, 13.4 MB out; zuliassets order #12654.
@@ -77,3 +78,8 @@ Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable
 ## Dec 3 sweep (01:00 UTC fire)
 - Pulled via direct download: heatmap-color-gradients (grd + webp sample), y2k-vector-shapes (ai + webp), black-torn-paper (5 webp).
 - Remaining claimed packs still need their Gumroad download-page tokens; d-links recover from each purchase receipt turn. Browser-lane claims for aurix, luter, wixu, Ciux, aley, zunk, ovtshirtmockup still pending.
+
+## Dec 3 sweep (03:00 UTC fire)
+- Emboss Effect (designsyndrome receipt, Lite): peeked the zip through the direct route without pulling the pack: it is one 276 MB PSD plus an mp4 and a txt. Skipped under the PSD rule; the download page stays reachable via its receipt link (https://gumroad.com/d/545c30f11fc8a61e78f93acba08ff277, order kbImxbv9ra0mp3wOPEcLOQ==).
+- The 11 claimed packs' download links live only in their receipt emails on the purchase inbox, and links are not readable from that mailbox; there is no Gumroad account under the purchase email (login probe answered "an account does not exist with that email"), so /confirm cannot be reached from order ids (404). Recovery routes: re-claim each pack in the browser (a fresh $0 purchase captures a new download link at claim time) or create a Gumroad account on the purchase email, which is the user's call.
+- Browser lane jammed the whole run (shared session cap), so tonight's claims slide to the next fire.
