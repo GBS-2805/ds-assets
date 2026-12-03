@@ -159,3 +159,19 @@ NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conve
 - Pull priority REORDERED (supersedes the v2 order's sequencing; mockups still last): KITS & FUN FIRST - halftone-typeface (TUNR font), freey2ktypeface (+3 Y2K font), grungetexteffect, crtimgeffect, y2keffect, pngstamps, glassdisplacement, grmap, socialposts, y2kcollection, y2kpack, crtpack - then raw textures (zuli: fisheye-textures, canvastextures, printed-textures, lightningtextures, liquidmap, halftonev2, dusttexturespack, y2kcrt, y2ktexturespack, filmtextures, plastictexmap; lallemand: grunge-texture-pack, plaster-texture, watercolor-texture-pack, wood-texture, heatmaps) - then MOCKUPS LAST (tshirtcustommockup, advhoodiemockup, zine-mockup, shirtmockup, 10tshirtsmockups, postermockup; raw PSDs kept, 100 MB cap per file).
 - Claims: 28 zuli slugs + 6 lallemand, all $0, alias email. ZIEHEFZIE STAYS OUT (23 packs cut).
 - Working cadence: claim first (browser lane, d-link captured at claim time), pull via curl recipe as d-links land, convert png/jpg to webp, commit per batch. Schedule continuation fires until the list is done.
+
+## Dec 3 07:30-07:45 UTC fire - overnight claims pulled (batch 1, 83 new files)
+Curl confirm-redirect recipe still works; the POST now needs the X-Requested-With: XMLHttpRequest header (plain POST 404s). Confirm state rides the per-slug cookie jar.
+- type/zuli/tunr - TUN(R) Free Y2k Typeface, 10 otf/ttf (Regular/Light/Bold/Outline)
+- type/zuli/y2k-typeface - Y2K Typeface: Kilo, Roadam, Vanosky otf + licenses + read me
+- effects/zuli/gradient-map-500 - +500 Gradient Map sample, 1 grd
+- textures/zuli/crt-textures-sample - CRT Textures Pack sample, 3 jpg -> webp
+- elements/zuli/vintage-stamps - 200 Vintage Stamps PNG Pack sample, 10 png -> webp
+- textures/zuli/glass-displacement - 100 Glass Displacement Textures sample, 5 psd raw (24-25 MB each)
+- textures/zuli/printed-paper-textures - Printed Paper Textures Kit sample: Guidelines.pdf + 10 png -> webp; the .pat (117.4 MB) skipped over the 100 MB/file cap
+- textures/lallemand/plaster-textures - FREE Plaster Images Textures 4K, 10 jpg -> webp
+- mockups/zuli/shirt-mockup - preview webp only; Front Side.psd 105.9 MB over the 100 MB/file cap, skipped
+- mockups/zuli/a4-poster-mockup - preview webp only; Mockup.psd 125.4 MB over the cap, skipped
+SKIPPED over the 100 MB/file cap (single-file zips, noted not silently dropped): grungetexteffect Sample Pack zip 195.9 MB (d/8d6da5a75a3c9416ef8ceb53be59f527), tshirtcustommockup Sample Pack PSD 120.2 MB, advhoodiemockup Sample Pack PSD 115.9 MB.
+PULLED BUT RAR-LOCKED (RAR5 v6 method, unsupported by local tooling; d-links live on the receipts): liquidmap 208 MB rar (10 liquid psd, d/8be3cb9b8af0546ff7693f34f5f77046), lallemand heatmaps rar (Acid Design Gradients grd, d/2d668d90d36148ee4f0623cf345cc5e7, rar kept at sweep/heatmaps.rar).
+Manifest 491 -> 574 files.
