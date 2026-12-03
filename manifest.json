@@ -561,5 +561,5 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {"bytes":1571528354,"files":553},
- "types": {"LEDGER.md":1,"README.md":1,"SIZES.md":1,"convert.py":1,"effects":28,"elements":343,"mockups":2,"overlays":15,"textures":139,"type":22}
+ "types": {"effects":28,"elements":343,"mockups":2,"overlays":15,"textures":139,"type":22}
 }
