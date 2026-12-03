@@ -83,3 +83,9 @@ Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable
 - Emboss Effect (designsyndrome receipt, Lite): peeked the zip through the direct route without pulling the pack: it is one 276 MB PSD plus an mp4 and a txt. Skipped under the PSD rule; the download page stays reachable via its receipt link (https://gumroad.com/d/545c30f11fc8a61e78f93acba08ff277, order kbImxbv9ra0mp3wOPEcLOQ==).
 - The 11 claimed packs' download links live only in their receipt emails on the purchase inbox, and links are not readable from that mailbox; there is no Gumroad account under the purchase email (login probe answered "an account does not exist with that email"), so /confirm cannot be reached from order ids (404). Recovery routes: re-claim each pack in the browser (a fresh $0 purchase captures a new download link at claim time) or create a Gumroad account on the purchase email, which is the user's call.
 - Browser lane jammed the whole run (shared session cap), so tonight's claims slide to the next fire.
+
+
+## Design Syndrome stash recovery (Dec 3, 03:50 UTC)
+- Found in /workspace/ds-stash (Dec 1 working dir): the Gradient Map pack files (grd + cover + license) were pulled Dec 1 but never pushed. Pushed now into `effects/design-syndrome/gradient-map/` (cover converted to webp; the 49 MB tutorial mp4 dropped per size rule).
+- Doodles sample pack and Street Textures were already in the repo from Dec 1 (elements/design-syndrome/doodles, textures/design-syndrome/street); their PNGs in the repo are still unoptimized (136 MB) - converting is queued.
+- Street texture claim d-link recovered from the stash: https://gumroad.com/d/ddbe97c995ef12d4d6592eb4576229d0
