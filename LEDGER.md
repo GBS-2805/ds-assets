@@ -98,3 +98,14 @@ Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable
 - PULLED + PUSHED: Free 200 Grainy Film Frames Textures V.02 (sample), 242 MB zip -> 7 film-frame PNGs -> webp q90, 123 MB in textures/zuli/grainy-film-frames/, manifest files list updated. Download page: https://gumroad.com/d/b742011080d82e04990ea4c57dcdfea2
 - Held mockup packs (Realistic Mirror Mockups 117 MB, 6 Oversize Hoodies 411 MB) skipped without download: mockup packs are PSD-heavy per the user rule; Dust Text Effects (204 MB) still has no d-link on file. Their d-links stay live.
 - The 11 claimed packs without d-links stay blocked (receipt links unreadable from the screened mailbox; no account creation without the user's call).
+
+## Dec 3 04:14 UTC sweep — d-link mining COMPLETE for all 11 claimed packs
+All mined live off each product page ("You already own this product" → View content), session b6dcdca7:
+- halftonemap -> gumroad.com/d/0348af8e42c5274e8e6a054dcbcd0ee5
+- plastisoleffects -> gumroad.com/d/2ec9ef6fe520dd3b528ea10c326f975e
+- 750colorgradients -> gumroad.com/d/510819445f16cf8607c680f5a00435b0
+- metalbrush -> gumroad.com/d/bca0435c53878823ea34a78c15e5a115
+- glitchtexmap -> gumroad.com/d/47c3671ec117863e206e45d21d6b43be
+(previously on file: y2kcolorgradients d/61ea49f903c669de828b710e787a5e7d, plastisoltextures d/5e783761319fd3507d53fbf131d00a73, dustmap d/ab2443387f2f7c47698b83a381a28f92, abstractlogoelements d/732f64816fe92d53cd47bf54bc2fa81c, logoelements d/425d3566acbc5ebe09b7591cb5c8cdc8, futuristicy2k d/571e5aa24e8c1d57b156164797592c85)
+All claimed with the alias email -> confirm-redirect POST must use alfredglezespitia@fo.wajo.ai (gmail 302s back to /confirm, verified Dec 3 04:0x).
+NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conversion, manifest/LEDGER/SIZES updates.
