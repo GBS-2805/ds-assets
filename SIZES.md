@@ -108,7 +108,7 @@ advhoodiemockup, chromtype, crtimgeffect, crtpack, dusttexturespack, filmtexture
 Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are duplicate claims of the same product.
 ## Repo footprint (manifest.json)
 
-Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 714 files, 1924.5 MB.
+Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 714 files, 1924.4 MB.
 
 | type/brand/pack | files | MB |
 |---|---|---|
@@ -124,7 +124,7 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | elements/design-syndrome/assembly | 141 | 11.0 |
 | elements/design-syndrome/doodles | 37 | 73.8 |
 | elements/design-syndrome/necronomicon | 145 | 214.5 |
-| elements/pixelbuddha/y2k-icons-collection | 115 | 11.1 |
+| elements/pixelbuddha/y2k-icons-collection | 115 | 11.0 |
 | elements/zuli/abstract-logo-elements | 2 | 0.8 |
 | elements/zuli/futuristic-y2k-shapes | 2 | 1.5 |
 | elements/zuli/logo-elements-v02 | 25 | 2.1 |
@@ -157,9 +157,9 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | type/zuli/wixu | 4 | 0.0 |
 | type/zuli/y2k-typeface | 7 | 0.4 |
 
-Total: 714 files, 1924.5 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
+Total: 714 files, 1924.4 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
 
-Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above.
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. Icons `png/12.webp` and `png/13.webp` were also swapped - each held the other's artwork - and are re-exported from their own SVG (4034x4034, 6102 bytes and 4252x4252, 7130 bytes, lossless).
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
