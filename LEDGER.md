@@ -109,3 +109,18 @@ All mined live off each product page ("You already own this product" → View co
 (previously on file: y2kcolorgradients d/61ea49f903c669de828b710e787a5e7d, plastisoltextures d/5e783761319fd3507d53fbf131d00a73, dustmap d/ab2443387f2f7c47698b83a381a28f92, abstractlogoelements d/732f64816fe92d53cd47bf54bc2fa81c, logoelements d/425d3566acbc5ebe09b7591cb5c8cdc8, futuristicy2k d/571e5aa24e8c1d57b156164797592c85)
 All claimed with the alias email -> confirm-redirect POST must use alfredglezespitia@fo.wajo.ai (gmail 302s back to /confirm, verified Dec 3 04:0x).
 NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conversion, manifest/LEDGER/SIZES updates.
+
+## Dec 3 sweep (04:00 UTC fire)
+- d-link mining COMPLETE: all 11 claimed packs now have their gumroad.com/d tokens (glitchtexmap was the last: d/47c3671ec117863e206e45d21d6b43be, 4.8 (17 ratings), Premium $3.99+/Sample $0 = 7 maps).
+- Pulled via the confirmed curl recipe (confirm-redirect with the ALIAS email, cookies jar per slug) - 8 of 11 zips, 114 MB total:
+  - plastisoltextures 15.8 MB zip -> textures/zuli/plastisol-textures-sample (6 webp)
+  - y2kcolorgradients 1.6 KB -> effects/zuli/y2k-color-gradients (1 grd, "20 Y2k Color Gradients")
+  - abstractlogoelements 5.2 MB -> elements/zuli/logo-elements-v02 (25 webp, subfolders 1-5)
+  - logoelements 0.9 MB -> elements/zuli/abstract-logo-elements (1 webp + 1 jpg; the jpg is an Adobe-CMYK jpeg PIL can't open, kept raw)
+  - futuristicy2k 0.7 MB -> elements/zuli/futuristic-y2k-shapes (1 ai + 1 png; webp came out larger, png kept)
+  - 750colorgradients 8.9 MB -> effects/zuli/750-color-gradients (5 subpacks: Holographic/Y2k/Heatmap/Vintage/Recommended; 5 grd + 4 webp)
+  - metalbrush 0.6 MB -> effects/zuli/metal-scratches-brushes (1 abr)
+  - plastisoleffects: zip is byte-identical to what was already in effects/zuli/plastisol-effects - no new pull.
+- PSD-ONLY packs, skipped under the user rule: dustmap (4 psd, 20.8 MB zip), halftonemap (15 psd, 46.9 MB), glitchtexmap (7 psd, 9.9 MB).
+- Claims of the queued 38: headless chromium is broken this run (missing system libs, no root to install), so claims slide to the next fire; the live browser session (b6dcdca7) is still open and usable as the claim route.
+- Commits: 2e08d84 (d-links ledger), ddecde3 (7 pulls + manifest 423->470 files + SIZES.md).
