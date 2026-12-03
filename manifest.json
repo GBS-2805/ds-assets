@@ -1988,6 +1988,86 @@
    "bytes": 3410336,
    "w": 2500,
    "h": 3125
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "plastisol-effects",
+   "path": "textures/zuli/plastisol-effects/Plastisol Effects Pack [FREE].atn",
+   "bytes": 19769
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "plastisol-effects",
+   "path": "textures/zuli/plastisol-effects/Patterns Textures.pat",
+   "bytes": 23035861
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "plastisol-effects",
+   "path": "textures/zuli/plastisol-effects/Plastisol Color Gradients.grd",
+   "bytes": 4595
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "plastisol-effects",
+   "path": "textures/zuli/plastisol-effects/Help.pdf",
+   "bytes": 1590
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "plastisol-effects",
+   "path": "textures/zuli/plastisol-effects/Guidelines.pdf",
+   "bytes": 298186
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "crt-scanned-textures-v02",
+   "path": "textures/zuli/crt-scanned-textures-v02/01.webp",
+   "bytes": 2710014,
+   "w": 1856,
+   "h": 2464
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "crt-scanned-textures-v02",
+   "path": "textures/zuli/crt-scanned-textures-v02/02.webp",
+   "bytes": 2598024,
+   "w": 1856,
+   "h": 2464
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "crt-scanned-textures-v02",
+   "path": "textures/zuli/crt-scanned-textures-v02/03.webp",
+   "bytes": 2339730,
+   "w": 1856,
+   "h": 2464
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "crt-scanned-textures-v02",
+   "path": "textures/zuli/crt-scanned-textures-v02/04.webp",
+   "bytes": 2473740,
+   "w": 1856,
+   "h": 2464
+  },
+  {
+   "brand": "zuli",
+   "type": "textures",
+   "pack": "crt-scanned-textures-v02",
+   "path": "textures/zuli/crt-scanned-textures-v02/05.webp",
+   "bytes": 2445512,
+   "w": 1856,
+   "h": 2464
   }
  ]
 }
