@@ -131,3 +131,8 @@ NEXT: curl-recipe pulls for all 11, PSD-heavy packs skipped per rule, webp conve
 - SKIPPED as duplicate: plastic sample already in repo (textures/zuli/plastic-wrap/, committed 01:59 UTC at higher res 4267px; fresh claim zip is the same Free Plastic Wrap Textures Pack).
 - RECIPE NOTE: the confirm-redirect CSRF token now comes from the meta csrf-token tag on the /confirm page (data-page props no longer carry it); curl recipe verified again this run on all three tokens.
 - Manifest 475 -> 491 files.
+
+## Dec 3 sweep (05:30 UTC fire)
+- All 28 remaining queued slugs re-verified live at $0 on their product pages (sold_out false, price 0 on every one). No new sold-outs since the 04:00 rescan; halftone-typeface is still live despite the schedule note.
+- Claims did NOT run this fire: the shared browser lane was over its live-session cap for the entire run (6 open attempts spread over ~12 minutes, all refused). Known old sessions were already closed, so nothing on our side could free a slot. Claims slide to the 06:30 UTC continuation unchanged: 28 live slugs, alias email, d-link capture at claim time.
+- Ledger housekeeping: the "doodles + street PNG conversion queued" note is stale, those folders hold zero PNGs (all webp already in manifest). Nothing to convert.
