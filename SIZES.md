@@ -108,7 +108,7 @@ advhoodiemockup, chromtype, crtimgeffect, crtpack, dusttexturespack, filmtexture
 Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are duplicate claims of the same product.
 ## Repo footprint (manifest.json)
 
-Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 642 files, 1734.2 MB.
+Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 644 files, 1734.8 MB.
 
 | type/brand/pack | files | MB |
 |---|---|---|
@@ -123,7 +123,7 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | effects/zuli/y2k-color-gradients | 1 | 0.0 |
 | elements/design-syndrome/assembly | 141 | 11.0 |
 | elements/design-syndrome/doodles | 37 | 73.8 |
-| elements/design-syndrome/necronomicon | 75 | 136.0 |
+| elements/design-syndrome/necronomicon | 76 | 136.3 |
 | elements/pixelbuddha/y2k-icons-collection | 115 | 11.0 |
 | elements/zuli/abstract-logo-elements | 2 | 0.8 |
 | elements/zuli/futuristic-y2k-shapes | 2 | 1.5 |
@@ -134,7 +134,7 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | mockups/zuli/a4-poster-mockup | 1 | 2.3 |
 | mockups/zuli/shirt-mockup | 1 | 0.9 |
 | overlays/design-syndrome/grain | 28 | 117.7 |
-| textures/design-syndrome/papercut | 17 | 124.5 |
+| textures/design-syndrome/papercut | 18 | 124.8 |
 | textures/design-syndrome/street | 12 | 56.2 |
 | textures/lallemand/plaster-textures | 5 | 24.4 |
 | textures/zuli/analog-textures-v02-sample | 6 | 9.7 |
@@ -157,9 +157,11 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | type/zuli/wixu | 4 | 0.0 |
 | type/zuli/y2k-typeface | 7 | 0.4 |
 
-Total: 642 files, 1734.2 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
+Total: 644 files, 1734.8 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
 
-Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 155 PNG/JPG copies that duplicated a same-stem WebP were removed (280.8 MB); 79 were later restored byte-exact from `bc1248b` on request (69 assembly, 8 grain, 2 single-file covers), and the 76 in `necronomicon/` and `papercut/` stay deleted, so the net saving is 190.2 MB. The ten lossless masters under `ORIGINALS/` were kept because their WebPs are q90/q95 derivatives rather than conversions (72.1 MB), so those pairs intentionally ship as master plus derivative.
+Note: the two `DESIGN-SYNDROME..jpg` previews in `necronomicon/` and `papercut/` are the same image saved twice. Their WebP twins are lossy VP8 rather than identical — PSNR 39.8 dB and 40.0 dB, 0.57% and 0.48% of pixels off by more than 8/255 and none by more than 32/255 — so the JPGs are kept as the better master.
+
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 155 PNG/JPG copies that duplicated a same-stem WebP were removed (280.8 MB); 81 were later restored byte-exact from `bc1248b` on request (69 assembly, 8 grain, 2 covers, the two `DESIGN-SYNDROME..jpg` previews), and 74 stay deleted (69 necronomicon, 5 papercut), so the net saving is 189.6 MB. The ten lossless masters under `ORIGINALS/` were kept because their WebPs are q90/q95 derivatives rather than conversions (72.1 MB), so those pairs intentionally ship as master plus derivative.
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
