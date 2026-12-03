@@ -152,3 +152,5 @@ textures/zuli/grainy-film-frames 123M (7 webp)
 - textures/lallemand/plaster-textures - 24 MB - 5 files
 - mockups/zuli/shirt-mockup - 1 MB - 1 files
 - mockups/zuli/a4-poster-mockup - 3 MB - 1 files
+- textures/zuli/paper-textures-v04 - 91 MB - 16 files
+- effects/zuli/crtpixel-lite-plugin - 5 MB - 3 files
