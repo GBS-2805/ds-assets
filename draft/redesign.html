@@ -61,10 +61,10 @@ q.addEventListener('input',function(){
  cl.style.display='none';res.style.display='grid';
  res.innerHTML=hits.length?hits.map(function(p){return '<a class="pc" href="#p'+p.g+'"><img src="'+p.cov+'" alt="" loading="lazy"><div class="pb"><b>'+p.name+'</b><span>'+p.brand+' \u00b7 '+p.files+' files</span></div></a>'}).join(''):'<div style="grid-column:1/-1;color:var(--tx2);font-size:14px;padding:8px 4px">No packs match</div>';
 });
-</script><div id="board"><div class="note">Redesign draft &middot; three screens of the same page &middot; <a href="?embed=1#home">open the full app</a></div><div class="row"><div class="ph"><div class="fw" data-src="?embed=1#home"></div><div class="cap">01 &middot; Library</div></div><div class="ph"><div class="fw" data-src="?embed=1#c2"></div><div class="cap">02 &middot; Category</div></div><div class="ph"><div class="fw" data-src="?embed=1#p10"></div><div class="cap">03 &middot; Pack</div></div></div></div><script>
+</script><div id="board"><div class="note">Review board &middot; three screens of the same page &middot; <a href="?embed=1#home">open the full app</a></div><div class="row"><div class="ph"><div class="fw" data-src="?embed=1#home"></div><div class="cap">01 &middot; Library</div></div><div class="ph"><div class="fw" data-src="?embed=1#c2"></div><div class="cap">02 &middot; Category</div></div><div class="ph"><div class="fw" data-src="?embed=1#p10"></div><div class="cap">03 &middot; Pack</div></div></div></div><script>
 (function(){
 if(location.search.indexOf('embed')>=0)return;
-if(window.innerWidth<700)return;
+if(location.search.indexOf('board')<0)return;
 var b=document.getElementById('board');b.style.display='flex';
 document.body.style.overflow='hidden';
 [].forEach.call(document.querySelectorAll('.view'),function(v){v.style.display='none'});
