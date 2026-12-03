@@ -715,13 +715,17 @@
   "type/zuli/y2k-typeface/Y2K Typeface/Roadam/LICENSE.txt",
   "type/zuli/y2k-typeface/Y2K Typeface/Roadam/Roadam.otf",
   "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/LICENSE.txt",
-  "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf"
+  "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf",
+  "elements/zuli/y2k-collection-samples/shapes-sheet-1.ai",
+  "elements/zuli/y2k-collection-samples/shapes-sheet-1.webp",
+  "elements/zuli/y2k-collection-samples/shapes-sheet-2.ai",
+  "elements/zuli/y2k-collection-samples/shapes-sheet-2.webp"
  ],
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "types": {
   "effects": 29,
-  "elements": 364,
+  "elements": 368,
   "mockups": 2,
   "overlays": 28,
   "textures": 150,
