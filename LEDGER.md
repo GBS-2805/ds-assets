@@ -91,3 +91,10 @@ Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable
 - Street texture claim d-link recovered from the stash: https://gumroad.com/d/ddbe97c995ef12d4d6592eb4576229d0
 
 - Design Syndrome lane fully harvested: every remaining DS product is PAID (Vektor Pack $20, Lightning Storm Brush Pack $15, Vektor Graphs DLC $15, Futuristic Disk Case Mockup 4 $20, read live Dec 3 03:55 UTC). Nothing free left on designsyndrome.gumroad.com; the older "Lightning Storm + Vektor still available" note referred to paid products.
+
+## Dec 3 sweep (04:00 UTC fire)
+- Queue re-scanned live (all 38 slugs, sandbox page reads): 31 still live at $0, 7 confirmed sold out (aurix, luter, wixu, Ciux, aley, zunk, ovtshirtmockup). Queue is NOT exhausted; claims still need the browser lane (checkout bot check walls the sandbox browser, 4 attempts tonight).
+- CONFIRM-RECIPE FIX: the confirm-redirect email must match the email the purchase was claimed under. For packs claimed with alfredglezespitia@fo.wajo.ai, pass the alias; the gmail address bounces back to /confirm (email:null in the confirm props proves the miss). Verified live on the grainy pack: POST 302 -> download page, content_items parse.
+- PULLED + PUSHED: Free 200 Grainy Film Frames Textures V.02 (sample), 242 MB zip -> 7 film-frame PNGs -> webp q90, 123 MB in textures/zuli/grainy-film-frames/, manifest files list updated. Download page: https://gumroad.com/d/b742011080d82e04990ea4c57dcdfea2
+- Held mockup packs (Realistic Mirror Mockups 117 MB, 6 Oversize Hoodies 411 MB) skipped without download: mockup packs are PSD-heavy per the user rule; Dust Text Effects (204 MB) still has no d-link on file. Their d-links stay live.
+- The 11 claimed packs without d-links stay blocked (receipt links unreadable from the screened mailbox; no account creation without the user's call).
