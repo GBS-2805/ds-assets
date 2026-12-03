@@ -121,3 +121,10 @@ Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are du
 | textures/zuli/crt-scanned-textures-v02 | 5 | 12.6 |
 
 Total: 236 files, 395.1 MB
+
+## Dec 3 additions (01:00 UTC fire)
+| pack | files | note |
+|---|---|---|
+| effects/zuli/heatmap-color-gradients | 2 | grd + webp sample |
+| elements/zuli/y2k-vector-shapes | 2 | ai + webp |
+| textures/zuli/black-torn-paper | 5 | webp 1.9-2.1 MB each |

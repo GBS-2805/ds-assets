@@ -71,3 +71,7 @@ plastic, egypt-textures, analogtexturesv2, fisheye-textures, canvastextures, zun
 | T-Shirts&Hoodies Mockups Sets | 240.6 MB | held |
 
 Held = over the 50 MB pull cap. The cap was a browser-download guard; direct CDN downloads no longer hit it, but the held mockup packs are PSD-heavy (GitHub rejects files over 100 MB), so pulling them is the user's call. Analog Textures 3.7 GB Drive zip also sits here, skip-or-pull still open.
+
+## Dec 3 sweep (01:00 UTC fire)
+- Pulled via direct download: heatmap-color-gradients (grd + webp sample), y2k-vector-shapes (ai + webp), black-torn-paper (5 webp).
+- Remaining claimed packs still need their Gumroad download-page tokens; d-links recover from each purchase receipt turn. Browser-lane claims for aurix, luter, wixu, Ciux, aley, zunk, ovtshirtmockup still pending.

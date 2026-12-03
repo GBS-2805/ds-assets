@@ -1,2099 +1,2176 @@
 {
- "repo": "https://github.com/GBS-2805/ds-assets",
  "base": "https://raw.githubusercontent.com/GBS-2805/ds-assets/main",
- "layout": "type-first: <type>/<brand>/<pack>/<file>",
- "types": {
-  "elements": 184,
-  "textures": 24,
-  "overlays": 15,
-  "effects": 3
- },
  "files": [
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 141838,
+   "h": 2500,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/DESIGN-SYNDROME..webp",
-   "bytes": 141838,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1858,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/License Agreement.txt",
-   "bytes": 1858
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1167288,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/MASTER SHEET DESIGN SYNDROME ASSEMBLY.svg",
-   "bytes": 1167288
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9670,
+   "h": 785,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 1 Design syndrome Assembly .webp",
-   "bytes": 9670,
-   "w": 529,
-   "h": 785
+   "type": "elements",
+   "w": 529
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 10290,
+   "h": 718,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 10 Design syndrome Assembly .webp",
-   "bytes": 10290,
-   "w": 905,
-   "h": 718
+   "type": "elements",
+   "w": 905
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23642,
+   "h": 850,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 11 Design syndrome Assembly .webp",
-   "bytes": 23642,
-   "w": 1498,
-   "h": 850
+   "type": "elements",
+   "w": 1498
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 28780,
+   "h": 655,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 12 Design syndrome Assembly .webp",
-   "bytes": 28780,
-   "w": 2850,
-   "h": 655
+   "type": "elements",
+   "w": 2850
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 10024,
+   "h": 1024,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 13 Design syndrome Assembly .webp",
-   "bytes": 10024,
-   "w": 268,
-   "h": 1024
+   "type": "elements",
+   "w": 268
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23118,
+   "h": 988,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 14 Design syndrome Assembly .webp",
-   "bytes": 23118,
-   "w": 1031,
-   "h": 988
+   "type": "elements",
+   "w": 1031
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 22440,
+   "h": 1387,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 15 Design syndrome Assembly .webp",
-   "bytes": 22440,
-   "w": 1209,
-   "h": 1387
+   "type": "elements",
+   "w": 1209
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 8278,
+   "h": 1052,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 16 Design syndrome Assembly .webp",
-   "bytes": 8278,
-   "w": 270,
-   "h": 1052
+   "type": "elements",
+   "w": 270
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 6754,
+   "h": 1005,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 17 Design syndrome Assembly .webp",
-   "bytes": 6754,
-   "w": 356,
-   "h": 1005
+   "type": "elements",
+   "w": 356
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 15712,
+   "h": 769,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 18 Design syndrome Assembly .webp",
-   "bytes": 15712,
-   "w": 642,
-   "h": 769
+   "type": "elements",
+   "w": 642
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 53276,
+   "h": 1077,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 19 Design syndrome Assembly .webp",
-   "bytes": 53276,
-   "w": 3075,
-   "h": 1077
+   "type": "elements",
+   "w": 3075
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 30612,
+   "h": 1865,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 2 Design syndrome Assembly .webp",
-   "bytes": 30612,
-   "w": 1080,
-   "h": 1865
+   "type": "elements",
+   "w": 1080
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 28574,
+   "h": 862,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 20 Design syndrome Assembly .webp",
-   "bytes": 28574,
-   "w": 2918,
-   "h": 862
+   "type": "elements",
+   "w": 2918
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 6956,
+   "h": 433,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 21 Design syndrome Assembly .webp",
-   "bytes": 6956,
-   "w": 754,
-   "h": 433
+   "type": "elements",
+   "w": 754
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 26894,
+   "h": 645,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 22 Design syndrome Assembly .webp",
-   "bytes": 26894,
-   "w": 797,
-   "h": 645
+   "type": "elements",
+   "w": 797
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9038,
+   "h": 908,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 23 Design syndrome Assembly .webp",
-   "bytes": 9038,
-   "w": 865,
-   "h": 908
+   "type": "elements",
+   "w": 865
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 21778,
+   "h": 919,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 24 Design syndrome Assembly .webp",
-   "bytes": 21778,
-   "w": 828,
-   "h": 919
+   "type": "elements",
+   "w": 828
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 51730,
+   "h": 1915,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 25 Design syndrome Assembly .webp",
-   "bytes": 51730,
-   "w": 2777,
-   "h": 1915
+   "type": "elements",
+   "w": 2777
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 40864,
+   "h": 1438,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 26 Design syndrome Assembly .webp",
-   "bytes": 40864,
-   "w": 1300,
-   "h": 1438
+   "type": "elements",
+   "w": 1300
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 20292,
+   "h": 1729,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 27 Design syndrome Assembly .webp",
-   "bytes": 20292,
-   "w": 2043,
-   "h": 1729
+   "type": "elements",
+   "w": 2043
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 54456,
+   "h": 2474,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 28 Design syndrome Assembly .webp",
-   "bytes": 54456,
-   "w": 2171,
-   "h": 2474
+   "type": "elements",
+   "w": 2171
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 21582,
+   "h": 864,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 29 Design syndrome Assembly .webp",
-   "bytes": 21582,
-   "w": 1362,
-   "h": 864
+   "type": "elements",
+   "w": 1362
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23782,
+   "h": 838,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 3 Design syndrome Assembly .webp",
-   "bytes": 23782,
-   "w": 1872,
-   "h": 838
+   "type": "elements",
+   "w": 1872
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 25290,
+   "h": 1208,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 30 Design syndrome Assembly .webp",
-   "bytes": 25290,
-   "w": 1208,
-   "h": 1208
+   "type": "elements",
+   "w": 1208
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9438,
+   "h": 349,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 31 Design syndrome Assembly .webp",
-   "bytes": 9438,
-   "w": 558,
-   "h": 349
+   "type": "elements",
+   "w": 558
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 13438,
+   "h": 661,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 32 Design syndrome Assembly .webp",
-   "bytes": 13438,
-   "w": 349,
-   "h": 661
+   "type": "elements",
+   "w": 349
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 13974,
+   "h": 1463,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 33 Design syndrome Assembly .webp",
-   "bytes": 13974,
-   "w": 815,
-   "h": 1463
+   "type": "elements",
+   "w": 815
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 7308,
+   "h": 1237,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 34 Design syndrome Assembly .webp",
-   "bytes": 7308,
-   "w": 519,
-   "h": 1237
+   "type": "elements",
+   "w": 519
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 32318,
+   "h": 1098,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 4 Design syndrome Assembly .webp",
-   "bytes": 32318,
-   "w": 1903,
-   "h": 1098
+   "type": "elements",
+   "w": 1903
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 24420,
+   "h": 1080,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 5 Design syndrome Assembly .webp",
-   "bytes": 24420,
-   "w": 1393,
-   "h": 1080
+   "type": "elements",
+   "w": 1393
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 56792,
+   "h": 1598,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 6 Design syndrome Assembly .webp",
-   "bytes": 56792,
-   "w": 1964,
-   "h": 1598
+   "type": "elements",
+   "w": 1964
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 19060,
+   "h": 560,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 7 Design syndrome Assembly .webp",
-   "bytes": 19060,
-   "w": 1873,
-   "h": 560
+   "type": "elements",
+   "w": 1873
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 14958,
+   "h": 1255,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 8 Design syndrome Assembly .webp",
-   "bytes": 14958,
-   "w": 1617,
-   "h": 1255
+   "type": "elements",
+   "w": 1617
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 46260,
+   "h": 948,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/WHITE/Asset 9 Design syndrome Assembly .webp",
-   "bytes": 46260,
-   "w": 1038,
-   "h": 948
+   "type": "elements",
+   "w": 1038
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9664,
+   "h": 785,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 1 Design syndrome Assembly .webp",
-   "bytes": 9664,
-   "w": 529,
-   "h": 785
+   "type": "elements",
+   "w": 529
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 10280,
+   "h": 718,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 10 Design syndrome Assembly .webp",
-   "bytes": 10280,
-   "w": 905,
-   "h": 718
+   "type": "elements",
+   "w": 905
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23636,
+   "h": 850,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 11 Design syndrome Assembly .webp",
-   "bytes": 23636,
-   "w": 1498,
-   "h": 850
+   "type": "elements",
+   "w": 1498
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 28776,
+   "h": 655,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 12 Design syndrome Assembly .webp",
-   "bytes": 28776,
-   "w": 2850,
-   "h": 655
+   "type": "elements",
+   "w": 2850
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 10018,
+   "h": 1024,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 13 Design syndrome Assembly .webp",
-   "bytes": 10018,
-   "w": 268,
-   "h": 1024
+   "type": "elements",
+   "w": 268
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23112,
+   "h": 988,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 14 Design syndrome Assembly .webp",
-   "bytes": 23112,
-   "w": 1031,
-   "h": 988
+   "type": "elements",
+   "w": 1031
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 22434,
+   "h": 1387,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 15 Design syndrome Assembly .webp",
-   "bytes": 22434,
-   "w": 1209,
-   "h": 1387
+   "type": "elements",
+   "w": 1209
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 8272,
+   "h": 1052,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 16 Design syndrome Assembly .webp",
-   "bytes": 8272,
-   "w": 270,
-   "h": 1052
+   "type": "elements",
+   "w": 270
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 6750,
+   "h": 1005,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 17 Design syndrome Assembly .webp",
-   "bytes": 6750,
-   "w": 356,
-   "h": 1005
+   "type": "elements",
+   "w": 356
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 15706,
+   "h": 769,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 18 Design syndrome Assembly .webp",
-   "bytes": 15706,
-   "w": 642,
-   "h": 769
+   "type": "elements",
+   "w": 642
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 53260,
+   "h": 1077,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 19 Design syndrome Assembly .webp",
-   "bytes": 53260,
-   "w": 3075,
-   "h": 1077
+   "type": "elements",
+   "w": 3075
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 30606,
+   "h": 1865,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 2 Design syndrome Assembly .webp",
-   "bytes": 30606,
-   "w": 1080,
-   "h": 1865
+   "type": "elements",
+   "w": 1080
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 28568,
+   "h": 862,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 20 Design syndrome Assembly .webp",
-   "bytes": 28568,
-   "w": 2918,
-   "h": 862
+   "type": "elements",
+   "w": 2918
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 6952,
+   "h": 433,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 21 Design syndrome Assembly .webp",
-   "bytes": 6952,
-   "w": 754,
-   "h": 433
+   "type": "elements",
+   "w": 754
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 26890,
+   "h": 645,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 22 Design syndrome Assembly .webp",
-   "bytes": 26890,
-   "w": 797,
-   "h": 645
+   "type": "elements",
+   "w": 797
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9034,
+   "h": 908,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 23 Design syndrome Assembly .webp",
-   "bytes": 9034,
-   "w": 865,
-   "h": 908
+   "type": "elements",
+   "w": 865
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 21772,
+   "h": 919,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 24 Design syndrome Assembly .webp",
-   "bytes": 21772,
-   "w": 828,
-   "h": 919
+   "type": "elements",
+   "w": 828
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 51724,
+   "h": 1915,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 25 Design syndrome Assembly .webp",
-   "bytes": 51724,
-   "w": 2777,
-   "h": 1915
+   "type": "elements",
+   "w": 2777
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 40860,
+   "h": 1438,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 26 Design syndrome Assembly .webp",
-   "bytes": 40860,
-   "w": 1300,
-   "h": 1438
+   "type": "elements",
+   "w": 1300
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 20282,
+   "h": 1729,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 27 Design syndrome Assembly .webp",
-   "bytes": 20282,
-   "w": 2043,
-   "h": 1729
+   "type": "elements",
+   "w": 2043
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 54450,
+   "h": 2474,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 28 Design syndrome Assembly .webp",
-   "bytes": 54450,
-   "w": 2171,
-   "h": 2474
+   "type": "elements",
+   "w": 2171
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 21576,
+   "h": 864,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 29 Design syndrome Assembly .webp",
-   "bytes": 21576,
-   "w": 1362,
-   "h": 864
+   "type": "elements",
+   "w": 1362
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 23778,
+   "h": 838,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 3 Design syndrome Assembly .webp",
-   "bytes": 23778,
-   "w": 1872,
-   "h": 838
+   "type": "elements",
+   "w": 1872
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 25284,
+   "h": 1208,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 30 Design syndrome Assembly .webp",
-   "bytes": 25284,
-   "w": 1208,
-   "h": 1208
+   "type": "elements",
+   "w": 1208
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 9418,
+   "h": 349,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 31 Design syndrome Assembly .webp",
-   "bytes": 9418,
-   "w": 558,
-   "h": 349
+   "type": "elements",
+   "w": 558
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 13420,
+   "h": 661,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 32 Design syndrome Assembly .webp",
-   "bytes": 13420,
-   "w": 349,
-   "h": 661
+   "type": "elements",
+   "w": 349
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 13968,
+   "h": 1463,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 33 Design syndrome Assembly .webp",
-   "bytes": 13968,
-   "w": 815,
-   "h": 1463
+   "type": "elements",
+   "w": 815
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 7304,
+   "h": 1237,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 34 Design syndrome Assembly .webp",
-   "bytes": 7304,
-   "w": 519,
-   "h": 1237
+   "type": "elements",
+   "w": 519
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 32312,
+   "h": 1098,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 4 Design syndrome Assembly .webp",
-   "bytes": 32312,
-   "w": 1903,
-   "h": 1098
+   "type": "elements",
+   "w": 1903
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 24416,
+   "h": 1080,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 5 Design syndrome Assembly .webp",
-   "bytes": 24416,
-   "w": 1393,
-   "h": 1080
+   "type": "elements",
+   "w": 1393
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 56782,
+   "h": 1598,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 6 Design syndrome Assembly .webp",
-   "bytes": 56782,
-   "w": 1964,
-   "h": 1598
+   "type": "elements",
+   "w": 1964
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 19042,
+   "h": 560,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 7 Design syndrome Assembly .webp",
-   "bytes": 19042,
-   "w": 1873,
-   "h": 560
+   "type": "elements",
+   "w": 1873
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 14952,
+   "h": 1255,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 8 Design syndrome Assembly .webp",
-   "bytes": 14952,
-   "w": 1617,
-   "h": 1255
+   "type": "elements",
+   "w": 1617
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 46254,
+   "h": 948,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/PNG/BLACK/Asset 9 Design syndrome Assembly .webp",
-   "bytes": 46254,
-   "w": 1038,
-   "h": 948
+   "type": "elements",
+   "w": 1038
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 3369289,
    "pack": "assembly",
    "path": "elements/design-syndrome/assembly/VECTOR/MASTER SHEET DESIGN SYNDROME ASSEMBLY.ai",
-   "bytes": 3369289
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 201762,
+   "h": 2500,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/DESIGN SYNDROME.webp",
-   "bytes": 201762,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 28532028,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/DOODLES SAMPLE PACK DESIGN SYNDROME.abr",
-   "bytes": 28532028
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1858,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/License Agreement.txt",
-   "bytes": 1858
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 0,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/how to import brushes.txt",
-   "bytes": 0
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 50268,
+   "h": 735,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/MISC/design-syndrome-MISC-1-.webp",
-   "bytes": 50268,
-   "w": 2000,
-   "h": 735
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 59210,
+   "h": 1015,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/MISC/design-syndrome-MISC-15.webp",
-   "bytes": 59210,
-   "w": 1171,
-   "h": 1015
+   "type": "elements",
+   "w": 1171
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 139612,
+   "h": 1333,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/MISC/design-syndrome-MISC-20.webp",
-   "bytes": 139612,
-   "w": 1530,
-   "h": 1333
+   "type": "elements",
+   "w": 1530
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1918184,
+   "h": 2005,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/MISC/design-syndrome-MISC-48.webp",
-   "bytes": 1918184,
-   "w": 2578,
-   "h": 2005
+   "type": "elements",
+   "w": 2578
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 396480,
+   "h": 1080,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-1-.webp",
-   "bytes": 396480,
-   "w": 2000,
-   "h": 1080
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 131456,
+   "h": 871,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-2-.webp",
-   "bytes": 131456,
-   "w": 2000,
-   "h": 871
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 287624,
+   "h": 547,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-30.webp",
-   "bytes": 287624,
-   "w": 2563,
-   "h": 547
+   "type": "elements",
+   "w": 2563
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 882610,
+   "h": 1581,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-47.webp",
-   "bytes": 882610,
-   "w": 1856,
-   "h": 1581
+   "type": "elements",
+   "w": 1856
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 247852,
+   "h": 1386,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-52.webp",
-   "bytes": 247852,
-   "w": 2526,
-   "h": 1386
+   "type": "elements",
+   "w": 2526
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 582234,
+   "h": 3777,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-64.webp",
-   "bytes": 582234,
-   "w": 3641,
-   "h": 3777
+   "type": "elements",
+   "w": 3641
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 323300,
+   "h": 995,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-72.webp",
-   "bytes": 323300,
-   "w": 3641,
-   "h": 995
+   "type": "elements",
+   "w": 3641
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 116876,
+   "h": 1344,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/STROKES/design-syndrome-doodle-stroke-78.webp",
-   "bytes": 116876,
-   "w": 2082,
-   "h": 1344
+   "type": "elements",
+   "w": 2082
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 284718,
+   "h": 1452,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/CIRCLES/design-syndrome-CIRCLES-2-.webp",
-   "bytes": 284718,
-   "w": 2490,
-   "h": 1452
+   "type": "elements",
+   "w": 2490
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 207366,
+   "h": 960,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/CIRCLES/design-syndrome-doodle-stroke-18.webp",
-   "bytes": 207366,
-   "w": 2500,
-   "h": 960
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1067246,
+   "h": 1212,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/CIRCLES/design-syndrome-doodle-stroke-21.webp",
-   "bytes": 1067246,
-   "w": 2500,
-   "h": 1212
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 35318,
+   "h": 622,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-1-.webp",
-   "bytes": 35318,
-   "w": 2279,
-   "h": 622
+   "type": "elements",
+   "w": 2279
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 281740,
+   "h": 782,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-12.webp",
-   "bytes": 281740,
-   "w": 2000,
-   "h": 782
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 18100,
+   "h": 424,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-22.webp",
-   "bytes": 18100,
-   "w": 2000,
-   "h": 424
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 29208,
+   "h": 700,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-57.webp",
-   "bytes": 29208,
-   "w": 1915,
-   "h": 700
+   "type": "elements",
+   "w": 1915
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 100188,
+   "h": 1662,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-61.webp",
-   "bytes": 100188,
-   "w": 1612,
-   "h": 1662
+   "type": "elements",
+   "w": 1612
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 258490,
+   "h": 1132,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-7.webp",
-   "bytes": 258490,
-   "w": 2000,
-   "h": 1132
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1218110,
+   "h": 1574,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/LINES/design-syndrome-doodle-line-84.webp",
-   "bytes": 1218110,
-   "w": 3576,
-   "h": 1574
+   "type": "elements",
+   "w": 3576
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 841516,
+   "h": 2279,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/SQUARES/design syndrome doodle square-marker-2 .webp",
-   "bytes": 841516,
-   "w": 2279,
-   "h": 2279
+   "type": "elements",
+   "w": 2279
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 188678,
+   "h": 1992,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/SQUARES/design-syndrome-doodle-square-marker-13.webp",
-   "bytes": 188678,
-   "w": 2000,
-   "h": 1992
+   "type": "elements",
+   "w": 2000
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 631996,
+   "h": 2219,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/SQUARES/design-syndrome-doodle-square-marker-A33.webp",
-   "bytes": 631996,
-   "w": 2536,
-   "h": 2219
+   "type": "elements",
+   "w": 2536
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 3438122,
+   "h": 2815,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/SQUARES/design-syndrome-doodle-square-marker-A36.webp",
-   "bytes": 3438122,
-   "w": 3066,
-   "h": 2815
+   "type": "elements",
+   "w": 3066
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1492082,
+   "h": 1747,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/SQUARES/design-syndrome-doodle-square-marker-A39.webp",
-   "bytes": 1492082,
-   "w": 1692,
-   "h": 1747
+   "type": "elements",
+   "w": 1692
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 11322938,
+   "h": 4378,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/TEXTURES/design-syndrome-doodle-TEXTURES-1-.webp",
-   "bytes": 11322938,
-   "w": 3224,
-   "h": 4378
+   "type": "elements",
+   "w": 3224
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 12056924,
+   "h": 4378,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/TEXTURES/design-syndrome-doodle-TEXTURES-2-.webp",
-   "bytes": 12056924,
-   "w": 3224,
-   "h": 4378
+   "type": "elements",
+   "w": 3224
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 2774416,
+   "h": 1858,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/ABSTRACT/DESIGN-SYNDROME-DOODLE-AI-29.webp",
-   "bytes": 2774416,
-   "w": 2947,
-   "h": 1858
+   "type": "elements",
+   "w": 2947
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 2462374,
+   "h": 4075,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/ABSTRACT/DESIGN-SYNDROME-DOODLE-AI-35.webp",
-   "bytes": 2462374,
-   "w": 1250,
-   "h": 4075
+   "type": "elements",
+   "w": 1250
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 390796,
+   "h": 1727,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/ABSTRACT/DESIGN-SYNDROME-DOODLE-AI-5.webp",
-   "bytes": 390796,
-   "w": 1898,
-   "h": 1727
+   "type": "elements",
+   "w": 1898
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 844672,
+   "h": 2173,
    "pack": "doodles",
    "path": "elements/design-syndrome/doodles/PNG GRAPHICS/ABSTRACT/DESIGN-SYNDROME-DOODLE-AI-8.webp",
-   "bytes": 844672,
-   "w": 2651,
-   "h": 2173
+   "type": "elements",
+   "w": 2651
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 141838,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DESIGN-SYNDROME..webp",
-   "bytes": 141838,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 89612386,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/How to change colors.mp4",
-   "bytes": 89612386
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1858,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/License Agreement.txt",
-   "bytes": 1858
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 613,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/color changer .atn",
-   "bytes": 613
+   "type": "elements"
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 975584,
+   "h": 1775,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/VAMPIRES/VAMPIRES-1--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 975584,
-   "w": 2500,
-   "h": 1775
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 586924,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/VAMPIRES/VAMPIRES-4--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 586924,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 714068,
+   "h": 3125,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/VAMPIRES/VAMPIRES-9-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 714068,
-   "w": 2259,
-   "h": 3125
+   "type": "elements",
+   "w": 2259
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 340782,
+   "h": 2017,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/VAMPIRES/vampires-13 design-syndrome-necronomicon-.webp",
-   "bytes": 340782,
-   "w": 2500,
-   "h": 2017
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 505800,
+   "h": 1884,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/VAMPIRES/vampires-15-design-syndrome-necronomicon-.webp",
-   "bytes": 505800,
-   "w": 2500,
-   "h": 1884
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 445326,
+   "h": 1852,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-1-designsyndrome-necronomicon.webp",
-   "bytes": 445326,
-   "w": 2500,
-   "h": 1852
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 790930,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-14-designsyndrome-necronomicon.webp",
-   "bytes": 790930,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 823994,
+   "h": 3987,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-2-designsyndrome-necronomicon.webp",
-   "bytes": 823994,
-   "w": 2500,
-   "h": 3987
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 642328,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-25-designsyndrome-necronomicon.webp",
-   "bytes": 642328,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 269254,
+   "h": 1612,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-31-designsyndrome-necronomicon.webp",
-   "bytes": 269254,
-   "w": 1664,
-   "h": 1612
+   "type": "elements",
+   "w": 1664
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1576806,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/WHEREWOLFS/were-wolf-33-designsyndrome-necronomicon.webp",
-   "bytes": 1576806,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 416564,
+   "h": 5418,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons1--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 416564,
-   "w": 2500,
-   "h": 5418
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 811674,
+   "h": 3125,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons13-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 811674,
-   "w": 2500,
-   "h": 3125
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 589574,
+   "h": 3125,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons16-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 589574,
-   "w": 2500,
-   "h": 3125
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1260606,
+   "h": 4274,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons19-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1260606,
-   "w": 2500,
-   "h": 4274
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 168854,
+   "h": 1381,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons2--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 168854,
-   "w": 2500,
-   "h": 1381
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 949182,
+   "h": 3442,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons21-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 949182,
-   "w": 2500,
-   "h": 3442
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 823822,
+   "h": 4158,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons22-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 823822,
-   "w": 2500,
-   "h": 4158
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 480924,
+   "h": 3464,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SKELETONS/skeletons24-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 480924,
-   "w": 2500,
-   "h": 3464
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 2325670,
+   "h": 29767,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/112-design-syndrome-necronomicon-.png",
-   "bytes": 2325670,
-   "w": 2500,
-   "h": 29767
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 942450,
+   "h": 5811,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/124-design-syndrome-necronomicon-.webp",
-   "bytes": 942450,
-   "w": 2500,
-   "h": 5811
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1784884,
+   "h": 6782,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/125-design-syndrome-necronomicon-.webp",
-   "bytes": 1784884,
-   "w": 2500,
-   "h": 6782
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 118256,
+   "h": 3500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS 11b DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 118256,
-   "w": 188,
-   "h": 3500
+   "type": "elements",
+   "w": 188
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 72416,
+   "h": 3500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS 11c DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 72416,
-   "w": 214,
-   "h": 3500
+   "type": "elements",
+   "w": 214
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1479158,
+   "h": 3763,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS 12 DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1479158,
-   "w": 2500,
-   "h": 3763
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 664458,
+   "h": 4235,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS 2 DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 664458,
-   "w": 2500,
-   "h": 4235
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 878184,
+   "h": 2738,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS 5 DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 878184,
-   "w": 2500,
-   "h": 2738
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 45408,
+   "h": 1216,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS-17--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 45408,
-   "w": 597,
-   "h": 1216
+   "type": "elements",
+   "w": 597
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 2269830,
+   "h": 8579,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/ORNAMENTS/ORNAMENTS-19-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 2269830,
-   "w": 2500,
-   "h": 8579
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 886890,
+   "h": 4175,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-16--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 886890,
-   "w": 2500,
-   "h": 4175
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1009282,
+   "h": 1733,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-18--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1009282,
-   "w": 2500,
-   "h": 1733
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 351934,
+   "h": 4164,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-22--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 351934,
-   "w": 2500,
-   "h": 4164
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 954268,
+   "h": 3766,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-24--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 954268,
-   "w": 2500,
-   "h": 3766
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 655160,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-25-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 655160,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 454346,
+   "h": 1901,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-27-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 454346,
-   "w": 2500,
-   "h": 1901
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 535256,
+   "h": 2725,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-3--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 535256,
-   "w": 2500,
-   "h": 2725
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 699150,
+   "h": 2656,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-5--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 699150,
-   "w": 2500,
-   "h": 2656
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1173302,
+   "h": 4484,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/BEASTS AND MAGICAL CREATURES/BEAST-8--ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1173302,
-   "w": 2500,
-   "h": 4484
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 712900,
+   "h": 4328,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS 1 ENGRAVING DESIGN SYNDROME NECRONOMICON .webp",
-   "bytes": 712900,
-   "w": 2500,
-   "h": 4328
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1921708,
+   "h": 4328,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-12-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1921708,
-   "w": 2500,
-   "h": 4328
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 2344904,
+   "h": 4219,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-15-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 2344904,
-   "w": 2500,
-   "h": 4219
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 481122,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-16-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 481122,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 659156,
+   "h": 2500,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-19-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 659156,
-   "w": 2500,
-   "h": 2500
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 388630,
+   "h": 2048,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-21-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 388630,
-   "w": 2048,
-   "h": 2048
+   "type": "elements",
+   "w": 2048
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1077684,
+   "h": 1575,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-27-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 1077684,
-   "w": 2500,
-   "h": 1575
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 519886,
+   "h": 3125,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-32-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 519886,
-   "w": 2500,
-   "h": 3125
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 527548,
+   "h": 3125,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-33-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 527548,
-   "w": 2500,
-   "h": 3125
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 927074,
+   "h": 3160,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-4-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 927074,
-   "w": 2500,
-   "h": 3160
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 351476,
+   "h": 2400,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/DEMONS & WITCHES/DEMONS-8-ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 351476,
-   "w": 2500,
-   "h": 2400
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 443442,
+   "h": 3106,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/100-design-syndrome-necronomicon-.webp",
-   "bytes": 443442,
-   "w": 2500,
-   "h": 3106
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 45096,
+   "h": 1867,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/104-design-syndrome-necronomicon-.webp",
-   "bytes": 45096,
-   "w": 2500,
-   "h": 1867
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 78038,
+   "h": 2568,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/107-design-syndrome-necronomicon-.webp",
-   "bytes": 78038,
-   "w": 2500,
-   "h": 2568
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 39862,
+   "h": 2809,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/19-design-syndrome-necronomicon-.webp",
-   "bytes": 39862,
-   "w": 2500,
-   "h": 2809
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 31708,
+   "h": 2231,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/25-design-syndrome-necronomicon-.webp",
-   "bytes": 31708,
-   "w": 2500,
-   "h": 2231
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 38824,
+   "h": 2750,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/34-design-syndrome-necronomicon-.webp",
-   "bytes": 38824,
-   "w": 2500,
-   "h": 2750
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 162474,
+   "h": 2684,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/4-design-syndrome-necronomicon-.webp",
-   "bytes": 162474,
-   "w": 2500,
-   "h": 2684
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 81830,
+   "h": 3539,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/42-design-syndrome-necronomicon-.webp",
-   "bytes": 81830,
-   "w": 2500,
-   "h": 3539
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 91310,
+   "h": 3087,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/5-design-syndrome-necronomicon-.webp",
-   "bytes": 91310,
-   "w": 2500,
-   "h": 3087
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 104270,
+   "h": 8264,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/50-design-syndrome-necronomicon-.webp",
-   "bytes": 104270,
-   "w": 2500,
-   "h": 8264
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 217710,
+   "h": 5248,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/53-design-syndrome-necronomicon-.webp",
-   "bytes": 217710,
-   "w": 2500,
-   "h": 5248
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 181010,
+   "h": 4519,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/60-design-syndrome-necronomicon-.webp",
-   "bytes": 181010,
-   "w": 2500,
-   "h": 4519
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 126498,
+   "h": 4558,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/69-design-syndrome-necronomicon-.webp",
-   "bytes": 126498,
-   "w": 2500,
-   "h": 4558
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 400232,
+   "h": 3836,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/71-design-syndrome-necronomicon-.webp",
-   "bytes": 400232,
-   "w": 2500,
-   "h": 3836
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1117580,
+   "h": 7857,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/95-design-syndrome-necronomicon-.webp",
-   "bytes": 1117580,
-   "w": 2500,
-   "h": 7857
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 235858,
+   "h": 6563,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/97-design-syndrome-necronomicon-.webp",
-   "bytes": 235858,
-   "w": 2500,
-   "h": 6563
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 145512,
+   "h": 2465,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 1 --ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 145512,
-   "w": 2500,
-   "h": 2465
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 261882,
+   "h": 3429,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 15 - ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 261882,
-   "w": 2500,
-   "h": 3429
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 217058,
+   "h": 5346,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 18 - ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 217058,
-   "w": 2500,
-   "h": 5346
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 1049825,
+   "h": 18100,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 20 - ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.png",
-   "bytes": 1049825,
-   "w": 2500,
-   "h": 18100
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 462812,
+   "h": 2768,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 30 - ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 462812,
-   "w": 2214,
-   "h": 2768
+   "type": "elements",
+   "w": 2214
   },
   {
    "brand": "design-syndrome",
-   "type": "elements",
+   "bytes": 300338,
+   "h": 2719,
    "pack": "necronomicon",
    "path": "elements/design-syndrome/necronomicon/SYMBOLS AND GLYPHS/SYMBOLS 35 - ENGRAVING-DESIGN-SYNDROME-NECRONOMICON-.webp",
-   "bytes": 300338,
-   "w": 2500,
-   "h": 2719
+   "type": "elements",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 184450,
+   "h": 2500,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/DESIGN-SYNDROME..webp",
-   "bytes": 184450,
-   "w": 2500,
-   "h": 2500
+   "type": "textures",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 1858,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/License Agreement.txt",
-   "bytes": 1858
+   "type": "textures"
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 4516776,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/ORIGINALS/DESIGNSYNDROME-PAPERCUT-TEXTURE1.webp",
-   "bytes": 4516776,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 1343722,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/ORIGINALS/DESIGNSYNDROME-PAPERCUT-TEXTURE17.webp",
-   "bytes": 1343722,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 2597548,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/ORIGINALS/DESIGNSYNDROME-PAPERCUT-TEXTURE24.webp",
-   "bytes": 2597548,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 3893668,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/ORIGINALS/DESIGNSYNDROME-PAPERCUT-TEXTURE59.webp",
-   "bytes": 3893668,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 2588316,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/ORIGINALS/DESIGNSYNDROME-PAPERCUT-TEXTURE73.webp",
-   "bytes": 2588316,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 9538532,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/TRANSPARENT/DESIGNSYNDROME-PAPERCUT-TEXTURE---TRANSPARENT1.webp",
-   "bytes": 9538532,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 10652096,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/TRANSPARENT/DESIGNSYNDROME-PAPERCUT-TEXTURE---TRANSPARENT100.webp",
-   "bytes": 10652096,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 10131306,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/TRANSPARENT/DESIGNSYNDROME-PAPERCUT-TEXTURE---TRANSPARENT17.webp",
-   "bytes": 10131306,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 10060264,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/TRANSPARENT/DESIGNSYNDROME-PAPERCUT-TEXTURE---TRANSPARENT44.webp",
-   "bytes": 10060264,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 10283504,
+   "h": 3000,
    "pack": "papercut",
    "path": "textures/design-syndrome/papercut/TRANSPARENT/DESIGNSYNDROME-PAPERCUT-TEXTURE---TRANSPARENT90.webp",
-   "bytes": 10283504,
-   "w": 2173,
-   "h": 3000
+   "type": "textures",
+   "w": 2173
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 141838,
+   "h": 2500,
    "pack": "street",
    "path": "textures/design-syndrome/street/DESIGN-SYNDROME..webp",
-   "bytes": 141838,
-   "w": 2500,
-   "h": 2500
+   "type": "textures",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 1858,
    "pack": "street",
    "path": "textures/design-syndrome/street/License Agreement.txt",
-   "bytes": 1858
+   "type": "textures"
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 9930568,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/PNG. TRANSPARENT/DESIGN SYNDROME TEXTURE 21.webp",
-   "bytes": 9930568,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 4985314,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/PNG. TRANSPARENT/DESIGN SYNDROME TEXTURE 30.webp",
-   "bytes": 4985314,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 9976918,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/PNG. TRANSPARENT/DESIGN SYNDROME TEXTURE 44.webp",
-   "bytes": 9976918,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 7744564,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/PNG. TRANSPARENT/DESIGN SYNDROME TEXTURE 45.webp",
-   "bytes": 7744564,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 10241334,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/PNG. TRANSPARENT/DESIGN SYNDROME TEXTURE 50.webp",
-   "bytes": 10241334,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 4090908,
+   "h": 5000,
    "pack": "street",
    "path": "textures/design-syndrome/street/ORIGINAL/DESIGN SYNDROME TEXTURE 1.webp",
-   "bytes": 4090908,
-   "w": 4000,
-   "h": 5000
+   "type": "textures",
+   "w": 4000
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 3194186,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/ORIGINAL/DESIGN-SYNDROME-TEXTURE-14.webp",
-   "bytes": 3194186,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 1926792,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/ORIGINAL/DESIGN-SYNDROME-TEXTURE-28.webp",
-   "bytes": 1926792,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 2038498,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/ORIGINAL/DESIGN-SYNDROME-TEXTURE-42.webp",
-   "bytes": 2038498,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "textures",
+   "bytes": 1877470,
+   "h": 4000,
    "pack": "street",
    "path": "textures/design-syndrome/street/ORIGINAL/DESIGN-SYNDROME-TEXTURE-8.webp",
-   "bytes": 1877470,
-   "w": 3200,
-   "h": 4000
+   "type": "textures",
+   "w": 3200
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 9683,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/NOISE GRAPHICS DESIGN SYNDROME.atn",
-   "bytes": 9683
+   "type": "overlays"
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 43,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/WATCH THE TUTORIAL.txt",
-   "bytes": 43
+   "type": "overlays"
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 2963370,
+   "h": 3751,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/design syndrome noise texture 2 .webp",
-   "bytes": 2963370,
-   "w": 3000,
-   "h": 3751
+   "type": "overlays",
+   "w": 3000
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 997060,
+   "h": 2481,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/design syndrome noise texture 3 .webp",
-   "bytes": 997060,
-   "w": 1985,
-   "h": 2481
+   "type": "overlays",
+   "w": 1985
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 499192,
+   "h": 2285,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/design syndrome wave noise texture 5  .webp",
-   "bytes": 499192,
-   "w": 1829,
-   "h": 2285
+   "type": "overlays",
+   "w": 1829
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 1433132,
+   "h": 3751,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/design syndrome wave noise texture.webp",
-   "bytes": 1433132,
-   "w": 3000,
-   "h": 3751
+   "type": "overlays",
+   "w": 3000
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 368380,
+   "h": 2481,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/design syndrome wave noise texture4 .webp",
-   "bytes": 368380,
-   "w": 1985,
-   "h": 2481
+   "type": "overlays",
+   "w": 1985
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 567330,
+   "h": 1200,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 1.webp",
-   "bytes": 567330,
-   "w": 960,
-   "h": 1200
+   "type": "overlays",
+   "w": 960
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 554908,
+   "h": 1200,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 2.webp",
-   "bytes": 554908,
-   "w": 960,
-   "h": 1200
+   "type": "overlays",
+   "w": 960
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 630110,
+   "h": 1200,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 3.webp",
-   "bytes": 630110,
-   "w": 960,
-   "h": 1200
+   "type": "overlays",
+   "w": 960
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 505960,
+   "h": 1200,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 4.webp",
-   "bytes": 505960,
-   "w": 960,
-   "h": 1200
+   "type": "overlays",
+   "w": 960
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 518784,
+   "h": 1200,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 5.webp",
-   "bytes": 518784,
-   "w": 960,
-   "h": 1200
+   "type": "overlays",
+   "w": 960
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 3742410,
+   "h": 3125,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PAPER/design syndrome paper texture free1 .webp",
-   "bytes": 3742410,
-   "w": 2500,
-   "h": 3125
+   "type": "overlays",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 3203464,
+   "h": 3125,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PAPER/design syndrome paper texture free2 .webp",
-   "bytes": 3203464,
-   "w": 2500,
-   "h": 3125
+   "type": "overlays",
+   "w": 2500
   },
   {
    "brand": "design-syndrome",
-   "type": "overlays",
+   "bytes": 3410336,
+   "h": 3125,
    "pack": "grain",
    "path": "overlays/design-syndrome/grain/PAPER/design syndrome paper texture free3 .webp",
-   "bytes": 3410336,
-   "w": 2500,
-   "h": 3125
+   "type": "overlays",
+   "w": 2500
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 376,
    "pack": "bitmap-effect",
    "path": "effects/zuli/bitmap-effect/BitMap Demo.atn",
-   "bytes": 376
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 1240290,
+   "h": 2673,
    "pack": "bitmap-effect",
    "path": "effects/zuli/bitmap-effect/EXAMPLE 1.webp",
-   "bytes": 1240290,
-   "w": 2135,
-   "h": 2673
+   "type": "effects",
+   "w": 2135
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 532052,
+   "h": 3203,
    "pack": "bitmap-effect",
    "path": "effects/zuli/bitmap-effect/EXAMPLE 2.webp",
-   "bytes": 532052,
-   "w": 2135,
-   "h": 3203
+   "type": "effects",
+   "w": 2135
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 19769,
    "pack": "plastisol-effects",
    "path": "effects/zuli/plastisol-effects/Plastisol Effects Pack [FREE].atn",
-   "bytes": 19769
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 23035861,
    "pack": "plastisol-effects",
    "path": "effects/zuli/plastisol-effects/Patterns Textures.pat",
-   "bytes": 23035861
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 4595,
    "pack": "plastisol-effects",
    "path": "effects/zuli/plastisol-effects/Plastisol Color Gradients.grd",
-   "bytes": 4595
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 1590,
    "pack": "plastisol-effects",
    "path": "effects/zuli/plastisol-effects/Help.pdf",
-   "bytes": 1590
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "effects",
+   "bytes": 298186,
    "pack": "plastisol-effects",
    "path": "effects/zuli/plastisol-effects/Guidelines.pdf",
-   "bytes": 298186
+   "type": "effects"
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "bytes": 2710014,
+   "h": 2464,
    "pack": "crt-scanned-textures-v02",
    "path": "textures/zuli/crt-scanned-textures-v02/01.webp",
-   "bytes": 2710014,
-   "w": 1856,
-   "h": 2464
+   "type": "textures",
+   "w": 1856
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "bytes": 2598024,
+   "h": 2464,
    "pack": "crt-scanned-textures-v02",
    "path": "textures/zuli/crt-scanned-textures-v02/02.webp",
-   "bytes": 2598024,
-   "w": 1856,
-   "h": 2464
+   "type": "textures",
+   "w": 1856
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "bytes": 2339730,
+   "h": 2464,
    "pack": "crt-scanned-textures-v02",
    "path": "textures/zuli/crt-scanned-textures-v02/03.webp",
-   "bytes": 2339730,
-   "w": 1856,
-   "h": 2464
+   "type": "textures",
+   "w": 1856
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "bytes": 2473740,
+   "h": 2464,
    "pack": "crt-scanned-textures-v02",
    "path": "textures/zuli/crt-scanned-textures-v02/04.webp",
-   "bytes": 2473740,
-   "w": 1856,
-   "h": 2464
+   "type": "textures",
+   "w": 1856
   },
   {
    "brand": "zuli",
-   "type": "textures",
+   "bytes": 2445512,
+   "h": 2464,
    "pack": "crt-scanned-textures-v02",
    "path": "textures/zuli/crt-scanned-textures-v02/05.webp",
-   "bytes": 2445512,
-   "w": 1856,
-   "h": 2464
+   "type": "textures",
+   "w": 1856
+  },
+  {
+   "brand": "zuli",
+   "bytes": 4890,
+   "pack": "heatmap-color-gradients",
+   "path": "effects/zuli/heatmap-color-gradients/1F.grd",
+   "type": "effects"
+  },
+  {
+   "brand": "zuli",
+   "bytes": 37800,
+   "h": 1080,
+   "pack": "heatmap-color-gradients",
+   "path": "effects/zuli/heatmap-color-gradients/SAMPLES.webp",
+   "type": "effects",
+   "w": 1080
+  },
+  {
+   "brand": "zuli",
+   "bytes": 871324,
+   "pack": "y2k-vector-shapes",
+   "path": "elements/zuli/y2k-vector-shapes/1.ai",
+   "type": "elements"
+  },
+  {
+   "brand": "zuli",
+   "bytes": 227008,
+   "h": 1440,
+   "pack": "y2k-vector-shapes",
+   "path": "elements/zuli/y2k-vector-shapes/1.webp",
+   "type": "elements",
+   "w": 2560
+  },
+  {
+   "brand": "zuli",
+   "bytes": 1937412,
+   "h": 4000,
+   "pack": "black-torn-paper",
+   "path": "textures/zuli/black-torn-paper/1.webp",
+   "type": "textures",
+   "w": 4000
+  },
+  {
+   "brand": "zuli",
+   "bytes": 1967160,
+   "h": 4000,
+   "pack": "black-torn-paper",
+   "path": "textures/zuli/black-torn-paper/2.webp",
+   "type": "textures",
+   "w": 4000
+  },
+  {
+   "brand": "zuli",
+   "bytes": 2149104,
+   "h": 4000,
+   "pack": "black-torn-paper",
+   "path": "textures/zuli/black-torn-paper/3.webp",
+   "type": "textures",
+   "w": 4000
+  },
+  {
+   "brand": "zuli",
+   "bytes": 1952836,
+   "h": 4000,
+   "pack": "black-torn-paper",
+   "path": "textures/zuli/black-torn-paper/4.webp",
+   "type": "textures",
+   "w": 4000
+  },
+  {
+   "brand": "zuli",
+   "bytes": 1703524,
+   "h": 4000,
+   "pack": "black-torn-paper",
+   "path": "textures/zuli/black-torn-paper/5.webp",
+   "type": "textures",
+   "w": 4000
   }
- ]
+ ],
+ "layout": "type-first: <type>/<brand>/<pack>/<file>",
+ "repo": "https://github.com/GBS-2805/ds-assets",
+ "types": {
+  "effects": 10,
+  "elements": 186,
+  "overlays": 15,
+  "textures": 34
+ }
 }
