@@ -108,11 +108,11 @@ advhoodiemockup, chromtype, crtimgeffect, crtpack, dusttexturespack, filmtexture
 Note: wxuvx=y2kstickers, jpskp=y2kchrome, sreczg=crtpixel, cweub=inkbleed are duplicate claims of the same product.
 ## Repo footprint (manifest.json)
 
-Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 714 files, 1924.4 MB.
+Every pack in the repo, from the `bytes` column in `manifest.json`, summed per pack, on 2026-12-03. 44 packs, 553 files, 1571.5 MB.
 
 | type/brand/pack | files | MB |
 |---|---|---|
-| effects/design-syndrome/gradient-map | 4 | 0.7 |
+| effects/design-syndrome/gradient-map | 3 | 0.3 |
 | effects/zuli/750-color-gradients | 9 | 3.5 |
 | effects/zuli/bitmap-effect | 3 | 1.8 |
 | effects/zuli/crtpixel-lite-plugin | 3 | 5.0 |
@@ -121,11 +121,11 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | effects/zuli/metal-scratches-brushes | 1 | 1.6 |
 | effects/zuli/plastisol-effects | 5 | 23.4 |
 | effects/zuli/y2k-color-gradients | 1 | 0.0 |
-| elements/design-syndrome/assembly | 141 | 11.0 |
+| elements/design-syndrome/assembly | 72 | 6.3 |
 | elements/design-syndrome/doodles | 37 | 73.8 |
-| elements/design-syndrome/necronomicon | 145 | 214.5 |
+| elements/design-syndrome/necronomicon | 75 | 136.0 |
 | elements/pixelbuddha/y2k-icons-collection | 115 | 11.0 |
-| elements/zuli/abstract-logo-elements | 2 | 0.8 |
+| elements/zuli/abstract-logo-elements | 1 | 0.2 |
 | elements/zuli/futuristic-y2k-shapes | 2 | 1.5 |
 | elements/zuli/logo-elements-v02 | 25 | 2.1 |
 | elements/zuli/vintage-stamps | 10 | 65.7 |
@@ -133,8 +133,8 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | elements/zuli/y2k-vector-shapes | 2 | 1.1 |
 | mockups/zuli/a4-poster-mockup | 1 | 2.3 |
 | mockups/zuli/shirt-mockup | 1 | 0.9 |
-| overlays/design-syndrome/grain | 28 | 117.7 |
-| textures/design-syndrome/papercut | 23 | 236.2 |
+| overlays/design-syndrome/grain | 15 | 19.4 |
+| textures/design-syndrome/papercut | 12 | 65.8 |
 | textures/design-syndrome/street | 12 | 56.2 |
 | textures/lallemand/plaster-textures | 5 | 24.4 |
 | textures/zuli/analog-textures-v02-sample | 6 | 9.7 |
@@ -157,9 +157,9 @@ Every pack in the repo, from the `bytes` column in `manifest.json`, summed per p
 | type/zuli/wixu | 4 | 0.0 |
 | type/zuli/y2k-typeface | 7 | 0.4 |
 
-Total: 714 files, 1924.4 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
+Total: 553 files, 1571.5 MB. The manifest itself, `_pull-gallery/` and `draft/` are not counted.
 
-Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. Icons `png/12.webp` and `png/13.webp` were also swapped - each held the other's artwork - and are re-exported from their own SVG (4034x4034, 6102 bytes and 4252x4252, 7130 bytes, lossless).
+Note: `elements/pixelbuddha/y2k-icons-collection/png/20.webp` shipped as a 0-byte placeholder; it was re-exported from `svg/20.svg` at the pack's 4x scale (4940x4288, 50,462 bytes, lossless, black on transparent), which is included above. On 2026-12-03 the 165 PNG/JPG copies that duplicated a same-stem WebP were removed (352.9 MB), so each asset now ships once; the rows above are post-dedupe. Icons `png/12.webp` and `png/13.webp` were also swapped - each held the other's artwork - and are re-exported from their own SVG (4034x4034, 6102 bytes and 4252x4252, 7130 bytes, lossless).
 
 ## Dec 3 additions (01:00 UTC fire)
 | pack | files | note |
