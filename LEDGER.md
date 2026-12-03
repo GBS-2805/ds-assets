@@ -2,11 +2,14 @@
 
 Every zuli pack claimed through the free/sample checkout on [zuli.gumroad.com](https://zuli.gumroad.com), and where it lives. Claims are tied to the purchase email Gumroad has on file; every claimed pack stays downloadable from its gumroad.com/d link at any time.
 
-## In repo (3)
+## In repo (6)
 
 - **Bitmap Effect (sample)** - `effects/zuli/bitmap-effect/` - Photoshop action + 2 example renders, WebP q90. Download page: https://gumroad.com/d/59e351a0deeb4725ab1fd50d3eb962e0
 - **Plastisol Effects Pack** - `effects/zuli/plastisol-effects/` - Photoshop tooling (action, 22 MB patterns, gradients), pushed as-shipped; zuliassets order #12667.
 - **CRT Scanned Textures V.02 (sample)** - `textures/zuli/crt-scanned-textures-v02/` - 5 PNG textures as WebP, 55.4 MB zip in, 13.4 MB out; zuliassets order #12654.
+- **+70 HeatMap Color Gradients (sample)** - `effects/zuli/heatmap-color-gradients/` - Photoshop gradients (.grd) + webp sample; pulled direct, 157 KB zip in. Download page: https://gumroad.com/d/321dfea2fd787b1b7be7137d1663af1f
+- **+70 Free Y2k Shapes Pack** - `elements/zuli/y2k-vector-shapes/` - .ai source + webp render; pulled direct, 730 KB zip in. Download page: https://gumroad.com/d/326fef846031a558325d021f3936b396
+- **Black Torn Paper Textures** - `textures/zuli/black-torn-paper/` - 5 textures as WebP, 14.2 MB zip in, 9.5 MB out; pulled direct. Download page: https://gumroad.com/d/743f7030ca4c65071c40ea5de2b336b5
 
 ## Claimed, Gumroad-only (zip over the ~50 MB pull route) (4)
 
@@ -15,21 +18,18 @@ Every zuli pack claimed through the free/sample checkout on [zuli.gumroad.com](h
 - **6 Oversize Hoodies Mockups Kit 4K (free version)** - 411.1 MB - https://gumroad.com/d/a53e067022c346b23d0162071c070d19
 - **Dust Text Effects** - 204 MB (download link is in its receipt)
 
-## Claimed via Gumroad receipts, Dec 2-3 (14)
+## Claimed via Gumroad receipts, Dec 2-3 (11)
 
 Every one of these came through on the purchase inbox; downloads stay live on their gumroad.com/d receipt links.
 
 - **+110 Plastisol Textures Kit V.02** - `plastisoltextures`
 - **Dust Map** - `dustmap`
-- **+70 Free Y2k Shapes Pack** - `y2kvector`
 - **130 Abstract Logo Elements** - `abstractlogoelements`
 - **420 Logo Elements V.02** - `logoelements`
 - **+120 Y2k Color Gradients Free** - `y2kcolorgradients`
-- **Black Torn Paper Textures** - `blacktornpaper`
 - **Free 200 Futuristic Y2k Vector Shapes** - `futuristicy2k`
 - **Halftone Map** - `halftonemap`
 - **Plastisol Effects Pack** - `plastisoleffects`
-- **+70 HeatMap Color Gradients Free** - `heatmap`
 - **750+ Color Gradients Pack** - `750colorgradients`
 - **Free Metal Scratches Brushes Pack** - `metalbrush`
 - **Glitch Textures Map** - `glitchtexmap`
@@ -71,6 +71,8 @@ plastic, egypt-textures, analogtexturesv2, fisheye-textures, canvastextures, zun
 | T-Shirts&Hoodies Mockups Sets | 240.6 MB | held |
 
 Held = over the 50 MB pull cap. The cap was a browser-download guard; direct CDN downloads no longer hit it, but the held mockup packs are PSD-heavy (GitHub rejects files over 100 MB), so pulling them is the user's call. Analog Textures 3.7 GB Drive zip also sits here, skip-or-pull still open.
+
+Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable with a plain request once the email-confirm dance runs; three packs moved this way so far. Same route opens every claimed pack whose zip is under the cap.
 
 ## Dec 3 sweep (01:00 UTC fire)
 - Pulled via direct download: heatmap-color-gradients (grd + webp sample), y2k-vector-shapes (ai + webp), black-torn-paper (5 webp).
