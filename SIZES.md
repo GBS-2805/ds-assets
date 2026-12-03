@@ -129,3 +129,12 @@ Total: 236 files, 395.1 MB
 | elements/zuli/y2k-vector-shapes | 2 | ai + webp |
 | textures/zuli/black-torn-paper | 5 | webp 1.9-2.1 MB each |
 textures/zuli/grainy-film-frames 123M (7 webp)
+
+## Dec 3 04:20 UTC - zuli claim-pull batch (7 packs, 47 files)
+- effects/zuli/y2k-color-gradients - 0.0 MB - +120 Y2k Color Gradients (free), 1 grd
+- textures/zuli/plastisol-textures-sample - 2.6 MB - +110 Plastisol Textures Kit V.02 sample, 6 webp
+- elements/zuli/logo-elements-v02 - 2.0 MB - 420 Logo Elements Shapes V.02 sample, 25 webp
+- elements/zuli/abstract-logo-elements - 0.7 MB - 130 Abstract Logo Elements sample, 1 webp + 1 jpg (Adobe jpeg, PIL-unreadable, kept raw)
+- elements/zuli/futuristic-y2k-shapes - 1.4 MB - 200 Futuristic Y2k Vector Shapes sample, 1 ai + 1 png (webp larger, kept png)
+- effects/zuli/750-color-gradients - 3.4 MB - 750+ Color Gradients sample: 5 subpacks (Holographic/Y2k/Heatmap/Vintage/Recommended), 5 grd + 4 webp
+- effects/zuli/metal-scratches-brushes - 1.5 MB - Metal Scratches Brushes, 1 abr
