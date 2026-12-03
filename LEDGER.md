@@ -89,3 +89,5 @@ Pulled direct (Dec 3, no browser needed): the Gumroad download page is reachable
 - Found in /workspace/ds-stash (Dec 1 working dir): the Gradient Map pack files (grd + cover + license) were pulled Dec 1 but never pushed. Pushed now into `effects/design-syndrome/gradient-map/` (cover converted to webp; the 49 MB tutorial mp4 dropped per size rule).
 - Doodles sample pack and Street Textures were already in the repo from Dec 1 (elements/design-syndrome/doodles, textures/design-syndrome/street); their PNGs in the repo are still unoptimized (136 MB) - converting is queued.
 - Street texture claim d-link recovered from the stash: https://gumroad.com/d/ddbe97c995ef12d4d6592eb4576229d0
+
+- Design Syndrome lane fully harvested: every remaining DS product is PAID (Vektor Pack $20, Lightning Storm Brush Pack $15, Vektor Graphs DLC $15, Futuristic Disk Case Mockup 4 $20, read live Dec 3 03:55 UTC). Nothing free left on designsyndrome.gumroad.com; the older "Lightning Storm + Vektor still available" note referred to paid products.
