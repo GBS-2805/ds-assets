@@ -27,6 +27,7 @@ serves the zip from files.gumroad.com.
 
 `cover.webp`, the PSD composite rendered with `psd-tools` at 2400x2400 (q88, 568,226 bytes).
 
-The Photoshop file stays on Gumroad rather than in this repository: it is over
-GitHub's 100 MB per-file limit, so a push would be rejected. Everything else in
-the zip is mirrored above.
+The Photoshop file is 229,482,254 bytes, over GitHub's 100 MB per-file limit, so
+it is not in this repository. The product has since been delisted and has no
+working download page, so the composite above is all that can be recovered
+without a Release asset or an archive copy.

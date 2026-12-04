@@ -19,5 +19,6 @@ Gmail one), then the Download button serves the zip from files.gumroad.com.
 ## Preview
 
 `cover.webp` is the PSD's composite, rendered with `psd-tools` at 2400x2400
-(q88). It is staged rather than committed: the push needs repo credentials, and
-this session only had the text path into the repository.
+(q88, 2,060,704 bytes) and committed here. The 210,658,968-byte master is over
+GitHub's 100 MB per-file limit, so it stays on Gumroad: download it from the link
+under Getting it.

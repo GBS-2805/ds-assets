@@ -2,9 +2,9 @@
  "base": "https://raw.githubusercontent.com/GBS-2805/ds-assets/main",
  "brands": {
   "design-syndrome": 318,
-  "lallemand": 5,
+  "lallemand": 8,
   "pixelbuddha": 115,
-  "zuli": 235
+  "zuli": 371
  },
  "entries": [
   {
@@ -64,6 +64,24 @@
   {
    "path": "effects/design-syndrome/hard-press/README.md",
    "bytes": 1472,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "effects/lallemand/acid-design-gradients/How to install.txt",
+   "bytes": 27,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "effects/lallemand/acid-design-gradients/README.md",
+   "bytes": 541,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "effects/lallemand/acid-design-gradients/acid-design-gradients.grd",
+   "bytes": 13809,
    "width": null,
    "height": null
   },
@@ -168,6 +186,60 @@
    "bytes": 389887,
    "width": null,
    "height": null
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/01.webp",
+   "bytes": 3771002,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Font/Enfonix-DEMO.otf",
+   "bytes": 344160,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/README.md",
+   "bytes": 1151,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Textures/1.webp",
+   "bytes": 5511526,
+   "width": 3500,
+   "height": 2286
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Textures/2.webp",
+   "bytes": 1685712,
+   "width": 4000,
+   "height": 2828
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Textures/3.webp",
+   "bytes": 2500230,
+   "width": 3500,
+   "height": 2417
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Textures/4.webp",
+   "bytes": 1766222,
+   "width": 3500,
+   "height": 2423
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/Textures/5.webp",
+   "bytes": 1251876,
+   "width": 3500,
+   "height": 2474
+  },
+  {
+   "path": "effects/zuli/futuristic-grunge-text-effect/cover.webp",
+   "bytes": 1682304,
+   "width": 2400,
+   "height": 2400
   },
   {
    "path": "effects/zuli/gradient-map-500/1.grd",
@@ -2726,6 +2798,150 @@
    "height": 6000
   },
   {
+   "path": "elements/zuli/y2k-pack-collection/Color Gradients/1.grd",
+   "bytes": 30791,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Effects/BitMap Demo.atn",
+   "bytes": 376,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Effects/EXAMPLE 1.webp",
+   "bytes": 1254578,
+   "width": 2135,
+   "height": 2673
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Effects/EXAMPLE 2.webp",
+   "bytes": 552348,
+   "width": 2135,
+   "height": 3203
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/README.md",
+   "bytes": 1614,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Stickers/1.ai",
+   "bytes": 55796,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Stickers/1.webp",
+   "bytes": 169000,
+   "width": 4080,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/01.webp",
+   "bytes": 8158678,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/02.webp",
+   "bytes": 7335072,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/03.webp",
+   "bytes": 6536734,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/04.webp",
+   "bytes": 6132220,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/05.webp",
+   "bytes": 3636476,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/06.webp",
+   "bytes": 8187966,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/07.webp",
+   "bytes": 6522946,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/08.webp",
+   "bytes": 6081244,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/09.webp",
+   "bytes": 5705516,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Textures/10.webp",
+   "bytes": 6918986,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Kilo/Kilo.otf",
+   "bytes": 88660,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Kilo/LICENSE.txt",
+   "bytes": 82,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/READ ME.txt",
+   "bytes": 214,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Roadam/LICENSE.txt",
+   "bytes": 88,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Roadam/Roadam.otf",
+   "bytes": 213876,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Vanosky/LICENSE.txt",
+   "bytes": 83,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "elements/zuli/y2k-pack-collection/Typeface/Vanosky/Vanosky.otf",
+   "bytes": 84300,
+   "width": null,
+   "height": null
+  },
+  {
    "path": "elements/zuli/y2k-vector-shapes/1.ai",
    "bytes": 871324,
    "width": null,
@@ -2745,7 +2961,7 @@
   },
   {
    "path": "mockups/zuli/mirror-mockups/README.md",
-   "bytes": 777,
+   "bytes": 819,
    "width": null,
    "height": null
   },
@@ -2756,8 +2972,20 @@
    "height": 2400
   },
   {
+   "path": "mockups/zuli/oversized-hoodies-mockups-sample/README.md",
+   "bytes": 664,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "mockups/zuli/oversized-hoodies-mockups-sample/cover.webp",
+   "bytes": 590418,
+   "width": 2400,
+   "height": 2400
+  },
+  {
    "path": "mockups/zuli/oversized-tshirts-mockup-sample/README.md",
-   "bytes": 997,
+   "bytes": 1088,
    "width": null,
    "height": null
   },
@@ -2781,7 +3009,7 @@
   },
   {
    "path": "mockups/zuli/shirt-mockup/README.md",
-   "bytes": 1093,
+   "bytes": 1666,
    "width": null,
    "height": null
   },
@@ -2826,6 +3054,30 @@
    "bytes": 192676,
    "width": 1400,
    "height": 1097
+  },
+  {
+   "path": "mockups/zuli/y2k-gameboy-crt-mockup/1.webp",
+   "bytes": 11932630,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "mockups/zuli/y2k-gameboy-crt-mockup/2.webp",
+   "bytes": 13661862,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "mockups/zuli/y2k-gameboy-crt-mockup/3.webp",
+   "bytes": 7757822,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "mockups/zuli/y2k-gameboy-crt-mockup/README.md",
+   "bytes": 525,
+   "width": null,
+   "height": null
   },
   {
    "path": "overlays/design-syndrome/grain/NOISE GRAPHICS DESIGN SYNDROME.atn",
@@ -2992,6 +3244,54 @@
   {
    "path": "overlays/design-syndrome/grain/WATCH THE TUTORIAL.txt",
    "bytes": 43,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/01.webp",
+   "bytes": 4744954,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/010.webp",
+   "bytes": 6808456,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/03.webp",
+   "bytes": 4838018,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/05.webp",
+   "bytes": 5017970,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/07.webp",
+   "bytes": 5613284,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/08.webp",
+   "bytes": 5300768,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/09.webp",
+   "bytes": 6419158,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "overlays/zuli/grainy-film-frames-sample/README.md",
+   "bytes": 685,
    "width": null,
    "height": null
   },
@@ -3338,6 +3638,60 @@
    "height": 4000
   },
   {
+   "path": "textures/zuli/canvas-textures-sample/01.webp",
+   "bytes": 2269526,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/02.webp",
+   "bytes": 2213330,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/03.webp",
+   "bytes": 2410358,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/04.webp",
+   "bytes": 2183624,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/05.webp",
+   "bytes": 2213930,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/06.webp",
+   "bytes": 2110882,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/07.webp",
+   "bytes": 1595774,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/08.webp",
+   "bytes": 1810710,
+   "width": 4267,
+   "height": 4267
+  },
+  {
+   "path": "textures/zuli/canvas-textures-sample/README.md",
+   "bytes": 690,
+   "width": null,
+   "height": null
+  },
+  {
    "path": "textures/zuli/crt-scanned-textures-v02/01.webp",
    "bytes": 2710014,
    "width": 1856,
@@ -3506,6 +3860,48 @@
    "height": 3000
   },
   {
+   "path": "textures/zuli/fisheye-textures-200-sample/01.webp",
+   "bytes": 1367076,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/02.webp",
+   "bytes": 909650,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/03.webp",
+   "bytes": 464176,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/04.webp",
+   "bytes": 1421498,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/05.webp",
+   "bytes": 228460,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/06.webp",
+   "bytes": 1232846,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/fisheye-textures-200-sample/README.md",
+   "bytes": 646,
+   "width": null,
+   "height": null
+  },
+  {
    "path": "textures/zuli/glass-displacement/01.psd",
    "bytes": 24309280,
    "width": 2048,
@@ -3534,6 +3930,60 @@
    "bytes": 24352865,
    "width": 2048,
    "height": 2048
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/1.psd",
+   "bytes": 2134664,
+   "width": 706,
+   "height": 1010
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/33.psd",
+   "bytes": 2189860,
+   "width": 736,
+   "height": 981
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/37.psd",
+   "bytes": 1779292,
+   "width": 736,
+   "height": 892
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/42.psd",
+   "bytes": 2190628,
+   "width": 736,
+   "height": 981
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/47.psd",
+   "bytes": 769709,
+   "width": 736,
+   "height": 1015
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/51.psd",
+   "bytes": 1430721,
+   "width": 640,
+   "height": 1138
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/55.psd",
+   "bytes": 932482,
+   "width": 736,
+   "height": 414
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/README.md",
+   "bytes": 642,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/glitch-textures-map/cover.webp",
+   "bytes": 267490,
+   "width": 706,
+   "height": 1010
   },
   {
    "path": "textures/zuli/grainy-film-frames/01.webp",
@@ -3582,6 +4032,48 @@
    "bytes": 545,
    "width": null,
    "height": null
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/01.psd",
+   "bytes": 26862726,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/02.psd",
+   "bytes": 25513100,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/03.psd",
+   "bytes": 24752899,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/04.psd",
+   "bytes": 26063217,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/05.psd",
+   "bytes": 19965336,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/README.md",
+   "bytes": 604,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/halftone-textures-map/cover.webp",
+   "bytes": 4902810,
+   "width": 2400,
+   "height": 2400
   },
   {
    "path": "textures/zuli/halftone-textures-v02/01.webp",
@@ -3678,6 +4170,78 @@
    "bytes": 9963850,
    "width": 4000,
    "height": 4000
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/1.psd",
+   "bytes": 38950975,
+   "width": 3000,
+   "height": 4500
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/10.psd",
+   "bytes": 33029090,
+   "width": 1937,
+   "height": 3023
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/2.psd",
+   "bytes": 45631244,
+   "width": 3000,
+   "height": 4500
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/3.psd",
+   "bytes": 56795556,
+   "width": 3000,
+   "height": 4500
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/4.psd",
+   "bytes": 44841488,
+   "width": 6000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/5.psd",
+   "bytes": 48347259,
+   "width": 3000,
+   "height": 4500
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/6.psd",
+   "bytes": 26347414,
+   "width": 2100,
+   "height": 3150
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/7.psd",
+   "bytes": 54770306,
+   "width": 4500,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/8.psd",
+   "bytes": 54006894,
+   "width": 4500,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/9.psd",
+   "bytes": 32239560,
+   "width": 3150,
+   "height": 2100
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/README.md",
+   "bytes": 721,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/liquid-map-textures-sample/cover.webp",
+   "bytes": 179548,
+   "width": 1600,
+   "height": 2400
   },
   {
    "path": "textures/zuli/paper-textures-v04/Corision Printer/033.webp",
@@ -3938,6 +4502,276 @@
    "height": null
   },
   {
+   "path": "textures/zuli/y2k-crt-textures-sample/1.webp",
+   "bytes": 12820910,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/y2k-crt-textures-sample/2.webp",
+   "bytes": 12637766,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/y2k-crt-textures-sample/3.webp",
+   "bytes": 12941892,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/y2k-crt-textures-sample/4.webp",
+   "bytes": 13211292,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/y2k-crt-textures-sample/5.webp",
+   "bytes": 13269122,
+   "width": 4000,
+   "height": 4000
+  },
+  {
+   "path": "textures/zuli/y2k-crt-textures-sample/README.md",
+   "bytes": 610,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/1.webp",
+   "bytes": 401450,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/2.webp",
+   "bytes": 398166,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/3.webp",
+   "bytes": 416230,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/4.webp",
+   "bytes": 395992,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/5.webp",
+   "bytes": 349846,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/1.webp",
+   "bytes": 549200,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/10.webp",
+   "bytes": 411478,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/2.webp",
+   "bytes": 514434,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/3.webp",
+   "bytes": 507866,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/4.webp",
+   "bytes": 532658,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/5.webp",
+   "bytes": 468898,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/6.webp",
+   "bytes": 520696,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/7.webp",
+   "bytes": 498006,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/8.webp",
+   "bytes": 533396,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Dust Textures/9.webp",
+   "bytes": 535586,
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/001.webp",
+   "bytes": 905866,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/002.webp",
+   "bytes": 1033608,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/003.webp",
+   "bytes": 1179900,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/004.webp",
+   "bytes": 1058802,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/005.webp",
+   "bytes": 1376928,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/006.webp",
+   "bytes": 1413280,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/007.webp",
+   "bytes": 1293992,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Glass Textures/READ ME.txt",
+   "bytes": 314,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/01.webp",
+   "bytes": 8158678,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/02.webp",
+   "bytes": 7335072,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/03.webp",
+   "bytes": 6536734,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/04.webp",
+   "bytes": 6132220,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/05.webp",
+   "bytes": 3636476,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/06.webp",
+   "bytes": 8187966,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/07.webp",
+   "bytes": 6522946,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/08.webp",
+   "bytes": 6081244,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/09.webp",
+   "bytes": 5705516,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Halftone Textures/10.webp",
+   "bytes": 6918986,
+   "width": 3000,
+   "height": 3000
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/README.md",
+   "bytes": 2219,
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Vintage Paper Textures/1.webp",
+   "bytes": 628320,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Vintage Paper Textures/2.webp",
+   "bytes": 731284,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Vintage Paper Textures/3.webp",
+   "bytes": 825844,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Vintage Paper Textures/4.webp",
+   "bytes": 520694,
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "path": "textures/zuli/y2k-textures-collection/Vintage Paper Textures/5.webp",
+   "bytes": 590602,
+   "width": 2048,
+   "height": 2048
+  },
+  {
    "path": "type/zuli/luter/Luter.otf",
    "bytes": 19032,
    "width": null,
@@ -4081,6 +4915,9 @@
   "effects/design-syndrome/gradient-map/cover.webp",
   "effects/design-syndrome/hard-press/License Agreement.txt",
   "effects/design-syndrome/hard-press/README.md",
+  "effects/lallemand/acid-design-gradients/How to install.txt",
+  "effects/lallemand/acid-design-gradients/README.md",
+  "effects/lallemand/acid-design-gradients/acid-design-gradients.grd",
   "effects/zuli/750-color-gradients/Heatmap Color Gradients/1.webp",
   "effects/zuli/750-color-gradients/Heatmap Color Gradients/HeatMap Color Gradients.grd",
   "effects/zuli/750-color-gradients/Holographic Color Gradients/1.webp",
@@ -4098,6 +4935,15 @@
   "effects/zuli/crtpixel-lite-plugin/CRTPixel Lite Plugin.ccx",
   "effects/zuli/crtpixel-lite-plugin/Guidelines.pdf",
   "effects/zuli/crtpixel-lite-plugin/License Agreement.pdf",
+  "effects/zuli/futuristic-grunge-text-effect/01.webp",
+  "effects/zuli/futuristic-grunge-text-effect/Font/Enfonix-DEMO.otf",
+  "effects/zuli/futuristic-grunge-text-effect/README.md",
+  "effects/zuli/futuristic-grunge-text-effect/Textures/1.webp",
+  "effects/zuli/futuristic-grunge-text-effect/Textures/2.webp",
+  "effects/zuli/futuristic-grunge-text-effect/Textures/3.webp",
+  "effects/zuli/futuristic-grunge-text-effect/Textures/4.webp",
+  "effects/zuli/futuristic-grunge-text-effect/Textures/5.webp",
+  "effects/zuli/futuristic-grunge-text-effect/cover.webp",
   "effects/zuli/gradient-map-500/1.grd",
   "effects/zuli/heatmap-color-gradients/1F.grd",
   "effects/zuli/heatmap-color-gradients/SAMPLES.webp",
@@ -4524,11 +5370,37 @@
   "elements/zuli/y2k-collection-samples/shapes-sheet-1.webp",
   "elements/zuli/y2k-collection-samples/shapes-sheet-2.ai",
   "elements/zuli/y2k-collection-samples/shapes-sheet-2.webp",
+  "elements/zuli/y2k-pack-collection/Color Gradients/1.grd",
+  "elements/zuli/y2k-pack-collection/Effects/BitMap Demo.atn",
+  "elements/zuli/y2k-pack-collection/Effects/EXAMPLE 1.webp",
+  "elements/zuli/y2k-pack-collection/Effects/EXAMPLE 2.webp",
+  "elements/zuli/y2k-pack-collection/README.md",
+  "elements/zuli/y2k-pack-collection/Stickers/1.ai",
+  "elements/zuli/y2k-pack-collection/Stickers/1.webp",
+  "elements/zuli/y2k-pack-collection/Textures/01.webp",
+  "elements/zuli/y2k-pack-collection/Textures/02.webp",
+  "elements/zuli/y2k-pack-collection/Textures/03.webp",
+  "elements/zuli/y2k-pack-collection/Textures/04.webp",
+  "elements/zuli/y2k-pack-collection/Textures/05.webp",
+  "elements/zuli/y2k-pack-collection/Textures/06.webp",
+  "elements/zuli/y2k-pack-collection/Textures/07.webp",
+  "elements/zuli/y2k-pack-collection/Textures/08.webp",
+  "elements/zuli/y2k-pack-collection/Textures/09.webp",
+  "elements/zuli/y2k-pack-collection/Textures/10.webp",
+  "elements/zuli/y2k-pack-collection/Typeface/Kilo/Kilo.otf",
+  "elements/zuli/y2k-pack-collection/Typeface/Kilo/LICENSE.txt",
+  "elements/zuli/y2k-pack-collection/Typeface/READ ME.txt",
+  "elements/zuli/y2k-pack-collection/Typeface/Roadam/LICENSE.txt",
+  "elements/zuli/y2k-pack-collection/Typeface/Roadam/Roadam.otf",
+  "elements/zuli/y2k-pack-collection/Typeface/Vanosky/LICENSE.txt",
+  "elements/zuli/y2k-pack-collection/Typeface/Vanosky/Vanosky.otf",
   "elements/zuli/y2k-vector-shapes/1.ai",
   "elements/zuli/y2k-vector-shapes/1.webp",
   "mockups/zuli/a4-poster-mockup/preview.webp",
   "mockups/zuli/mirror-mockups/README.md",
   "mockups/zuli/mirror-mockups/cover.webp",
+  "mockups/zuli/oversized-hoodies-mockups-sample/README.md",
+  "mockups/zuli/oversized-hoodies-mockups-sample/cover.webp",
   "mockups/zuli/oversized-tshirts-mockup-sample/README.md",
   "mockups/zuli/oversized-tshirts-mockup-sample/cover.webp",
   "mockups/zuli/shirt-mockup/Guidlines.pdf",
@@ -4541,6 +5413,10 @@
   "mockups/zuli/tshirt-custom-mockup-kit-sample/guidelines.pdf",
   "mockups/zuli/tshirt-custom-mockup-kit-sample/includes-in-premium-pack.webp",
   "mockups/zuli/tshirt-custom-mockup-kit-sample/read-me.webp",
+  "mockups/zuli/y2k-gameboy-crt-mockup/1.webp",
+  "mockups/zuli/y2k-gameboy-crt-mockup/2.webp",
+  "mockups/zuli/y2k-gameboy-crt-mockup/3.webp",
+  "mockups/zuli/y2k-gameboy-crt-mockup/README.md",
   "overlays/design-syndrome/grain/NOISE GRAPHICS DESIGN SYNDROME.atn",
   "overlays/design-syndrome/grain/PAPER/design syndrome paper texture free1 .png",
   "overlays/design-syndrome/grain/PAPER/design syndrome paper texture free1 .webp",
@@ -4569,6 +5445,14 @@
   "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 5.png",
   "overlays/design-syndrome/grain/PATTERNS/originals/design syndrome AI PATTERN 5.webp",
   "overlays/design-syndrome/grain/WATCH THE TUTORIAL.txt",
+  "overlays/zuli/grainy-film-frames-sample/01.webp",
+  "overlays/zuli/grainy-film-frames-sample/010.webp",
+  "overlays/zuli/grainy-film-frames-sample/03.webp",
+  "overlays/zuli/grainy-film-frames-sample/05.webp",
+  "overlays/zuli/grainy-film-frames-sample/07.webp",
+  "overlays/zuli/grainy-film-frames-sample/08.webp",
+  "overlays/zuli/grainy-film-frames-sample/09.webp",
+  "overlays/zuli/grainy-film-frames-sample/README.md",
   "textures/design-syndrome/papercut/DESIGN-SYNDROME..jpg",
   "textures/design-syndrome/papercut/DESIGN-SYNDROME..webp",
   "textures/design-syndrome/papercut/License Agreement.txt",
@@ -4626,6 +5510,15 @@
   "textures/zuli/black-torn-paper/3.webp",
   "textures/zuli/black-torn-paper/4.webp",
   "textures/zuli/black-torn-paper/5.webp",
+  "textures/zuli/canvas-textures-sample/01.webp",
+  "textures/zuli/canvas-textures-sample/02.webp",
+  "textures/zuli/canvas-textures-sample/03.webp",
+  "textures/zuli/canvas-textures-sample/04.webp",
+  "textures/zuli/canvas-textures-sample/05.webp",
+  "textures/zuli/canvas-textures-sample/06.webp",
+  "textures/zuli/canvas-textures-sample/07.webp",
+  "textures/zuli/canvas-textures-sample/08.webp",
+  "textures/zuli/canvas-textures-sample/README.md",
   "textures/zuli/crt-scanned-textures-v02/01.webp",
   "textures/zuli/crt-scanned-textures-v02/02.webp",
   "textures/zuli/crt-scanned-textures-v02/03.webp",
@@ -4654,11 +5547,27 @@
   "textures/zuli/egypt-textures-sample/08.webp",
   "textures/zuli/egypt-textures-sample/09.webp",
   "textures/zuli/egypt-textures-sample/10.webp",
+  "textures/zuli/fisheye-textures-200-sample/01.webp",
+  "textures/zuli/fisheye-textures-200-sample/02.webp",
+  "textures/zuli/fisheye-textures-200-sample/03.webp",
+  "textures/zuli/fisheye-textures-200-sample/04.webp",
+  "textures/zuli/fisheye-textures-200-sample/05.webp",
+  "textures/zuli/fisheye-textures-200-sample/06.webp",
+  "textures/zuli/fisheye-textures-200-sample/README.md",
   "textures/zuli/glass-displacement/01.psd",
   "textures/zuli/glass-displacement/02.psd",
   "textures/zuli/glass-displacement/03.psd",
   "textures/zuli/glass-displacement/04.psd",
   "textures/zuli/glass-displacement/05.psd",
+  "textures/zuli/glitch-textures-map/1.psd",
+  "textures/zuli/glitch-textures-map/33.psd",
+  "textures/zuli/glitch-textures-map/37.psd",
+  "textures/zuli/glitch-textures-map/42.psd",
+  "textures/zuli/glitch-textures-map/47.psd",
+  "textures/zuli/glitch-textures-map/51.psd",
+  "textures/zuli/glitch-textures-map/55.psd",
+  "textures/zuli/glitch-textures-map/README.md",
+  "textures/zuli/glitch-textures-map/cover.webp",
   "textures/zuli/grainy-film-frames/01.webp",
   "textures/zuli/grainy-film-frames/02.webp",
   "textures/zuli/grainy-film-frames/03.webp",
@@ -4667,6 +5576,13 @@
   "textures/zuli/grainy-film-frames/06.webp",
   "textures/zuli/grainy-film-frames/07.webp",
   "textures/zuli/grainy-film-frames/README.md",
+  "textures/zuli/halftone-textures-map/01.psd",
+  "textures/zuli/halftone-textures-map/02.psd",
+  "textures/zuli/halftone-textures-map/03.psd",
+  "textures/zuli/halftone-textures-map/04.psd",
+  "textures/zuli/halftone-textures-map/05.psd",
+  "textures/zuli/halftone-textures-map/README.md",
+  "textures/zuli/halftone-textures-map/cover.webp",
   "textures/zuli/halftone-textures-v02/01.webp",
   "textures/zuli/halftone-textures-v02/0113.webp",
   "textures/zuli/halftone-textures-v02/0153.webp",
@@ -4683,6 +5599,18 @@
   "textures/zuli/lightning-textures/07.webp",
   "textures/zuli/lightning-textures/08.webp",
   "textures/zuli/lightning-textures/09.webp",
+  "textures/zuli/liquid-map-textures-sample/1.psd",
+  "textures/zuli/liquid-map-textures-sample/10.psd",
+  "textures/zuli/liquid-map-textures-sample/2.psd",
+  "textures/zuli/liquid-map-textures-sample/3.psd",
+  "textures/zuli/liquid-map-textures-sample/4.psd",
+  "textures/zuli/liquid-map-textures-sample/5.psd",
+  "textures/zuli/liquid-map-textures-sample/6.psd",
+  "textures/zuli/liquid-map-textures-sample/7.psd",
+  "textures/zuli/liquid-map-textures-sample/8.psd",
+  "textures/zuli/liquid-map-textures-sample/9.psd",
+  "textures/zuli/liquid-map-textures-sample/README.md",
+  "textures/zuli/liquid-map-textures-sample/cover.webp",
   "textures/zuli/paper-textures-v04/Corision Printer/033.webp",
   "textures/zuli/paper-textures-v04/Corision Printer/036.webp",
   "textures/zuli/paper-textures-v04/Corision Printer/037.webp",
@@ -4726,6 +5654,51 @@
   "textures/zuli/printed-paper-textures/04.webp",
   "textures/zuli/printed-paper-textures/05.webp",
   "textures/zuli/printed-paper-textures/Guidelines.pdf",
+  "textures/zuli/y2k-crt-textures-sample/1.webp",
+  "textures/zuli/y2k-crt-textures-sample/2.webp",
+  "textures/zuli/y2k-crt-textures-sample/3.webp",
+  "textures/zuli/y2k-crt-textures-sample/4.webp",
+  "textures/zuli/y2k-crt-textures-sample/5.webp",
+  "textures/zuli/y2k-crt-textures-sample/README.md",
+  "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/1.webp",
+  "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/2.webp",
+  "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/3.webp",
+  "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/4.webp",
+  "textures/zuli/y2k-textures-collection/Black Torn Paper Textures/5.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/1.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/10.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/2.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/3.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/4.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/5.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/6.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/7.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/8.webp",
+  "textures/zuli/y2k-textures-collection/Dust Textures/9.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/001.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/002.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/003.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/004.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/005.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/006.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/007.webp",
+  "textures/zuli/y2k-textures-collection/Glass Textures/READ ME.txt",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/01.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/02.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/03.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/04.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/05.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/06.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/07.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/08.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/09.webp",
+  "textures/zuli/y2k-textures-collection/Halftone Textures/10.webp",
+  "textures/zuli/y2k-textures-collection/README.md",
+  "textures/zuli/y2k-textures-collection/Vintage Paper Textures/1.webp",
+  "textures/zuli/y2k-textures-collection/Vintage Paper Textures/2.webp",
+  "textures/zuli/y2k-textures-collection/Vintage Paper Textures/3.webp",
+  "textures/zuli/y2k-textures-collection/Vintage Paper Textures/4.webp",
+  "textures/zuli/y2k-textures-collection/Vintage Paper Textures/5.webp",
   "type/zuli/luter/Luter.otf",
   "type/zuli/luter/Luter.ttf",
   "type/zuli/luter/READ.txt",
@@ -4753,15 +5726,15 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1814359615,
-  "files": 677
+  "bytes": 2719266135,
+  "files": 816
  },
  "types": {
-  "effects": 35,
-  "elements": 416,
-  "mockups": 15,
-  "overlays": 28,
-  "textures": 157,
+  "effects": 47,
+  "elements": 440,
+  "mockups": 21,
+  "overlays": 36,
+  "textures": 246,
   "type": 22
  }
 }
