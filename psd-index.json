@@ -1,0 +1,305 @@
+{
+  "release": "psd-masters-2026-12",
+  "release_url": "https://github.com/GBS-2805/ds-assets/releases/tag/psd-masters-2026-12",
+  "note": "PSD masters moved out of git history; .webp twins remain in textures/zuli/<pack>/.",
+  "count": 37,
+  "total_bytes": 994264628,
+  "files": [
+    {
+      "path": "textures/zuli/glass-displacement/01.psd",
+      "pack": "glass-displacement",
+      "asset": "glass-displacement__01.psd",
+      "bytes": 24309280,
+      "sha256": "9a7bfc7dad1db39e3a5cb27215fb5ffc6919bee73a576684d4e3072976dcd8ad",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glass-displacement__01.psd"
+    },
+    {
+      "path": "textures/zuli/glass-displacement/02.psd",
+      "pack": "glass-displacement",
+      "asset": "glass-displacement__02.psd",
+      "bytes": 24289104,
+      "sha256": "7eba0cb98f9e424d8cd17ffc7ca96d5db7dd851f1bb875fd4c57299243855726",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glass-displacement__02.psd"
+    },
+    {
+      "path": "textures/zuli/glass-displacement/03.psd",
+      "pack": "glass-displacement",
+      "asset": "glass-displacement__03.psd",
+      "bytes": 24577543,
+      "sha256": "2b32d0e3727259550685958bf2d1a2a7b0b1e0697e485cedad36eaed783808bb",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glass-displacement__03.psd"
+    },
+    {
+      "path": "textures/zuli/glass-displacement/04.psd",
+      "pack": "glass-displacement",
+      "asset": "glass-displacement__04.psd",
+      "bytes": 25092259,
+      "sha256": "64abfecd97d8499d8906af0cc8a1c84e512084121435ec976ab0746b3fec8d21",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glass-displacement__04.psd"
+    },
+    {
+      "path": "textures/zuli/glass-displacement/05.psd",
+      "pack": "glass-displacement",
+      "asset": "glass-displacement__05.psd",
+      "bytes": 24352865,
+      "sha256": "897c6b5500fadbc224c3916bc200c3d8e38ab0420154d8586eea7a0a8c0a6873",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glass-displacement__05.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/1.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__1.psd",
+      "bytes": 2134664,
+      "sha256": "7490b9b5a71eae4160777f8c4b988847108fcdcc3763865566d67e8b652d4f2a",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__1.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/33.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__33.psd",
+      "bytes": 2189860,
+      "sha256": "a27340e6bb1a4048c7f7c2c72b92f1da5b8e9a5b766ff82f8a40b26a138d7542",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__33.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/37.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__37.psd",
+      "bytes": 1779292,
+      "sha256": "fecde1de335c028112f8d3a0f0b9f57efef918ed4c1f274e8c6ebbd9e7f7c1ca",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__37.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/42.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__42.psd",
+      "bytes": 2190628,
+      "sha256": "d66fbe3c60007f213eaccd37886171eb7e17c424d261477580cd34f793458153",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__42.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/47.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__47.psd",
+      "bytes": 769709,
+      "sha256": "541673df85b4cdb0f505a20cb5a5ee7210666deeb011cecbb2ad9cb738d643c8",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__47.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/51.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__51.psd",
+      "bytes": 1430721,
+      "sha256": "6bd7783842b3ba8d95327f8b8c64c03debe5cb9392b25c3c418f102e8db14a5b",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__51.psd"
+    },
+    {
+      "path": "textures/zuli/glitch-textures-map/55.psd",
+      "pack": "glitch-textures-map",
+      "asset": "glitch-textures-map__55.psd",
+      "bytes": 932482,
+      "sha256": "f3917488a741815b872a78a285e982bdad530d8fc0f1773f68c169fefb569b2d",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/glitch-textures-map__55.psd"
+    },
+    {
+      "path": "textures/zuli/halftone-textures-map/01.psd",
+      "pack": "halftone-textures-map",
+      "asset": "halftone-textures-map__01.psd",
+      "bytes": 26862726,
+      "sha256": "76c04b356ace8019341238e9884f03d4730edd5b5fe76a39d7f788596232ceaf",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/halftone-textures-map__01.psd"
+    },
+    {
+      "path": "textures/zuli/halftone-textures-map/02.psd",
+      "pack": "halftone-textures-map",
+      "asset": "halftone-textures-map__02.psd",
+      "bytes": 25513100,
+      "sha256": "9a35220316e1e72eb8eb7928ef0498aead1c375ccb0c96b3f59fb82b19d84430",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/halftone-textures-map__02.psd"
+    },
+    {
+      "path": "textures/zuli/halftone-textures-map/03.psd",
+      "pack": "halftone-textures-map",
+      "asset": "halftone-textures-map__03.psd",
+      "bytes": 24752899,
+      "sha256": "a2ed85ca254fe5b30553f2683adbd35d6f0a234e230ffc666559738fa16fb000",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/halftone-textures-map__03.psd"
+    },
+    {
+      "path": "textures/zuli/halftone-textures-map/04.psd",
+      "pack": "halftone-textures-map",
+      "asset": "halftone-textures-map__04.psd",
+      "bytes": 26063217,
+      "sha256": "62ab5ababbf2e233aaae07acc1ae6a2ad796ad8fe4f798f1d0efc3f961fbe66c",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/halftone-textures-map__04.psd"
+    },
+    {
+      "path": "textures/zuli/halftone-textures-map/05.psd",
+      "pack": "halftone-textures-map",
+      "asset": "halftone-textures-map__05.psd",
+      "bytes": 19965336,
+      "sha256": "01e80bfc65f30ab24d4ba3b9f6421376f173b030a2de74dcdb3d0447eed92d6a",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/halftone-textures-map__05.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/1.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__1.psd",
+      "bytes": 38950975,
+      "sha256": "c7918d85b142d317edbfdad2334c82e70021e8685a333cc5efded7780a9a53c7",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__1.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/10.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__10.psd",
+      "bytes": 33029090,
+      "sha256": "7f0e557a8a27a2d50dcb1edffba17e9afc65b2ac0c2677c812c3ee44c0fab01e",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__10.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/2.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__2.psd",
+      "bytes": 45631244,
+      "sha256": "01453b8688665d14dc2585d0db48cd0d415d3e4d15ada0da6edc9b2fc1f47e0d",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__2.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/3.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__3.psd",
+      "bytes": 56795556,
+      "sha256": "cb1d6683d2753337ab37cba47b8b10131ec6a94e3be95bc95ad702345dd982a8",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__3.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/4.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__4.psd",
+      "bytes": 44841488,
+      "sha256": "3038c351164e55ad414c2a43e4e98ce80e01d5266bd01ca060be2363717823fd",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__4.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/5.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__5.psd",
+      "bytes": 48347259,
+      "sha256": "253bb58539059f2797dc3b5c11e1ded590765689c31eabc74410d7164a8abdba",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__5.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/6.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__6.psd",
+      "bytes": 26347414,
+      "sha256": "e28528542d924614e2733b963ff8c7f627e20ded34d821a5273c15145ed5c716",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__6.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/7.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__7.psd",
+      "bytes": 54770306,
+      "sha256": "f766166c17f88d20b1b144303eb4d70dde17b784d248bf2a9886dd7111149082",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__7.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/8.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__8.psd",
+      "bytes": 54006894,
+      "sha256": "a382dbe5c55606f156cfdec806dd5bbefdeccc379b6d124a5c4d18b86bba04c6",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__8.psd"
+    },
+    {
+      "path": "textures/zuli/liquid-map-textures-sample/9.psd",
+      "pack": "liquid-map-textures-sample",
+      "asset": "liquid-map-textures-sample__9.psd",
+      "bytes": 32239560,
+      "sha256": "dc2c1ad5ac2fe30797a86d56534980392ed36493b922d603613627b5d0a08f8a",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/liquid-map-textures-sample__9.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/01.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__01.psd",
+      "bytes": 26970871,
+      "sha256": "400fa2d2f5d89b7db2fc450e9862dce80c385660066264b4134009f1125fb4a4",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__01.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/02.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__02.psd",
+      "bytes": 28708236,
+      "sha256": "ebd7f306d845430fb048cd11a914630cd0a296497e90f656c326c5db6683626c",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__02.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/03.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__03.psd",
+      "bytes": 31300098,
+      "sha256": "8fccc73b21c756802ea184e885140fcc0d9a7663188a965481af39f556007ed5",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__03.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/04.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__04.psd",
+      "bytes": 30865281,
+      "sha256": "eae092cf516dd3c51e8fe8e1bc047e86ebe404cd50a45ce742542addfe53ab12",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__04.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/05.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__05.psd",
+      "bytes": 27811731,
+      "sha256": "fab17381f2acf541ab8ee639cfe983da0af48c43820cff28588163dbcb9717bd",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__05.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/06.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__06.psd",
+      "bytes": 31649931,
+      "sha256": "6a09e51f2942f4c0fd8385e6d9a72d02a289f92e7350da9e9da6bf81f2c3a9bf",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__06.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/07.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__07.psd",
+      "bytes": 31955455,
+      "sha256": "4fe3b26e2819860ea14ccf865794899e068df52c32782ac5d7de72606b0731b6",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__07.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/08.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__08.psd",
+      "bytes": 28784750,
+      "sha256": "fb2391d9830a75f81368c6cc99870d7b8a7fa2231e9da06202563a1585e411ce",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__08.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/09.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__09.psd",
+      "bytes": 29854156,
+      "sha256": "f5bf203e0156f11c8e4d4aac2c75a795adea75b5e520069e8fbae3bd74aa2982",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__09.psd"
+    },
+    {
+      "path": "textures/zuli/plastic-textures-map/10.psd",
+      "pack": "plastic-textures-map",
+      "asset": "plastic-textures-map__10.psd",
+      "bytes": 34198648,
+      "sha256": "0d8b86054bcb130fa30d22008ea936f6b7f038c36805d71aa9c24b97f6374f36",
+      "url": "https://github.com/GBS-2805/ds-assets/releases/download/psd-masters-2026-12/plastic-textures-map__10.psd"
+    }
+  ]
+}
