@@ -1,7 +1,7 @@
 {
  "base": "https://raw.githubusercontent.com/GBS-2805/ds-assets/main",
  "brands": {
-  "design-syndrome": 319,
+  "design-syndrome": 320,
   "lallemand": 9,
   "pixelbuddha": 115,
   "zuli": 347
@@ -54,6 +54,12 @@
    "bytes": 201762,
    "width": 2500,
    "height": 2500
+  },
+  {
+   "path": "effects/design-syndrome/gradient-map/gradient-ramps.webp",
+   "bytes": 21566,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "effects/design-syndrome/hard-press/License Agreement.txt",
@@ -4787,6 +4793,7 @@
   "effects/design-syndrome/gradient-map/License Agreement.txt",
   "effects/design-syndrome/gradient-map/cover.jpg",
   "effects/design-syndrome/gradient-map/cover.webp",
+  "effects/design-syndrome/gradient-map/gradient-ramps.webp",
   "effects/design-syndrome/hard-press/License Agreement.txt",
   "effects/design-syndrome/hard-press/README.md",
   "effects/design-syndrome/hard-press/cover.webp",
@@ -5579,11 +5586,11 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725804438,
-  "files": 795
+  "bytes": 1725826004,
+  "files": 796
  },
  "types": {
-  "effects": 54,
+  "effects": 55,
   "elements": 440,
   "mockups": 21,
   "overlays": 36,
