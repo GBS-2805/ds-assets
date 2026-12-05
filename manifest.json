@@ -1,7 +1,7 @@
 {
  "base": "https://raw.githubusercontent.com/GBS-2805/ds-assets/main",
  "brands": {
-  "design-syndrome": 318,
+  "design-syndrome": 319,
   "lallemand": 9,
   "pixelbuddha": 115,
   "zuli": 347
@@ -66,6 +66,12 @@
    "bytes": 1472,
    "width": null,
    "height": null
+  },
+  {
+   "path": "effects/design-syndrome/hard-press/cover.webp",
+   "bytes": 62812,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "effects/lallemand/acid-design-gradients/How to install.txt",
@@ -4783,6 +4789,7 @@
   "effects/design-syndrome/gradient-map/cover.webp",
   "effects/design-syndrome/hard-press/License Agreement.txt",
   "effects/design-syndrome/hard-press/README.md",
+  "effects/design-syndrome/hard-press/cover.webp",
   "effects/lallemand/acid-design-gradients/How to install.txt",
   "effects/lallemand/acid-design-gradients/README.md",
   "effects/lallemand/acid-design-gradients/acid-design-gradients.grd",
@@ -5572,11 +5579,11 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725741626,
-  "files": 794
+  "bytes": 1725804438,
+  "files": 795
  },
  "types": {
-  "effects": 53,
+  "effects": 54,
   "elements": 440,
   "mockups": 21,
   "overlays": 36,
