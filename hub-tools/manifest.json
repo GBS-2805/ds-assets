@@ -15,7 +15,7 @@
   },
   {
    "path": "README.md",
-   "bytes": 2560,
+   "bytes": 2574,
    "width": null,
    "height": null
   },
@@ -3003,7 +3003,7 @@
   },
   {
    "path": "mkmanifest.py",
-   "bytes": 4674,
+   "bytes": 4687,
    "width": null,
    "height": null
   },
@@ -5589,11 +5589,11 @@
   "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf",
   "type/zuli/y2k-typeface/cover.webp"
  ],
- "generated_from_commit": "85db980",
+ "generated_from_commit": "226366d",
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725830742,
+  "bytes": 1725830769,
   "files": 797
  },
  "types": {
