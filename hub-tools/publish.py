@@ -17,8 +17,10 @@ Gates before upload:
      If that revision cannot be read the gate fails closed: with no baseline
      there is nothing to compare, so publishing is refused unless
      --allow-missing-baseline says to go ahead without the comparison.
-After uploading it fetches the raw file back by revision and fails unless those
-bytes match. --dry-run stops after the gates.
+After uploading it compares the revision it read before the upload with the one the
+gist reports afterwards, says plainly when no new revision was created, and fetches
+the raw file back by revision, failing unless those bytes match.
+--dry-run stops after the gates.
 """
 import glob, hashlib, os, re, shutil, subprocess, sys, tempfile, time, urllib.request
 
@@ -105,12 +107,15 @@ def no_baseline(why, allow):
                '  so publishing is refused unless --allow-missing-baseline is given')
     if allow:
         print('warning: ' + message, flush=True)
-        return
+        return None
     die(message)
 
 
 def check_template(current, gh, allow, allow_missing):
-    """Refuse a hub whose template bytes differ from the published revision."""
+    """Refuse a hub whose template bytes differ from the published revision.
+
+    Returns the revision read from the gist, or None when the gate was bypassed
+    with no baseline, so the upload step can tell whether it changed anything."""
     say('3/4', 'template check')
     try:
         rev = gist_revision(gh)
@@ -124,7 +129,7 @@ def check_template(current, gh, allow, allow_missing):
     before, after = template_bytes(published), template_bytes(current)
     if before == after:
         print(f'template matches published revision {rev}', flush=True)
-        return
+        return rev
     offset = next((i for i, (x, y) in enumerate(zip(before, after)) if x != y),
                   min(len(before), len(after)))
     message = (f'hand edit outside the sections regen owns\n'
@@ -135,11 +140,11 @@ def check_template(current, gh, allow, allow_missing):
                '  if it is intended, rerun with --allow-template-edits')
     if allow:
         print('warning: ' + message, flush=True)
-    else:
-        die(message)
+        return rev
+    die(message)
 
 
-def upload(hub, current, gh):
+def upload(hub, current, gh, before_rev):
     say('4/4', 'upload and read-back')
     try:
         subprocess.run([gh, 'gist', 'edit', GIST, '-f', FILE, hub], cwd=HERE, check=True)
@@ -159,7 +164,15 @@ def upload(hub, current, gh):
         die(f'published bytes do not match {os.path.basename(hub)} '
             f'({len(got)} vs {len(current)} B): {url}')
 
-    print(f'published revision {rev}')
+    if before_rev is None:
+        print(f'published revision {rev} (the previous revision was not read, '
+              'so a change cannot be confirmed)')
+    elif rev == before_rev:
+        print(f'gist unchanged: revision {rev} is still the head, no new revision was '
+              f'created ({len(current)} B, identical to what was already published)',
+              flush=True)
+    else:
+        print(f'published revision {rev} (replaces {before_rev})', flush=True)
     print(f'https://gist.githack.com/{USER}/{GIST}/raw/{rev}/{FILE}#p0')
     print(f'verified read-back  sha256 {hashlib.sha256(current).hexdigest()}  {len(current)} B')
 
@@ -179,11 +192,11 @@ def main():
     check_data()
     current = fresh_regen(hub)
     gh = gh_bin()
-    check_template(current, gh, allow, allow_missing)
+    before_rev = check_template(current, gh, allow, allow_missing)
     if dry:
         print('dry run: gates passed, not uploading')
         return
-    upload(hub, current, gh)
+    upload(hub, current, gh, before_rev)
 
 
 if __name__ == '__main__':
