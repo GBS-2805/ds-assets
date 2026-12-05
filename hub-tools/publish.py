@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Publish the hub to its gist, but only a checked, fresh build.
 
-  python3 publish.py [--dry-run] [--allow-template-edits] [hub.html]
+  python3 publish.py [--dry-run] [--allow-template-edits]
+                     [--allow-missing-baseline] [hub.html]
 
 Gates before upload:
   1. check_copies.py - both data copies match ds-assets, and the manifest
@@ -13,6 +14,9 @@ Gates before upload:
      and script array that regen rewrites - must match the revision already on
      the gist. A difference there is a hand edit regen copies through, so
      publishing is refused unless --allow-template-edits says it is intended.
+     If that revision cannot be read the gate fails closed: with no baseline
+     there is nothing to compare, so publishing is refused unless
+     --allow-missing-baseline says to go ahead without the comparison.
 After uploading it fetches the raw file back by revision and fails unless those
 bytes match. --dry-run stops after the gates.
 """
@@ -91,18 +95,32 @@ def template_bytes(data):
     return OWNED.sub('', data.decode('utf-8')).encode()
 
 
-def check_template(current, gh, allow):
+def no_baseline(why, allow):
+    """No published template to compare with: refuse, or warn under the flag."""
+    message = (f'the template cannot be checked against what is published: {why}\n'
+               '  the gate compares the page head and markup outside the sections regen '
+               'owns with the revision on the gist;\n'
+               '  without that revision the comparison is skipped and hand edits would ship '
+               'unchecked,\n'
+               '  so publishing is refused unless --allow-missing-baseline is given')
+    if allow:
+        print('warning: ' + message, flush=True)
+        return
+    die(message)
+
+
+def check_template(current, gh, allow, allow_missing):
     """Refuse a hub whose template bytes differ from the published revision."""
     say('3/4', 'template check')
     try:
         rev = gist_revision(gh)
     except subprocess.CalledProcessError as e:
-        print(f'note: cannot read the published revision ({e}); skipping the template check')
-        return
+        return no_baseline(f'cannot read the published revision ({e})', allow_missing)
+    if not rev:
+        return no_baseline('the gist reports no published revision', allow_missing)
     published = fetch(raw_url(rev))
     if not published:
-        print('note: published revision unreachable; skipping the template check')
-        return
+        return no_baseline(f'published revision {rev} is unreachable', allow_missing)
     before, after = template_bytes(published), template_bytes(current)
     if before == after:
         print(f'template matches published revision {rev}', flush=True)
@@ -147,19 +165,21 @@ def upload(hub, current, gh):
 
 
 def main():
-    flags = {'--dry-run', '--allow-template-edits'}
+    flags = {'--dry-run', '--allow-template-edits', '--allow-missing-baseline'}
     dry = '--dry-run' in sys.argv
     allow = '--allow-template-edits' in sys.argv
+    allow_missing = '--allow-missing-baseline' in sys.argv
     args = [a for a in sys.argv[1:] if a not in flags]
     if len(args) > 1:
-        sys.exit('usage: publish.py [--dry-run] [--allow-template-edits] [hub.html]')
+        sys.exit('usage: publish.py [--dry-run] [--allow-template-edits] '
+                 '[--allow-missing-baseline] [hub.html]')
     hub = os.path.abspath(args[0] if args else os.path.join(HERE, 'hub.html'))
     if not os.path.exists(hub):
         sys.exit('no such file: ' + hub)
     check_data()
     current = fresh_regen(hub)
     gh = gh_bin()
-    check_template(current, gh, allow)
+    check_template(current, gh, allow, allow_missing)
     if dry:
         print('dry run: gates passed, not uploading')
         return
