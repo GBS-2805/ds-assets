@@ -4,7 +4,7 @@
   "design-syndrome": 318,
   "lallemand": 9,
   "pixelbuddha": 115,
-  "zuli": 344
+  "zuli": 347
  },
  "entries": [
   {
@@ -282,6 +282,12 @@
    "bytes": 1570080,
    "width": null,
    "height": null
+  },
+  {
+   "path": "effects/zuli/metal-scratches-brushes/cover.webp",
+   "bytes": 194554,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "effects/zuli/plastisol-effects/Guidelines.pdf",
@@ -3944,6 +3950,12 @@
    "height": null
   },
   {
+   "path": "textures/zuli/glass-displacement/cover.webp",
+   "bytes": 159442,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "textures/zuli/glitch-textures-map/README.md",
    "bytes": 952,
    "width": null,
@@ -4224,6 +4236,12 @@
    "bytes": 846,
    "width": null,
    "height": null
+  },
+  {
+   "path": "textures/zuli/plastic-textures-map/cover.webp",
+   "bytes": 67240,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "textures/zuli/plastic-wrap/01.webp",
@@ -4801,6 +4819,7 @@
   "effects/zuli/heatmap-color-gradients/1F.grd",
   "effects/zuli/heatmap-color-gradients/SAMPLES.webp",
   "effects/zuli/metal-scratches-brushes/FRee Pack.abr",
+  "effects/zuli/metal-scratches-brushes/cover.webp",
   "effects/zuli/plastisol-effects/Guidelines.pdf",
   "effects/zuli/plastisol-effects/Help.pdf",
   "effects/zuli/plastisol-effects/Patterns Textures.pat",
@@ -5411,6 +5430,7 @@
   "textures/zuli/fisheye-textures-200-sample/06.webp",
   "textures/zuli/fisheye-textures-200-sample/README.md",
   "textures/zuli/glass-displacement/README.md",
+  "textures/zuli/glass-displacement/cover.webp",
   "textures/zuli/glitch-textures-map/README.md",
   "textures/zuli/glitch-textures-map/cover.webp",
   "textures/zuli/grainy-film-frames/01.webp",
@@ -5458,6 +5478,7 @@
   "textures/zuli/paper-textures-v04/Light-Noise/098.webp",
   "textures/zuli/paper-textures-v04/Light-Noise/099.webp",
   "textures/zuli/plastic-textures-map/README.md",
+  "textures/zuli/plastic-textures-map/cover.webp",
   "textures/zuli/plastic-wrap/01.webp",
   "textures/zuli/plastic-wrap/02.webp",
   "textures/zuli/plastic-wrap/03.webp",
@@ -5551,15 +5572,15 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725320390,
-  "files": 791
+  "bytes": 1725741626,
+  "files": 794
  },
  "types": {
-  "effects": 52,
+  "effects": 53,
   "elements": 440,
   "mockups": 21,
   "overlays": 36,
-  "textures": 211,
+  "textures": 213,
   "type": 26
  }
 }
