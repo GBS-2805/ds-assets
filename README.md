@@ -3,7 +3,7 @@ Multi-brand asset library, hosted raw for the editor app. Layout is type-first: 
 
 Load by URL: `https://raw.githubusercontent.com/GBS-2805/ds-assets/main/<path>` (CORS is open).
 Percent-encode each segment first: 307 filenames contain spaces, and the `tunr` fonts carry a mis-encoded `®` (`TUN┬«-Bold.otf`), so a raw `base + path` concatenation 404s. All paths resolve once encoded.
-Index every file: [`manifest.json`](manifest.json) — 782 entries, generated from the tree at `generated_from_commit`.
+Index every file: [`manifest.json`](manifest.json) — 791 entries, generated from the tree at `generated_from_commit`.
 
 - `entries` — one object per file: `path`, `bytes`, `width`, `height`. `width`/`height` are pixels for raster images and PSDs, `viewBox` units for SVG, and `null` for text, fonts, gradients, PDF/AI/EPS and the single MP4, so the app can filter and lay out a shelf without downloading anything.
 - `files` — the same paths as a flat array, for `base + path` use.
@@ -11,6 +11,6 @@ Index every file: [`manifest.json`](manifest.json) — 782 entries, generated fr
 
 `manifest.json` does not index itself, and two non-asset directories are deliberately left out: `_pull-gallery/` (candidate cover thumbs) and `draft/`.
 
-Brands: `design-syndrome` (318 files), `zuli` (336), `pixelbuddha` (115), `lallemand` (8).
+Brands: `design-syndrome` (318 files), `zuli` (344), `pixelbuddha` (115), `lallemand` (9).
 
 Brand `zuli`: packs claimed from the free/sample listings on [zuli.gumroad.com](https://zuli.gumroad.com). Sample zips are the seller's free tiers and are personal-use-only per zuli's sample terms; full commercial versions live on the store. Oversized packs that exceed the download route stay Gumroad-only and are listed in the ledger with their gumroad.com/d links.
