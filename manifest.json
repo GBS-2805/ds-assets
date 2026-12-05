@@ -15,7 +15,7 @@
   },
   {
    "path": "README.md",
-   "bytes": 2496,
+   "bytes": 2532,
    "width": null,
    "height": null
   },
@@ -3002,6 +3002,12 @@
    "height": 1440
   },
   {
+   "path": "mkmanifest.py",
+   "bytes": 4674,
+   "width": null,
+   "height": null
+  },
+  {
    "path": "mockups/zuli/a4-poster-mockup/preview.webp",
    "bytes": 2277012,
    "width": 4000,
@@ -5284,6 +5290,7 @@
   "elements/zuli/y2k-pack-collection/Typeface/Vanosky/Vanosky.otf",
   "elements/zuli/y2k-vector-shapes/1.ai",
   "elements/zuli/y2k-vector-shapes/1.webp",
+  "mkmanifest.py",
   "mockups/zuli/a4-poster-mockup/preview.webp",
   "mockups/zuli/mirror-mockups/README.md",
   "mockups/zuli/mirror-mockups/cover.webp",
@@ -5582,12 +5589,12 @@
   "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf",
   "type/zuli/y2k-typeface/cover.webp"
  ],
- "generated_from_commit": "68745aa42fed954fde18cc51db42b94641d4e5c8",
+ "generated_from_commit": "1b09ef2",
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725826004,
-  "files": 796
+  "bytes": 1725830714,
+  "files": 797
  },
  "types": {
   "effects": 55,
