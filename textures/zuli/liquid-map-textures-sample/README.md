@@ -2,23 +2,17 @@
 
 züli — free pack from +50 Free Liquid Map Textures (`8be3cb9b8af0546ff7693f34f5f77046`), mirrored from a claimed download.
 
-Ten layered Photoshop documents (33-57 MB each), committed unmodified.
+Ten layered Photoshop documents (26–57 MB each, 434,959,786 bytes total).
 
-| File | Bytes |
+They are Release assets rather than repository files, so the masters stay downloadable without
+sitting in git history: get them from [`psd-masters-2026-12`](https://github.com/GBS-2805/ds-assets/releases/tag/psd-masters-2026-12) as
+`liquid-map-textures-sample__<name>.psd`, with every path, size and SHA-256 mapped in [`psd-index.json`](../../../psd-index.json).
+
+| File in this pack | Bytes |
 | --- | --- |
-| `1.psd` | 38,950,975 |
-| `10.psd` | 33,029,090 |
-| `2.psd` | 45,631,244 |
-| `3.psd` | 56,795,556 |
-| `4.psd` | 44,841,488 |
-| `5.psd` | 48,347,259 |
-| `6.psd` | 26,347,414 |
-| `7.psd` | 54,770,306 |
-| `8.psd` | 54,006,894 |
-| `9.psd` | 32,239,560 |
+| `cover.webp` | 179,548 |
 
-**10 files, 434,959,786 bytes.**
-Contents: 10 psd.
+**1 artwork file, 179,548 bytes**, plus this README. Contents: webp cover; the masters (434,959,786 bytes) live in the Release.
 
 ## Source
 

@@ -2,20 +2,17 @@
 
 züli — free pack from Free Glitch Textures Map Pack (`47c3671ec117863e206e45d21d6b43be`), mirrored from a claimed download.
 
-Seven layered Photoshop documents (0.8-2.2 MB each), committed unmodified.
+Seven layered Photoshop documents (0.8–2.2 MB each, 11,427,356 bytes total).
 
-| File | Bytes |
+They are Release assets rather than repository files, so the masters stay downloadable without
+sitting in git history: get them from [`psd-masters-2026-12`](https://github.com/GBS-2805/ds-assets/releases/tag/psd-masters-2026-12) as
+`glitch-textures-map__<name>.psd`, with every path, size and SHA-256 mapped in [`psd-index.json`](../../../psd-index.json).
+
+| File in this pack | Bytes |
 | --- | --- |
-| `1.psd` | 2,134,664 |
-| `33.psd` | 2,189,860 |
-| `37.psd` | 1,779,292 |
-| `42.psd` | 2,190,628 |
-| `47.psd` | 769,709 |
-| `51.psd` | 1,430,721 |
-| `55.psd` | 932,482 |
+| `cover.webp` | 267,490 |
 
-**7 files, 11,427,356 bytes.**
-Contents: 7 psd.
+**1 artwork file, 267,490 bytes**, plus this README. Contents: webp cover; the masters (11,427,356 bytes) live in the Release.
 
 ## Source
 

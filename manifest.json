@@ -4,18 +4,18 @@
   "design-syndrome": 318,
   "lallemand": 8,
   "pixelbuddha": 115,
-  "zuli": 371
+  "zuli": 336
  },
  "entries": [
   {
    "path": "LEDGER.md",
-   "bytes": 23638,
+   "bytes": 26116,
    "width": null,
    "height": null
   },
   {
    "path": "README.md",
-   "bytes": 2500,
+   "bytes": 2496,
    "width": null,
    "height": null
   },
@@ -3296,6 +3296,12 @@
    "height": null
   },
   {
+   "path": "psd-index.json",
+   "bytes": 14721,
+   "width": null,
+   "height": null
+  },
+  {
    "path": "textures/design-syndrome/papercut/DESIGN-SYNDROME..jpg",
    "bytes": 302748,
    "width": 2500,
@@ -3902,80 +3908,14 @@
    "height": null
   },
   {
-   "path": "textures/zuli/glass-displacement/01.psd",
-   "bytes": 24309280,
-   "width": 2048,
-   "height": 2048
-  },
-  {
-   "path": "textures/zuli/glass-displacement/02.psd",
-   "bytes": 24289104,
-   "width": 2048,
-   "height": 2048
-  },
-  {
-   "path": "textures/zuli/glass-displacement/03.psd",
-   "bytes": 24577543,
-   "width": 2048,
-   "height": 2048
-  },
-  {
-   "path": "textures/zuli/glass-displacement/04.psd",
-   "bytes": 25092259,
-   "width": 2048,
-   "height": 2048
-  },
-  {
-   "path": "textures/zuli/glass-displacement/05.psd",
-   "bytes": 24352865,
-   "width": 2048,
-   "height": 2048
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/1.psd",
-   "bytes": 2134664,
-   "width": 706,
-   "height": 1010
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/33.psd",
-   "bytes": 2189860,
-   "width": 736,
-   "height": 981
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/37.psd",
-   "bytes": 1779292,
-   "width": 736,
-   "height": 892
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/42.psd",
-   "bytes": 2190628,
-   "width": 736,
-   "height": 981
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/47.psd",
-   "bytes": 769709,
-   "width": 736,
-   "height": 1015
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/51.psd",
-   "bytes": 1430721,
-   "width": 640,
-   "height": 1138
-  },
-  {
-   "path": "textures/zuli/glitch-textures-map/55.psd",
-   "bytes": 932482,
-   "width": 736,
-   "height": 414
+   "path": "textures/zuli/glass-displacement/README.md",
+   "bytes": 849,
+   "width": null,
+   "height": null
   },
   {
    "path": "textures/zuli/glitch-textures-map/README.md",
-   "bytes": 642,
+   "bytes": 952,
    "width": null,
    "height": null
   },
@@ -4034,38 +3974,8 @@
    "height": null
   },
   {
-   "path": "textures/zuli/halftone-textures-map/01.psd",
-   "bytes": 26862726,
-   "width": 3000,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/halftone-textures-map/02.psd",
-   "bytes": 25513100,
-   "width": 3000,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/halftone-textures-map/03.psd",
-   "bytes": 24752899,
-   "width": 3000,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/halftone-textures-map/04.psd",
-   "bytes": 26063217,
-   "width": 3000,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/halftone-textures-map/05.psd",
-   "bytes": 19965336,
-   "width": 3000,
-   "height": 3000
-  },
-  {
    "path": "textures/zuli/halftone-textures-map/README.md",
-   "bytes": 604,
+   "bytes": 961,
    "width": null,
    "height": null
   },
@@ -4172,68 +4082,8 @@
    "height": 4000
   },
   {
-   "path": "textures/zuli/liquid-map-textures-sample/1.psd",
-   "bytes": 38950975,
-   "width": 3000,
-   "height": 4500
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/10.psd",
-   "bytes": 33029090,
-   "width": 1937,
-   "height": 3023
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/2.psd",
-   "bytes": 45631244,
-   "width": 3000,
-   "height": 4500
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/3.psd",
-   "bytes": 56795556,
-   "width": 3000,
-   "height": 4500
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/4.psd",
-   "bytes": 44841488,
-   "width": 6000,
-   "height": 4000
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/5.psd",
-   "bytes": 48347259,
-   "width": 3000,
-   "height": 4500
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/6.psd",
-   "bytes": 26347414,
-   "width": 2100,
-   "height": 3150
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/7.psd",
-   "bytes": 54770306,
-   "width": 4500,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/8.psd",
-   "bytes": 54006894,
-   "width": 4500,
-   "height": 3000
-  },
-  {
-   "path": "textures/zuli/liquid-map-textures-sample/9.psd",
-   "bytes": 32239560,
-   "width": 3150,
-   "height": 2100
-  },
-  {
    "path": "textures/zuli/liquid-map-textures-sample/README.md",
-   "bytes": 721,
+   "bytes": 956,
    "width": null,
    "height": null
   },
@@ -4340,64 +4190,10 @@
    "height": 4000
   },
   {
-   "path": "textures/zuli/plastic-textures-map/01.psd",
-   "bytes": 26970871,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/02.psd",
-   "bytes": 28708236,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/03.psd",
-   "bytes": 31300098,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/04.psd",
-   "bytes": 30865281,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/05.psd",
-   "bytes": 27811731,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/06.psd",
-   "bytes": 31649931,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/07.psd",
-   "bytes": 31955455,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/08.psd",
-   "bytes": 28784750,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/09.psd",
-   "bytes": 29854156,
-   "width": 4267,
-   "height": 4267
-  },
-  {
-   "path": "textures/zuli/plastic-textures-map/10.psd",
-   "bytes": 34198648,
-   "width": 4267,
-   "height": 4267
+   "path": "textures/zuli/plastic-textures-map/README.md",
+   "bytes": 846,
+   "width": null,
+   "height": null
   },
   {
    "path": "textures/zuli/plastic-wrap/01.webp",
@@ -5453,6 +5249,7 @@
   "overlays/zuli/grainy-film-frames-sample/08.webp",
   "overlays/zuli/grainy-film-frames-sample/09.webp",
   "overlays/zuli/grainy-film-frames-sample/README.md",
+  "psd-index.json",
   "textures/design-syndrome/papercut/DESIGN-SYNDROME..jpg",
   "textures/design-syndrome/papercut/DESIGN-SYNDROME..webp",
   "textures/design-syndrome/papercut/License Agreement.txt",
@@ -5554,18 +5351,7 @@
   "textures/zuli/fisheye-textures-200-sample/05.webp",
   "textures/zuli/fisheye-textures-200-sample/06.webp",
   "textures/zuli/fisheye-textures-200-sample/README.md",
-  "textures/zuli/glass-displacement/01.psd",
-  "textures/zuli/glass-displacement/02.psd",
-  "textures/zuli/glass-displacement/03.psd",
-  "textures/zuli/glass-displacement/04.psd",
-  "textures/zuli/glass-displacement/05.psd",
-  "textures/zuli/glitch-textures-map/1.psd",
-  "textures/zuli/glitch-textures-map/33.psd",
-  "textures/zuli/glitch-textures-map/37.psd",
-  "textures/zuli/glitch-textures-map/42.psd",
-  "textures/zuli/glitch-textures-map/47.psd",
-  "textures/zuli/glitch-textures-map/51.psd",
-  "textures/zuli/glitch-textures-map/55.psd",
+  "textures/zuli/glass-displacement/README.md",
   "textures/zuli/glitch-textures-map/README.md",
   "textures/zuli/glitch-textures-map/cover.webp",
   "textures/zuli/grainy-film-frames/01.webp",
@@ -5576,11 +5362,6 @@
   "textures/zuli/grainy-film-frames/06.webp",
   "textures/zuli/grainy-film-frames/07.webp",
   "textures/zuli/grainy-film-frames/README.md",
-  "textures/zuli/halftone-textures-map/01.psd",
-  "textures/zuli/halftone-textures-map/02.psd",
-  "textures/zuli/halftone-textures-map/03.psd",
-  "textures/zuli/halftone-textures-map/04.psd",
-  "textures/zuli/halftone-textures-map/05.psd",
   "textures/zuli/halftone-textures-map/README.md",
   "textures/zuli/halftone-textures-map/cover.webp",
   "textures/zuli/halftone-textures-v02/01.webp",
@@ -5599,16 +5380,6 @@
   "textures/zuli/lightning-textures/07.webp",
   "textures/zuli/lightning-textures/08.webp",
   "textures/zuli/lightning-textures/09.webp",
-  "textures/zuli/liquid-map-textures-sample/1.psd",
-  "textures/zuli/liquid-map-textures-sample/10.psd",
-  "textures/zuli/liquid-map-textures-sample/2.psd",
-  "textures/zuli/liquid-map-textures-sample/3.psd",
-  "textures/zuli/liquid-map-textures-sample/4.psd",
-  "textures/zuli/liquid-map-textures-sample/5.psd",
-  "textures/zuli/liquid-map-textures-sample/6.psd",
-  "textures/zuli/liquid-map-textures-sample/7.psd",
-  "textures/zuli/liquid-map-textures-sample/8.psd",
-  "textures/zuli/liquid-map-textures-sample/9.psd",
   "textures/zuli/liquid-map-textures-sample/README.md",
   "textures/zuli/liquid-map-textures-sample/cover.webp",
   "textures/zuli/paper-textures-v04/Corision Printer/033.webp",
@@ -5627,16 +5398,7 @@
   "textures/zuli/paper-textures-v04/Light-Noise/0100.webp",
   "textures/zuli/paper-textures-v04/Light-Noise/098.webp",
   "textures/zuli/paper-textures-v04/Light-Noise/099.webp",
-  "textures/zuli/plastic-textures-map/01.psd",
-  "textures/zuli/plastic-textures-map/02.psd",
-  "textures/zuli/plastic-textures-map/03.psd",
-  "textures/zuli/plastic-textures-map/04.psd",
-  "textures/zuli/plastic-textures-map/05.psd",
-  "textures/zuli/plastic-textures-map/06.psd",
-  "textures/zuli/plastic-textures-map/07.psd",
-  "textures/zuli/plastic-textures-map/08.psd",
-  "textures/zuli/plastic-textures-map/09.psd",
-  "textures/zuli/plastic-textures-map/10.psd",
+  "textures/zuli/plastic-textures-map/README.md",
   "textures/zuli/plastic-wrap/01.webp",
   "textures/zuli/plastic-wrap/02.webp",
   "textures/zuli/plastic-wrap/03.webp",
@@ -5726,15 +5488,15 @@
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 2719266135,
-  "files": 816
+  "bytes": 1725021299,
+  "files": 782
  },
  "types": {
   "effects": 47,
   "elements": 440,
   "mockups": 21,
   "overlays": 36,
-  "textures": 246,
+  "textures": 211,
   "type": 22
  }
 }
