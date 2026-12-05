@@ -1,0 +1,3841 @@
+{
+ "generated": "2026-12-04",
+ "method": "live Gumroad product pages, option-aware (product.options[] + file_summaries.options[<option id>])",
+ "stores": {
+  "zuli": {
+   "listed_products": 49,
+   "paid_design_for_sale": 9,
+   "free_products": 76,
+   "free_listed": 35,
+   "free_unlisted": 41,
+   "claim_only_products": 32
+  },
+  "design-syndrome": {
+   "listed_products": 13,
+   "free_products": 5,
+   "claim_only_products": 1
+  }
+ },
+ "zuli": [
+  {
+   "brand": "zuli",
+   "name": "+8 Realistic Mockups Sets V.02",
+   "permalink": "rxctv",
+   "url": "https://zuli.gumroad.com/l/rxctv",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 9.99,
+     "desc": "Full +8 PSDs Mockups Sets Full Mockups Sets Angles Full +5 Items Mockups Full Close-Ups Mockups Sets Full Workflow System Full Features High-Quality",
+     "archives": 1,
+     "bytes": 464896219,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 PSD Mockups Sets High-Quality",
+     "archives": 1,
+     "bytes": 75785247,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 1 PSD Mockups Sets High-Quality",
+    "archives": 1,
+    "bytes": 75785247,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 PSD Mockups Sets High-Quality",
+     "archives": 1,
+     "bytes": 75785247,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 75785247
+  },
+  {
+   "brand": "zuli",
+   "name": "Aley - Free Plastisol Typeface",
+   "permalink": "lcvhlw",
+   "url": "https://zuli.gumroad.com/l/lcvhlw",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Webfont+Desktop License",
+     "price_delta": 5.99,
+     "desc": "Full Typeface with Webfont+Desktop License",
+     "archives": 1,
+     "bytes": 117886,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full License",
+     "price_delta": 19.99,
+     "desc": "Full Typeface with Full License",
+     "archives": 1,
+     "bytes": 117886,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free Version \"Limited\" ",
+     "price_delta": 0.0,
+     "desc": "Full Typeface in Personal Use",
+     "archives": 1,
+     "bytes": 117886,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free Version \"Limited\" ",
+    "price_delta": 0.0,
+    "desc": "Full Typeface in Personal Use",
+    "archives": 1,
+    "bytes": 117886,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free Version \"Limited\" ",
+     "price_delta": 0.0,
+     "desc": "Full Typeface in Personal Use",
+     "archives": 1,
+     "bytes": 117886,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 117886
+  },
+  {
+   "brand": "zuli",
+   "name": "Aürix - Free Y2k Typeface",
+   "permalink": "pcetci",
+   "url": "https://zuli.gumroad.com/l/pcetci",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Font with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 32331,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full License",
+     "price_delta": 29.99,
+     "desc": "Full Font with Full License",
+     "archives": 1,
+     "bytes": 32331,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 11267,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Font with Free License",
+    "archives": 1,
+    "bytes": 11267,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 11267,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 11267
+  },
+  {
+   "brand": "zuli",
+   "name": "Bitmap Effect - Convert Image into Bitmap",
+   "permalink": "sfcpm",
+   "url": "https://zuli.gumroad.com/l/sfcpm",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 3 BitMap Effects Styles (High Quality)",
+     "archives": 1,
+     "bytes": 13037837,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 BitMap Effects Styles",
+     "archives": 1,
+     "bytes": 3536471,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 3 BitMap Effects Styles (High Quality)",
+    "archives": 1,
+    "bytes": 13037837,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 3 BitMap Effects Styles (High Quality)",
+     "archives": 1,
+     "bytes": 13037837,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 BitMap Effects Styles",
+     "archives": 1,
+     "bytes": 3536471,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 13037837
+  },
+  {
+   "brand": "zuli",
+   "name": "Ciux - Free Typeface",
+   "permalink": "owchm",
+   "url": "https://zuli.gumroad.com/l/owchm",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Font with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 64770,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full Licenes",
+     "price_delta": 29.99,
+     "desc": "Full Font with Full Licenes",
+     "archives": 1,
+     "bytes": 64770,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 25888,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Font with Free License",
+    "archives": 1,
+    "bytes": 25888,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 25888,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 25888
+  },
+  {
+   "brand": "zuli",
+   "name": "CRTPixel - Free +50 CRT Effects Plugin",
+   "permalink": "sreczg",
+   "url": "https://zuli.gumroad.com/l/sreczg",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "CRTPixel - Pro Version",
+     "price_delta": 9.99,
+     "desc": "Full +50 CRT & Dither Effects Full Effects Control & Customization Free Updates",
+     "archives": 1,
+     "bytes": 230691395,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "CRTPixel - Lite Version",
+     "price_delta": 0.0,
+     "desc": "Only 4 CRT Effects Basic Effects Control",
+     "archives": 1,
+     "bytes": 230697578,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "CRTPixel - Lite Version",
+    "price_delta": 0.0,
+    "desc": "Only 4 CRT Effects Basic Effects Control",
+    "archives": 1,
+    "bytes": 230697578,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "effects/zuli/crtpixel-lite-plugin",
+   "free_options": [
+    {
+     "name": "CRTPixel - Lite Version",
+     "price_delta": 0.0,
+     "desc": "Only 4 CRT Effects Basic Effects Control",
+     "archives": 1,
+     "bytes": 230697578,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 230697578
+  },
+  {
+   "brand": "zuli",
+   "name": "Free +10 Scanned-Printer Effects",
+   "permalink": "txbsoo",
+   "url": "https://zuli.gumroad.com/l/txbsoo",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full +10 Scanned-Printer Effects Full +30 Scanned-Printer Textures Patterns Full Styles of Scanned-Printer Effects Full Workflow and Files Organization Full Quality",
+     "archives": 1,
+     "bytes": 624835278,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Scanned-Printer Textures Patterns",
+     "archives": 1,
+     "bytes": 94826580,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 5 Scanned-Printer Textures Patterns",
+    "archives": 1,
+    "bytes": 94826580,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Scanned-Printer Textures Patterns",
+     "archives": 1,
+     "bytes": 94826580,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 94826580
+  },
+  {
+   "brand": "zuli",
+   "name": "Free +15 Hoodies & T-Shirts Modeled Mockups | + Bonus",
+   "permalink": "dnmxo",
+   "url": "https://zuli.gumroad.com/l/dnmxo",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Version ",
+     "price_delta": 4.99,
+     "desc": "Full +15 Hoodies & T-Shirts Mockups Pack Full 3 Different Styles of Mockups Bonus Pack Included Full Features",
+     "archives": 1,
+     "bytes": 2215317653,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "5 Hoodies & T-Shirts Mockups Pack",
+     "archives": 1,
+     "bytes": 582174885,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "5 Hoodies & T-Shirts Mockups Pack",
+    "archives": 1,
+    "bytes": 582174885,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "5 Hoodies & T-Shirts Mockups Pack",
+     "archives": 1,
+     "bytes": 582174885,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 582174885
+  },
+  {
+   "brand": "zuli",
+   "name": "Free +300 Printed-Paper Textures Kit",
+   "permalink": "hcjjcc",
+   "url": "https://zuli.gumroad.com/l/hcjjcc",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full +300 Printed-Paper Textures (PNG + Patterns) +150 Printed-Paper Textures (Patterns) +150 Printed-Paper Textures (PNG) +10 Different Styles of Textures Full Textures Workflow",
+     "archives": 2,
+     "bytes": 4545605253,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Printed-Paper Textures (PNG + Patterns)",
+     "archives": 2,
+     "bytes": 149142503,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 5 Printed-Paper Textures (PNG + Patterns)",
+    "archives": 2,
+    "bytes": 149142503,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/zuli/printed-paper-textures",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Printed-Paper Textures (PNG + Patterns)",
+     "archives": 2,
+     "bytes": 149142503,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 149142503
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 10 Oversized T-Shirts Mockups + Bonus",
+   "permalink": "wyaijks",
+   "url": "https://zuli.gumroad.com/l/wyaijks",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 5.99,
+     "desc": "Full 10 Oversized 10 T-Shirts Mockups Full 5 Different Styles T-Shirts Mockups Full 6 PSD Bonus Pack Speacial Feature",
+     "archives": 1,
+     "bytes": 1802904523,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Oversized 10 T-Shirt Mockup",
+     "archives": 1,
+     "bytes": 146430983,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 1 Oversized 10 T-Shirt Mockup",
+    "archives": 1,
+    "bytes": 146430983,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Oversized 10 T-Shirt Mockup",
+     "archives": 1,
+     "bytes": 146430983,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 146430983
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 10 Social Media Posts Templates Vol.02",
+   "permalink": "ummrj",
+   "url": "https://zuli.gumroad.com/l/ummrj",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Version",
+     "price_delta": 9.99,
+     "desc": "Full 5 PSD Social Media Posts Full 5 Social Media Posts with 2 Slides Full 10 Fully Editable Templates Full Workflow High-Quality",
+     "archives": 1,
+     "bytes": 515124000,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free Version",
+     "price_delta": 0.0,
+     "desc": "Only 1 Social Media Post Only 1 Slide",
+     "archives": 1,
+     "bytes": 85212909,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free Version",
+    "price_delta": 0.0,
+    "desc": "Only 1 Social Media Post Only 1 Slide",
+    "archives": 1,
+    "bytes": 85212909,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free Version",
+     "price_delta": 0.0,
+     "desc": "Only 1 Social Media Post Only 1 Slide",
+     "archives": 1,
+     "bytes": 85212909,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 85212909
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 100 Analog Textures Pack V.02",
+   "permalink": "tsshp",
+   "url": "https://zuli.gumroad.com/l/tsshp",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full 100 Analog Textures Pack Full 6 Textures Styles Full Textures Workflow 4K Quality",
+     "archives": 1,
+     "bytes": 1066893378,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Analog Textures Pack",
+     "archives": 1,
+     "bytes": 54622707,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 5 Analog Textures Pack",
+    "archives": 1,
+    "bytes": 54622707,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/zuli/analog-textures-v02-sample",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 Analog Textures Pack",
+     "archives": 1,
+     "bytes": 54622707,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 54622707
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 100 CRT Scanned Textures V.02",
+   "permalink": "acklea",
+   "url": "https://zuli.gumroad.com/l/acklea",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full 100 CRT Scanned Textures Full +10 Styles of CRT Textures Full Textures Workflow Full Quality",
+     "archives": 1,
+     "bytes": 1198090043,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 CRT Scanned Textures",
+     "archives": 1,
+     "bytes": 55367886,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 5 CRT Scanned Textures",
+    "archives": 1,
+    "bytes": 55367886,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/zuli/crt-scanned-textures-v02",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 5 CRT Scanned Textures",
+     "archives": 1,
+     "bytes": 55367886,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 55367886
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 140 Soft Textures Pack V.01",
+   "permalink": "dudnnf",
+   "url": "https://zuli.gumroad.com/l/dudnnf",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack ",
+     "price_delta": 4.99,
+     "desc": "Full 140 Soft Textures Full 4 Styles of Textures Full Textures Workflow 4K Quality",
+     "archives": 1,
+     "bytes": 2064912910,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 10 Soft Textures",
+     "archives": 1,
+     "bytes": 150362846,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 10 Soft Textures",
+    "archives": 1,
+    "bytes": 150362846,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 10 Soft Textures",
+     "archives": 1,
+     "bytes": 150362846,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 150362846
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 20+ Designs Effects Toolkit™",
+   "permalink": "hmoehy",
+   "url": "https://zuli.gumroad.com/l/hmoehy",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full +20 Design Effects Full +15 Textures Patterns Full +30 Color Gradients Adjustable Effects Full Variety on Design Effects Full Workflow",
+     "archives": 1,
+     "bytes": 117645826,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "2 Designs Effects",
+     "archives": 1,
+     "bytes": 117276480,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "2 Designs Effects",
+    "archives": 1,
+    "bytes": 117276480,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "2 Designs Effects",
+     "archives": 1,
+     "bytes": 117276480,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 117276480
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 3D Chrome Text Effect",
+   "permalink": "lsnto",
+   "url": "https://zuli.gumroad.com/l/lsnto",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "(single)",
+     "price": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option": {
+    "name": "(single)",
+    "price": 0.0,
+    "desc": "",
+    "archives": 0,
+    "bytes": 0,
+    "formats": null
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "(single)",
+     "price": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 0
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 6 Oversize Hoodies Mockups Kit 4K",
+   "permalink": "cpmozf",
+   "url": "https://zuli.gumroad.com/l/cpmozf",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack ",
+     "price_delta": 5.99,
+     "desc": "Full 6 Hoodies Mockups Full 3 Designs Effects Full 4 Models Mockups Files Full Features Full Mockups Workflow 4K Details",
+     "archives": 1,
+     "bytes": 3093046737,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Basic Pack",
+     "price_delta": 4.99,
+     "desc": "Full 6 Hoodies Mockups Full 3 Designs Effects No Models Mockups Full Features 4K Details",
+     "archives": 1,
+     "bytes": 2699272487,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Models Only Pack",
+     "price_delta": 3.99,
+     "desc": "Only 4 Models Mockups Files No Hoodies Mockups No Design Effects Full Features 4K Details",
+     "archives": 1,
+     "bytes": 237729279,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "1 Hoodie Mockup (Front) 1 Design Effects 1 Model Mockup File No Bonus Hoodie Mockup 4K Details",
+     "archives": 1,
+     "bytes": 431051612,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "1 Hoodie Mockup (Front) 1 Design Effects 1 Model Mockup File No Bonus Hoodie Mockup 4K Details",
+    "archives": 1,
+    "bytes": 431051612,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "mockups/zuli/shirt-mockup",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "1 Hoodie Mockup (Front) 1 Design Effects 1 Model Mockup File No Bonus Hoodie Mockup 4K Details",
+     "archives": 1,
+     "bytes": 431051612,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 431051612
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Analog Textures Pack",
+   "permalink": "uhcim",
+   "url": "https://zuli.gumroad.com/l/uhcim",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 3.99,
+     "desc": "Full Pack 110 Analog Textures Full 110 Analog Textures Full Variety of the Textures Pack (+4 Styles) High-Resolution Textures Pack",
+     "archives": 1,
+     "bytes": 3717814898,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "10 Analog Textures",
+     "archives": 1,
+     "bytes": 339088104,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "10 Analog Textures",
+    "archives": 1,
+    "bytes": 339088104,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "10 Analog Textures",
+     "archives": 1,
+     "bytes": 339088104,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 339088104
+  },
+  {
+   "brand": "zuli",
+   "name": "Free CRT Image Effects Pack",
+   "permalink": "xiiho",
+   "url": "https://zuli.gumroad.com/l/xiiho",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 4 Versions CRT Image Effects Full 4 PSDs CRT Image Effect (High Quality)",
+     "archives": 1,
+     "bytes": 422351506,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 CRT Image Effect",
+     "archives": 1,
+     "bytes": 115484727,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 4 Versions CRT Image Effects Full 4 PSDs CRT Image Effect (High Quality)",
+    "archives": 1,
+    "bytes": 422351506,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 4 Versions CRT Image Effects Full 4 PSDs CRT Image Effect (High Quality)",
+     "archives": 1,
+     "bytes": 422351506,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 CRT Image Effect",
+     "archives": 1,
+     "bytes": 115484727,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 422351506
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Dither Effects Pack",
+   "permalink": "bblmje",
+   "url": "https://zuli.gumroad.com/l/bblmje",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Product",
+     "price_delta": 4.99,
+     "desc": "Full 10 Dither Effects Pack Full Dither Effects Actions Full Premium Textures Patterns Full Premium Color Gradients Full Workflow",
+     "archives": 1,
+     "bytes": 244289299,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 3 Dither Effect Pack",
+     "archives": 1,
+     "bytes": 244286463,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 3 Dither Effect Pack",
+    "archives": 1,
+    "bytes": 244286463,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 3 Dither Effect Pack",
+     "archives": 1,
+     "bytes": 244286463,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 244286463
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Dust Text Effects",
+   "permalink": "zlrhg",
+   "url": "https://zuli.gumroad.com/l/zlrhg",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 10 Dust Text Effects Full 8 Dust Text Overlays (High Quality)",
+     "archives": 1,
+     "bytes": 985352404,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 2 Dust Text Effects",
+     "archives": 1,
+     "bytes": 214520176,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 10 Dust Text Effects Full 8 Dust Text Overlays (High Quality)",
+    "archives": 1,
+    "bytes": 985352404,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/zuli/dust-textures",
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 10 Dust Text Effects Full 8 Dust Text Overlays (High Quality)",
+     "archives": 1,
+     "bytes": 985352404,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 2 Dust Text Effects",
+     "archives": 1,
+     "bytes": 214520176,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 985352404
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Halftone Image Effects Pack",
+   "permalink": "nnufd",
+   "url": "https://zuli.gumroad.com/l/nnufd",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 20 Halftone Effects Option Full 11 Halftone Textures Overlay (High Quality)",
+     "archives": 1,
+     "bytes": 705001605,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Halftone Effect Option",
+     "archives": 1,
+     "bytes": 146419891,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 20 Halftone Effects Option Full 11 Halftone Textures Overlay (High Quality)",
+    "archives": 1,
+    "bytes": 705001605,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 20 Halftone Effects Option Full 11 Halftone Textures Overlay (High Quality)",
+     "archives": 1,
+     "bytes": 705001605,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Halftone Effect Option",
+     "archives": 1,
+     "bytes": 146419891,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 705001605
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Halftone Text Effect",
+   "permalink": "xbqyd",
+   "url": "https://zuli.gumroad.com/l/xbqyd",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 10 Halftone Text Effect PSD File Full Effects Workflow (High Quality)",
+     "archives": 1,
+     "bytes": 169906780,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Halftone Text Effect",
+     "archives": 1,
+     "bytes": 104995968,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 10 Halftone Text Effect PSD File Full Effects Workflow (High Quality)",
+    "archives": 1,
+    "bytes": 169906780,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 10 Halftone Text Effect PSD File Full Effects Workflow (High Quality)",
+     "archives": 1,
+     "bytes": 169906780,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Halftone Text Effect",
+     "archives": 1,
+     "bytes": 104995968,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 169906780
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Oversized T-Shirt Mockup 5K (Customized Version)",
+   "permalink": "urofm",
+   "url": "https://zuli.gumroad.com/l/urofm",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Customized Mockup Version - Full Product",
+     "price_delta": 5.99,
+     "desc": "Front Side + Back Side Mockup + Bonus 2 PSDs Bonus Versions Full Mockup Files Full 16 Customized Options for Front Side + Back Side Full Features T-Shirt Mockup Continuous Updates Full Mockup Workflow",
+     "archives": 3,
+     "bytes": 1083915946,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Basic Mockup Version - Full Product",
+     "price_delta": 4.99,
+     "desc": "Front Side + Back Side Mockup + Bonus 2 PSDs Bonus Versions Full Mockup Files No Customized Features (Regular Mockup Features) Full Features T-Shirt Mockup Continuous Updates Full Mockup Workflow",
+     "archives": 3,
+     "bytes": 1114125623,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only Front Side T-Shirt Mockup",
+     "archives": 1,
+     "bytes": 200596236,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only Front Side T-Shirt Mockup",
+    "archives": 1,
+    "bytes": 200596236,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only Front Side T-Shirt Mockup",
+     "archives": 1,
+     "bytes": 200596236,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 200596236
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Paper Cut-out Effects Pack",
+   "permalink": "tjwqv",
+   "url": "https://zuli.gumroad.com/l/tjwqv",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full +10 Paper Cut-out Actions Full +10 Styles of Paper Cut-out Full +30 Textures Full Cut-out Workflow",
+     "archives": 1,
+     "bytes": 680315206,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Paper Cut-out Action",
+     "archives": 1,
+     "bytes": 680311644,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 1 Paper Cut-out Action",
+    "archives": 1,
+    "bytes": 680311644,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Paper Cut-out Action",
+     "archives": 1,
+     "bytes": 680311644,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 680311644
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Paper Textures Toolkit V.04",
+   "permalink": "zselfp",
+   "url": "https://zuli.gumroad.com/l/zselfp",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack  ",
+     "price_delta": 5.99,
+     "desc": "Full +120 Paper Textuers Pack Full 5 Different Styles of Paper Textures Full 5 Versions of Paper Cutout Actions Effect Full +15 Paper Textures Patterns",
+     "archives": 1,
+     "bytes": 4166500179,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "16 Paper Textures Pack",
+     "archives": 1,
+     "bytes": 473167248,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "16 Paper Textures Pack",
+    "archives": 1,
+    "bytes": 473167248,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/zuli/paper-textures-v04",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "16 Paper Textures Pack",
+     "archives": 1,
+     "bytes": 473167248,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 473167248
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Plastisol Effects Pack",
+   "permalink": "cvnen",
+   "url": "https://zuli.gumroad.com/l/cvnen",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 5.99,
+     "desc": "Full +5 Plastisol Effects Actions Full +20 Plastisol Textures Patterns Full Color Gradients Pack Full Customization Actions Full Dark-Tones Plastisol Effects Full Light-Tones Plastisol Effects Full Plastisol Effects Styles",
+     "archives": 1,
+     "bytes": 9382642,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "2 Plastisol Effects Actions",
+     "archives": 1,
+     "bytes": 8455995,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "2 Plastisol Effects Actions",
+    "archives": 1,
+    "bytes": 8455995,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "effects/zuli/plastisol-effects",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "2 Plastisol Effects Actions",
+     "archives": 1,
+     "bytes": 8455995,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 8455995
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic 3D Emboss Effect",
+   "permalink": "szqgud",
+   "url": "https://zuli.gumroad.com/l/szqgud",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Full Product (FREE)",
+     "price": 0.0,
+     "desc": "Full 12 Style of 3D Emboss Effect PSD Template for the 3D Emboss Effect (High Quality)",
+     "archives": 1,
+     "bytes": 91760781,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Full Product (FREE)",
+    "price": 0.0,
+    "desc": "Full 12 Style of 3D Emboss Effect PSD Template for the 3D Emboss Effect (High Quality)",
+    "archives": 1,
+    "bytes": 91760781,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Full Product (FREE)",
+     "price": 0.0,
+     "desc": "Full 12 Style of 3D Emboss Effect PSD Template for the 3D Emboss Effect (High Quality)",
+     "archives": 1,
+     "bytes": 91760781,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 91760781
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic Oversized Hoodie Mockup 5K",
+   "permalink": "dssmzd",
+   "url": "https://zuli.gumroad.com/l/dssmzd",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack - 5 PSD ",
+     "price_delta": 5.99,
+     "desc": "Full Hoodie Mockups 5 PSDs Hoodie Mockups Front Side V.01 + Front Side V.02 + Back Side 2 PSDs Bonus Mockups (Front+Back) Full Features and Effects Full Workflow",
+     "archives": 1,
+     "bytes": 988558939,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Basic Pack - 3 PSD [30% Sale]",
+     "price_delta": 4.99,
+     "desc": "Only Front Side + Back Side + 1 PSD Bonus 1 Bonus PSDs Mockups Full Features and Effects (High Quality)",
+     "archives": 1,
+     "bytes": 565584101,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only Front Side Hoodie Mockup",
+     "archives": 1,
+     "bytes": 136329388,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only Front Side Hoodie Mockup",
+    "archives": 1,
+    "bytes": 136329388,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only Front Side Hoodie Mockup",
+     "archives": 1,
+     "bytes": 136329388,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 136329388
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic T-Shirts Customizable Mockups Kit V.02",
+   "permalink": "uufmbf",
+   "url": "https://zuli.gumroad.com/l/uufmbf",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Permium Pack",
+     "price_delta": 4.99,
+     "desc": "Full 15 T-Shirts Mockups Kit Full 8 T-Shirts Mockups Styles Front&Back Sides on All T-Shirts Styles Full 6 Fabric Effects Full Workflow on All T-Shirts Styles",
+     "archives": 1,
+     "bytes": 1701446312,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 T-Shirt Mockup Kit Front Side",
+     "archives": 1,
+     "bytes": 120246043,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 1 T-Shirt Mockup Kit Front Side",
+    "archives": 1,
+    "bytes": 120246043,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 T-Shirt Mockup Kit Front Side",
+     "archives": 1,
+     "bytes": 120246043,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 120246043
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Social Posts Pack Vol.01",
+   "permalink": "mkpee",
+   "url": "https://zuli.gumroad.com/l/mkpee",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full 4 Social Posts Pack Full Assets Included Fully Editable Full Workflow",
+     "archives": 1,
+     "bytes": 293475664,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Social Post",
+     "archives": 1,
+     "bytes": 82846971,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 1 Social Post",
+    "archives": 1,
+    "bytes": 82846971,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 1 Social Post",
+     "archives": 1,
+     "bytes": 82846971,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 82846971
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Tee Mockup 5K",
+   "permalink": "npxfqh",
+   "url": "https://zuli.gumroad.com/l/npxfqh",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "(single)",
+     "price_delta": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option": {
+    "name": "(single)",
+    "price_delta": 0.0,
+    "desc": "",
+    "archives": 0,
+    "bytes": 0,
+    "formats": null
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "(single)",
+     "price_delta": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 0
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Ultimate 8X1 Hoodie & Apparel Mockups",
+   "permalink": "ejowy",
+   "url": "https://zuli.gumroad.com/l/ejowy",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Product (FREE)",
+     "price_delta": 0.0,
+     "desc": "Full 8X1 Mockups Pack (Zipper - Hoodie - Crewneck - TShirt) Front&Back Sides Full PSDs Files with Full Layers (High Quality)",
+     "archives": 1,
+     "bytes": 1484543915,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full Product",
+     "price_delta": 9.99,
+     "desc": "Full 8X1 Mockups Pack (Zipper - Hoodie - Crewneck - TShirt) Front&Back Sides Full PSDs Files with Full Layers (High Quality)",
+     "archives": 1,
+     "bytes": 1484543915,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Full Product (FREE)",
+    "price_delta": 0.0,
+    "desc": "Full 8X1 Mockups Pack (Zipper - Hoodie - Crewneck - TShirt) Front&Back Sides Full PSDs Files with Full Layers (High Quality)",
+    "archives": 1,
+    "bytes": 1484543915,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Full Product (FREE)",
+     "price_delta": 0.0,
+     "desc": "Full 8X1 Mockups Pack (Zipper - Hoodie - Crewneck - TShirt) Front&Back Sides Full PSDs Files with Full Layers (High Quality)",
+     "archives": 1,
+     "bytes": 1484543915,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 1484543915
+  },
+  {
+   "brand": "zuli",
+   "name": "Free VHS Package Textures&Effects",
+   "permalink": "bhqds",
+   "url": "https://zuli.gumroad.com/l/bhqds",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full VHS Package Full 300 VHS Textures Pack (PNG - PSD) Full VHS Effects (Images&Texts) Full Workflow",
+     "archives": 1,
+     "bytes": 4746555053,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 20 VHS Textures Pack",
+     "archives": 1,
+     "bytes": 281247912,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 20 VHS Textures Pack",
+    "archives": 1,
+    "bytes": 281247912,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 20 VHS Textures Pack",
+     "archives": 1,
+     "bytes": 281247912,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 281247912
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Chrome Effect Pack Collection (Text-Icon-Shape)",
+   "permalink": "jpskp",
+   "url": "https://zuli.gumroad.com/l/jpskp",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 3 Y2k Chrome Effects Pack Full 3 PSDs Y2k Chrome Effects Full Workflow",
+     "archives": 1,
+     "bytes": 142754620,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Y2k Chrome Effect",
+     "archives": 1,
+     "bytes": 46865747,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full 3 Y2k Chrome Effects Pack Full 3 PSDs Y2k Chrome Effects Full Workflow",
+    "archives": 1,
+    "bytes": 142754620,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full 3 Y2k Chrome Effects Pack Full 3 PSDs Y2k Chrome Effects Full Workflow",
+     "archives": 1,
+     "bytes": 142754620,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Y2k Chrome Effect",
+     "archives": 1,
+     "bytes": 46865747,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 142754620
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Image Effects Pack",
+   "permalink": "nycjil",
+   "url": "https://zuli.gumroad.com/l/nycjil",
+   "price": 0.0,
+   "listed": false,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full +3 Y2k Image Effects Pack Full Y2k Effects Workflow (High Quality)",
+     "archives": 1,
+     "bytes": 650318412,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Y2k Image Effect Pack",
+     "archives": 1,
+     "bytes": 244780021,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Premium Pack",
+    "price": 4.99,
+    "desc": "Full +3 Y2k Image Effects Pack Full Y2k Effects Workflow (High Quality)",
+    "archives": 1,
+    "bytes": 650318412,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Premium Pack",
+     "price": 4.99,
+     "desc": "Full +3 Y2k Image Effects Pack Full Y2k Effects Workflow (High Quality)",
+     "archives": 1,
+     "bytes": 650318412,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price": 0.0,
+     "desc": "Only 1 Y2k Image Effect Pack",
+     "archives": 1,
+     "bytes": 244780021,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 2,
+   "full_free_bytes": 650318412
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Pack Collection Vol.02",
+   "permalink": "lcohti",
+   "url": "https://zuli.gumroad.com/l/lcohti",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 9.99,
+     "desc": "Full 4 Textures Kits Full 4 Effects Full 2 Typefaces Full 5 PNGs Packs Full 2 Color Gradients Full Workflow",
+     "archives": 17,
+     "bytes": 21142720657,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Free 4 Textures Kits Free 4 Effects Free 2 Typefaces Free 5 PNGs Packs Free 2 Color Gradients",
+     "archives": 16,
+     "bytes": 1470185154,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Free 4 Textures Kits Free 4 Effects Free 2 Typefaces Free 5 PNGs Packs Free 2 Color Gradients",
+    "archives": 16,
+    "bytes": 1470185154,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "elements/zuli/y2k-collection-samples",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Free 4 Textures Kits Free 4 Effects Free 2 Typefaces Free 5 PNGs Packs Free 2 Color Gradients",
+     "archives": 16,
+     "bytes": 1470185154,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 1470185154
+  },
+  {
+   "brand": "zuli",
+   "name": "ink©t - Free Y2k Typeface",
+   "permalink": "xkdfw",
+   "url": "https://zuli.gumroad.com/l/xkdfw",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Font with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 79880,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full Licenes",
+     "price_delta": 29.99,
+     "desc": "Full Font with Full Licenes",
+     "archives": 1,
+     "bytes": 79880,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 23139,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Font with Free License",
+    "archives": 1,
+    "bytes": 23139,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 23139,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 23139
+  },
+  {
+   "brand": "zuli",
+   "name": "INKÜ - Free +20 INK-Bleed Effects Kit",
+   "permalink": "cweub",
+   "url": "https://zuli.gumroad.com/l/cweub",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 4.99,
+     "desc": "Full +20 INK-Bleed Effects Kit Full +10 Printed-Paper Textures Patterns Full +7 INK Styles Full +200 Color Gradients Full +3 Diplacement Textures Full Effects Workflow",
+     "archives": 1,
+     "bytes": 474711316,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 3 INK-Bleed Effects +10 Printed-Paper Textures Patterns",
+     "archives": 1,
+     "bytes": 259694413,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "Only 3 INK-Bleed Effects +10 Printed-Paper Textures Patterns",
+    "archives": 1,
+    "bytes": 259694413,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "Only 3 INK-Bleed Effects +10 Printed-Paper Textures Patterns",
+     "archives": 1,
+     "bytes": 259694413,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 259694413
+  },
+  {
+   "brand": "zuli",
+   "name": "Lüter - Free Y2k Typeface",
+   "permalink": "rxmgzb",
+   "url": "https://zuli.gumroad.com/l/rxmgzb",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Font with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 29603,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full License",
+     "price_delta": 29.99,
+     "desc": "Full Font with Full Licenes",
+     "archives": 1,
+     "bytes": 29603,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 15440,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Font with Free License",
+    "archives": 1,
+    "bytes": 15440,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "type/zuli/luter",
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 15440,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 15440
+  },
+  {
+   "brand": "zuli",
+   "name": "TÜNR - Free Y2k Typeface",
+   "permalink": "jzqdnq",
+   "url": "https://zuli.gumroad.com/l/jzqdnq",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "(single)",
+     "price_delta": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option": {
+    "name": "(single)",
+    "price_delta": 0.0,
+    "desc": "",
+    "archives": 0,
+    "bytes": 0,
+    "formats": null
+   },
+   "pack": "type/zuli/tunr",
+   "free_options": [
+    {
+     "name": "(single)",
+     "price_delta": 0.0,
+     "desc": "",
+     "archives": 0,
+     "bytes": 0,
+     "formats": null
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 0
+  },
+  {
+   "brand": "zuli",
+   "name": "Wixu - Free Y2k Typeface",
+   "permalink": "eybzhp",
+   "url": "https://zuli.gumroad.com/l/eybzhp",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full License ",
+     "price_delta": 29.99,
+     "desc": "Full Typeface with Full License",
+     "archives": 1,
+     "bytes": 34161,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Typeface with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 34161,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Typeface with Free Personal License",
+     "archives": 1,
+     "bytes": 21075,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Typeface with Free Personal License",
+    "archives": 1,
+    "bytes": 21075,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "type/zuli/wixu",
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Typeface with Free Personal License",
+     "archives": 1,
+     "bytes": 21075,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 21075
+  },
+  {
+   "brand": "zuli",
+   "name": "Zübis - Free Y2k Typeface",
+   "permalink": "qjmjn",
+   "url": "https://zuli.gumroad.com/l/qjmjn",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Desktop + Webfont License",
+     "price_delta": 9.99,
+     "desc": "Full Font with Desktop + Webfont License",
+     "archives": 1,
+     "bytes": 59057,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Full License",
+     "price_delta": 29.99,
+     "desc": "Full Font with Full License",
+     "archives": 1,
+     "bytes": 59057,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 29294,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Free License",
+    "price_delta": 0.0,
+    "desc": "Limited Font with Free License",
+    "archives": 1,
+    "bytes": 29294,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Free License",
+     "price_delta": 0.0,
+     "desc": "Limited Font with Free License",
+     "archives": 1,
+     "bytes": 29294,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 29294
+  },
+  {
+   "brand": "zuli",
+   "name": "zünk - Free Y2k Hand-Drawn Typeface",
+   "permalink": "xkxwc",
+   "url": "https://zuli.gumroad.com/l/xkxwc",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Premium Pack",
+     "price_delta": 9.99,
+     "desc": "Full Typeface Full Typeface Versions (Main - Bold - Regular) Full Typeface License No Limitations",
+     "archives": 1,
+     "bytes": 109484,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack - Limited Downloads",
+     "price_delta": 0.0,
+     "desc": "Limited Typeface Only 1 Typeface Version",
+     "archives": 1,
+     "bytes": 938209,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack - Limited Downloads",
+    "price_delta": 0.0,
+    "desc": "Limited Typeface Only 1 Typeface Version",
+    "archives": 1,
+    "bytes": 938209,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Sample Pack - Limited Downloads",
+     "price_delta": 0.0,
+     "desc": "Limited Typeface Only 1 Typeface Version",
+     "archives": 1,
+     "bytes": 938209,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 938209
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic 10 Mockups Oversize Hoodies",
+   "permalink": "odfzx",
+   "url": "https://zuli.gumroad.com/l/odfzx",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 115867648
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 115867648
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 115867648,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/c2b24bcfdbc8dff839d70a406bdbc966",
+   "link_label": "advhoodiemockup"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Canvas Textures Pack",
+   "permalink": "hryrd",
+   "url": "https://zuli.gumroad.com/l/hryrd",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 150051226
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 150051226
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 150051226,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/4b20d1f61c5d6657b31743463043eb08",
+   "link_label": "canvastextures"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Gameboy Mockup & CRT Textures Pack",
+   "permalink": "cxlyg",
+   "url": "https://zuli.gumroad.com/l/cxlyg",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 47919923
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 47919923
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 47919923,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/d0312363f701ebbd666b4986a25d3cd8",
+   "link_label": "crtpack"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 100 Dust Textures Pack",
+   "permalink": "dfpag",
+   "url": "https://zuli.gumroad.com/l/dfpag",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 219152384
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 219152384
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 219152384,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/e501d481d8292cfb054d836ba0562245",
+   "link_label": "dusttexturespack"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Egypt Scanned Textures Pack",
+   "permalink": "psslad",
+   "url": "https://zuli.gumroad.com/l/psslad",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 141138330
+   },
+   "pack": "textures/zuli/egypt-textures-sample",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 141138330
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 141138330,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/160dba8143bdc322f772b373e2e99e1c",
+   "link_label": "egypt-textures"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 50 Grainy Film Textures Frames Pack",
+   "permalink": "izcof",
+   "url": "https://zuli.gumroad.com/l/izcof",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 83152077
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 83152077
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 83152077,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/322d382efb88ed22ce76074cfe91b798",
+   "link_label": "filmtextures"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 200 FishEye Textures Packs V.01",
+   "permalink": "mdxho",
+   "url": "https://zuli.gumroad.com/l/mdxho",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 98251571
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 98251571
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 98251571,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/e2f9cc5653510a384e8278b5fbc6a25d",
+   "link_label": "fisheye-textures"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 100 Glass Displacement Textures",
+   "permalink": "zfsry",
+   "url": "https://zuli.gumroad.com/l/zfsry",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 101292442
+   },
+   "pack": "textures/zuli/glass-displacement",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 101292442
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 101292442,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/ebde26f15d6dbd6212a0bc8d657fc9b8",
+   "link_label": "glassdisplacement"
+  },
+  {
+   "brand": "zuli",
+   "name": "+500 Gradient Map Free",
+   "permalink": "zjxss",
+   "url": "https://zuli.gumroad.com/l/zjxss",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 2307
+   },
+   "pack": "effects/zuli/gradient-map-500",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 2307
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 2307,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/51d4387cef718ed93e20bedbd1cd0fa0",
+   "link_label": "grmap"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Futuristic Grunge Text Effect",
+   "permalink": "hrgtq",
+   "url": "https://zuli.gumroad.com/l/hrgtq",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 205416038
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 205416038
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 205416038,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/8d6da5a75a3c9416ef8ceb53be59f527",
+   "link_label": "grungetexteffect"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 180 Halftone Textures Pack V.02",
+   "permalink": "bcofj",
+   "url": "https://zuli.gumroad.com/l/bcofj",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 134427443
+   },
+   "pack": "textures/zuli/halftone-textures-v02",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 134427443
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 134427443,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/42c65d0268659b01f8fea999553150f7",
+   "link_label": "halftonev2"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 100 Lightning Textures Pack",
+   "permalink": "vsowb",
+   "url": "https://zuli.gumroad.com/l/vsowb",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 205730611
+   },
+   "pack": "textures/zuli/lightning-textures",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 205730611
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 205730611,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/c22c3ae75ba6a9e1049d57ad3b8a5519",
+   "link_label": "lightningtextures"
+  },
+  {
+   "brand": "zuli",
+   "name": "+50 Free Liquid Map Textures",
+   "permalink": "nvqsq",
+   "url": "https://zuli.gumroad.com/l/nvqsq",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 208037478
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 208037478
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 208037478,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/8be3cb9b8af0546ff7693f34f5f77046",
+   "link_label": "liquidmap"
+  },
+  {
+   "brand": "zuli",
+   "name": "+3 Y2K Typeface",
+   "permalink": "ttsuw",
+   "url": "https://zuli.gumroad.com/l/ttsuw",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 74029
+   },
+   "pack": "type/zuli/y2k-typeface",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 74029
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 74029,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/d0b79610355b42f2e955534492030dfa",
+   "link_label": "freey2ktypeface"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Plastic Wrap Textures Pack",
+   "permalink": "zabyz",
+   "url": "https://zuli.gumroad.com/l/zabyz",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 54316237
+   },
+   "pack": "textures/zuli/plastic-wrap",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 54316237
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 54316237,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/ef6769ed71640041f07795f399c5c9c9",
+   "link_label": "plastic"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Plastic Textures Map Pack",
+   "permalink": "vrjhj",
+   "url": "https://zuli.gumroad.com/l/vrjhj",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 183291085
+   },
+   "pack": "textures/zuli/plastic-textures-map",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 183291085
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 183291085,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/d7d5110b974f8bbabe2ae65b53480339",
+   "link_label": "plastictexmap"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 200 Vintage Stamps PNG Pack",
+   "permalink": "idjsp",
+   "url": "https://zuli.gumroad.com/l/idjsp",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 96468992
+   },
+   "pack": "elements/zuli/vintage-stamps",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 96468992
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 96468992,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/acee0c60aca527bf733118af7b80e168",
+   "link_label": "pngstamps"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free A4 Posters Mockups Pack",
+   "permalink": "whhfc",
+   "url": "https://zuli.gumroad.com/l/whhfc",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 56727962
+   },
+   "pack": "mockups/zuli/a4-poster-mockup",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 56727962
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 56727962,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/1b25259e4047722e628b24f98d46ac8a",
+   "link_label": "postermockup"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic Oversize Shirt Mockup",
+   "permalink": "jxvzp",
+   "url": "https://zuli.gumroad.com/l/jxvzp",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 69835162
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 69835162
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 69835162,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/fc9f00169d4e26eddb757771fcd8d63b",
+   "link_label": "shirtmockup"
+  },
+  {
+   "brand": "zuli",
+   "name": "+70 HeatMap Color Gradients Free",
+   "permalink": "cfwth",
+   "url": "https://zuli.gumroad.com/l/cfwth",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 161481
+   },
+   "pack": "effects/zuli/heatmap-color-gradients",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 161481
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 161481,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/321dfea2fd787b1b7be7137d1663af1f",
+   "link_label": "heatmap-color-gradients"
+  },
+  {
+   "brand": "zuli",
+   "name": "+70 Free Y2k Shapes Pack",
+   "permalink": "jgucb",
+   "url": "https://zuli.gumroad.com/l/jgucb",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 748474
+   },
+   "pack": "elements/zuli/y2k-vector-shapes",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 748474
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 748474,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/326fef846031a558325d021f3936b396",
+   "link_label": "y2k-vector-shapes"
+  },
+  {
+   "brand": "zuli",
+   "name": "Black Torn Paper Textures Free Pack",
+   "permalink": "hunjq",
+   "url": "https://zuli.gumroad.com/l/hunjq",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 14260634
+   },
+   "pack": "textures/zuli/black-torn-paper",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 14260634
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 14260634,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/743f7030ca4c65071c40ea5de2b336b5",
+   "link_label": "black-torn-paper"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Realistic Mirror Mockups Pack",
+   "permalink": "puoirx",
+   "url": "https://zuli.gumroad.com/l/puoirx",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 123102822
+   },
+   "pack": "mockups/zuli/mirror-mockups",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 123102822
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 123102822,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/4ad6739ce04f5d86375628486e06e9da",
+   "link_label": "mirror-mockups"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 200 Grainy Film Frames Textures Packs V.02",
+   "permalink": "pkhtak",
+   "url": "https://zuli.gumroad.com/l/pkhtak",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 242116198
+   },
+   "pack": "textures/zuli/grainy-film-frames",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 242116198
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 242116198,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/b742011080d82e04990ea4c57dcdfea2",
+   "link_label": "grainy-film-frames"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Halftone Textures Map Pack",
+   "permalink": "zyjcj",
+   "url": "https://zuli.gumroad.com/l/zyjcj",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 46976205
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 46976205
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 46976205,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/0348af8e42c5274e8e6a054dcbcd0ee5",
+   "link_label": "halftonemap"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free 750+ Color Gradients Pack",
+   "permalink": "oruaa",
+   "url": "https://zuli.gumroad.com/l/oruaa",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 8912896
+   },
+   "pack": "effects/zuli/750-color-gradients",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 8912896
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 8912896,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/510819445f16cf8607c680f5a00435b0",
+   "link_label": "750colorgradients"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Metal Scratches Brushes Pack",
+   "permalink": "cifpl",
+   "url": "https://zuli.gumroad.com/l/cifpl",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 582484
+   },
+   "pack": "effects/zuli/metal-scratches-brushes",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 582484
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 582484,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/bca0435c53878823ea34a78c15e5a115",
+   "link_label": "metalbrush"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Glitch Textures Map Pack",
+   "permalink": "uaenq",
+   "url": "https://zuli.gumroad.com/l/uaenq",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 9856614
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 9856614
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 9856614,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/47c3671ec117863e206e45d21d6b43be",
+   "link_label": "glitchtexmap"
+  },
+  {
+   "brand": "zuli",
+   "name": "FREE Heatmap Gradients PSD - Alexandre Lallemand",
+   "permalink": "PCewHJ",
+   "url": "https://zuli.gumroad.com/l/PCewHJ",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 1468
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 1468
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 1468,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/2d668d90d36148ee4f0623cf345cc5e7",
+   "link_label": "heatmaps-lallemand"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k CRT Textures Pack",
+   "permalink": "vjlfrb",
+   "url": "https://zuli.gumroad.com/l/vjlfrb",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 193776845
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 193776845
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 193776845,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/35cb59c985c2d885d3046b7a6c683581",
+   "link_label": "y2kcrt"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Pack Collection",
+   "permalink": "ywwpo",
+   "url": "https://zuli.gumroad.com/l/ywwpo",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 202060595
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 202060595
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 202060595,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/7e74947ca7db80686963eeb38404d29c",
+   "link_label": "y2kpack"
+  },
+  {
+   "brand": "zuli",
+   "name": "Free Y2k Textures Collection Pack",
+   "permalink": "rxegi",
+   "url": "https://zuli.gumroad.com/l/rxegi",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 251658240
+   },
+   "pack": null,
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 251658240
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 251658240,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/6768662615d1d283b696a1c0832a465d",
+   "link_label": "y2ktexturespack"
+  }
+ ],
+ "design-syndrome": [
+  {
+   "brand": "design-syndrome",
+   "name": "Assembly Graphics Pack",
+   "permalink": "cwdil",
+   "url": "https://designsyndrome.gumroad.com/l/cwdil",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Version ",
+     "price_delta": 17.0,
+     "desc": "+240 Graphics AI/ SVG/ PNG. / Vectorized master sheet for easy access / Exported PNG in black or white options",
+     "archives": 1,
+     "bytes": 66999860,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Version",
+     "price_delta": 0.0,
+     "desc": "+30 Graphics AI/ SVG/ PNG / Vectorized master sheet for easy access / Exported PNG in black or white options",
+     "archives": 1,
+     "bytes": 8253362,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Version",
+    "price_delta": 0.0,
+    "desc": "+30 Graphics AI/ SVG/ PNG / Vectorized master sheet for easy access / Exported PNG in black or white options",
+    "archives": 1,
+    "bytes": 8253362,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "elements/design-syndrome/assembly",
+   "free_options": [
+    {
+     "name": "Sample Version",
+     "price_delta": 0.0,
+     "desc": "+30 Graphics AI/ SVG/ PNG / Vectorized master sheet for easy access / Exported PNG in black or white options",
+     "archives": 1,
+     "bytes": 8253362,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 8253362
+  },
+  {
+   "brand": "design-syndrome",
+   "name": "Doodles Elements Pack",
+   "permalink": "lsmsq",
+   "url": "https://designsyndrome.gumroad.com/l/lsmsq",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Pack",
+     "price_delta": 17.0,
+     "desc": "+310 BRUSHES (.abr file)\n+310 PNG. Elements (color black)\n2 Textures",
+     "archives": 1,
+     "bytes": 626193690,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample ",
+     "price_delta": 0.0,
+     "desc": "+30 PNG. Elements and Brushes /  2 paper textures",
+     "archives": 1,
+     "bytes": 116226144,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample ",
+    "price_delta": 0.0,
+    "desc": "+30 PNG. Elements and Brushes /  2 paper textures",
+    "archives": 1,
+    "bytes": 116226144,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "elements/design-syndrome/doodles",
+   "free_options": [
+    {
+     "name": "Sample ",
+     "price_delta": 0.0,
+     "desc": "+30 PNG. Elements and Brushes /  2 paper textures",
+     "archives": 1,
+     "bytes": 116226144,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 116226144
+  },
+  {
+   "brand": "design-syndrome",
+   "name": "Hard-Press Realistic Emboss Effect Suite.",
+   "permalink": "dmnrog",
+   "url": "https://designsyndrome.gumroad.com/l/dmnrog",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Suite",
+     "price_delta": 20.0,
+     "desc": "Fully Editable PSD. file&nbsp;\n26 Emboss Styles\n6 Actions Suite\nHOW TO USE VIDEO",
+     "archives": 1,
+     "bytes": 443516935,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Lite Vesion",
+     "price_delta": 0.0,
+     "desc": "Fully Editable PSD. file \nHOW TO USE VIDEO",
+     "archives": 1,
+     "bytes": 276066679,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Lite Vesion",
+    "price_delta": 0.0,
+    "desc": "Fully Editable PSD. file \nHOW TO USE VIDEO",
+    "archives": 1,
+    "bytes": 276066679,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "effects/design-syndrome/hard-press",
+   "free_options": [
+    {
+     "name": "Lite Vesion",
+     "price_delta": 0.0,
+     "desc": "Fully Editable PSD. file \nHOW TO USE VIDEO",
+     "archives": 1,
+     "bytes": 276066679,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 276066679
+  },
+  {
+   "brand": "design-syndrome",
+   "name": "Necronomicon Graphics Pack",
+   "permalink": "jzofm",
+   "url": "https://designsyndrome.gumroad.com/l/jzofm",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Version",
+     "price_delta": 20.0,
+     "desc": "+300 Graphics PNG. format (vampires/ demons / witches / arcane symbols & more) / Photoshop action to change color easily / How to Use Video",
+     "archives": 1,
+     "bytes": 412539704,
+     "formats": [
+      "ZIP"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "+70 Graphics PNG. format / Photoshop action to change color easily",
+     "archives": 1,
+     "bytes": 162408048,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "+70 Graphics PNG. format / Photoshop action to change color easily",
+    "archives": 1,
+    "bytes": 162408048,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "elements/design-syndrome/necronomicon",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "+70 Graphics PNG. format / Photoshop action to change color easily",
+     "archives": 1,
+     "bytes": 162408048,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 162408048
+  },
+  {
+   "brand": "design-syndrome",
+   "name": "Papercut Texture Pack",
+   "permalink": "gqmtrk",
+   "url": "https://designsyndrome.gumroad.com/l/gqmtrk",
+   "price": 0.0,
+   "listed": true,
+   "options": [
+    {
+     "name": "Full Pack",
+     "price_delta": 20.0,
+     "desc": "100 HD Transparent Textures\n100 HD Colored textures.\n(200 Files total)",
+     "archives": 1,
+     "bytes": 8559747781,
+     "formats": [
+      "7Z"
+     ]
+    },
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "10 HD Textures (5 original / 5 transparent)",
+     "archives": 1,
+     "bytes": 163322881,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option": {
+    "name": "Sample Pack",
+    "price_delta": 0.0,
+    "desc": "10 HD Textures (5 original / 5 transparent)",
+    "archives": 1,
+    "bytes": 163322881,
+    "formats": [
+     "ZIP"
+    ]
+   },
+   "pack": "textures/design-syndrome/papercut",
+   "free_options": [
+    {
+     "name": "Sample Pack",
+     "price_delta": 0.0,
+     "desc": "10 HD Textures (5 original / 5 transparent)",
+     "archives": 1,
+     "bytes": 163322881,
+     "formats": [
+      "ZIP"
+     ]
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 163322881
+  },
+  {
+   "brand": "design-syndrome",
+   "name": "Street-smart Texture Pack",
+   "permalink": "ziBBm",
+   "url": "https://designsyndrome.gumroad.com/l/ziBBm",
+   "price": 0.0,
+   "listed": false,
+   "options": [],
+   "free_option": {
+    "name": "Claimed free download",
+    "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+    "archives": 1,
+    "bytes": 153406669
+   },
+   "pack": "textures/design-syndrome/street",
+   "free_options": [
+    {
+     "name": "Claimed free download",
+     "desc": "free tier claimed through the Fo-managed Gumroad account; option name not re-scraped",
+     "archives": 1,
+     "bytes": 153406669
+    }
+   ],
+   "free_option_count": 1,
+   "full_free_bytes": 153406669,
+   "source": "claim-link",
+   "obtainable": true,
+   "link": "https://gumroad.com/d/ddbe97c995ef12d4d6592eb4576229d0",
+   "link_label": "street-texture"
+  }
+ ],
+ "totals": {
+  "free_products": 82,
+  "zero_dollar_options": 89,
+  "bytes_if_every_claim_pulls_largest_free_option": 15280669529
+ },
+ "claim_rows": {
+  "added": "2026-12-04",
+  "count": 33,
+  "source": "Fo email, gumroad.com/d/<token> download pages (4 Dec 2026)",
+  "note": "listed=false because absent from the storefront crawl; option names not re-scraped; bytes = the archive size shown on the download page, rounded to MiB"
+ }
+}

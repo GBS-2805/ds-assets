@@ -9,7 +9,7 @@ Index every file: [`manifest.json`](manifest.json) — 797 entries, generated fr
 - `files` — the same paths as a flat array, for `base + path` use.
 - `totals`, `types`, `brands` — file/byte totals and per-type, per-brand counts, so the app does not have to walk the list. Any file's `type`, `brand` and `pack` are its first three path segments.
 
-`manifest.json` does not index itself, and the non-asset directories are deliberately left out: `_pull-gallery/` (candidate cover thumbs), `draft/`, `assets/` and `node_modules/`.
+`manifest.json` does not index itself, and the non-asset directories are deliberately left out: `_pull-gallery/` (candidate cover thumbs), `draft/`, `assets/`, `node_modules/` and `hub-tools/`.
 
 Brands: `design-syndrome` (320 files), `zuli` (347), `pixelbuddha` (115), `lallemand` (9).
 

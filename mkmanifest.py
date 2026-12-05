@@ -14,7 +14,7 @@ BASE   = 'https://raw.githubusercontent.com/GBS-2805/ds-assets/main'
 REPO   = 'https://github.com/GBS-2805/ds-assets'
 LAYOUT = 'type-first: <type>/<brand>/<pack>/<file>'
 
-SKIP_DIRS  = {'.git', '_pull-gallery', 'draft', 'node_modules', 'assets'}
+SKIP_DIRS  = {'.git', '_pull-gallery', 'draft', 'node_modules', 'assets', 'hub-tools'}
 SKIP_FILES = {'manifest.json'}
 RASTER     = {'.png', '.jpg', '.jpeg', '.webp', '.gif', '.bmp', '.tif', '.tiff'}
 

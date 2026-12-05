@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Publish the hub to its gist, but only a checked, fresh build.
+
+  python3 publish.py [--dry-run] [--allow-template-edits] [hub.html]
+
+Gates before upload:
+  1. check_copies.py - both data copies match ds-assets, and the manifest
+     matches the ds-assets file tree;
+  2. regen3.py run on hub.html reproduces it byte for byte, so the hub is
+     current with the data and code in front of us and is a fixed point
+     (a second pass cannot change it);
+  3. the template - the page head and any markup outside the sections, style
+     and script array that regen rewrites - must match the revision already on
+     the gist. A difference there is a hand edit regen copies through, so
+     publishing is refused unless --allow-template-edits says it is intended.
+After uploading it fetches the raw file back by revision and fails unless those
+bytes match. --dry-run stops after the gates.
+"""
+import glob, hashlib, os, re, shutil, subprocess, sys, tempfile, time, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+GIST = os.environ.get('HUB_GIST', '7380962a5eb22bdae8de73178a8ed6f7')
+FILE = os.environ.get('HUB_GIST_FILE', 'hub_full_publish.html')
+USER = os.environ.get('HUB_GIST_USER', 'GBS-2805')
+
+# everything regen writes; what remains is the template it copies through
+OWNED = re.compile(
+    r'<section class="view[^"]*" id="[^"]*">.*?</section>'
+    r'|<style>.*?</style>'
+    r'|var packs=.*?\];', re.S)
+
+
+def die(message):
+    sys.exit('refusing to publish: ' + message)
+
+
+def say(step, what):
+    print(f'{step} {what}', flush=True)
+
+
+def gh_bin():
+    found = shutil.which('gh') or next(
+        (p for p in sorted(glob.glob('/tmp/gh_*/bin/gh'), reverse=True) if os.access(p, os.X_OK)),
+        None)
+    return found or die('no gh client found (put gh on PATH)')
+
+
+def raw_url(rev):
+    return f'https://gist.githubusercontent.com/{USER}/{GIST}/raw/{rev}/{FILE}'
+
+
+def fetch(url):
+    try:
+        return urllib.request.urlopen(url, timeout=30).read()
+    except OSError:
+        return b''
+
+
+def gist_revision(gh):
+    return subprocess.check_output(
+        [gh, 'api', f'gists/{GIST}', '--jq', '.history[0].version'],
+        cwd=HERE, text=True).strip()
+
+
+def check_data():
+    say('1/4', 'data drift check')
+    if subprocess.run([sys.executable, 'check_copies.py'], cwd=HERE).returncode:
+        die('check_copies.py failed - the hub data is out of date')
+
+
+def fresh_regen(hub):
+    say('2/4', 'fresh, idempotent regen')
+    with tempfile.TemporaryDirectory() as td:
+        out = os.path.join(td, 'hub_regen.html')
+        run = subprocess.run([sys.executable, 'regen3.py', hub, out], cwd=HERE,
+                             capture_output=True, text=True)
+        if run.returncode:
+            die('regen3.py failed:\n' + (run.stdout + run.stderr).strip())
+        fresh = open(out, 'rb').read()
+    current = open(hub, 'rb').read()
+    if fresh != current:
+        die(f'{os.path.basename(hub)} is stale: regen3.py produces different bytes\n'
+            f'  regen {hashlib.sha256(fresh).hexdigest()[:12]} ({len(fresh)} B)\n'
+            f'  file  {hashlib.sha256(current).hexdigest()[:12]} ({len(current)} B)\n'
+            '  fix: python3 regen3.py hub.html hub_new.html, review it, '
+            'cp hub_new.html hub.html')
+    return current
+
+
+def template_bytes(data):
+    return OWNED.sub('', data.decode('utf-8')).encode()
+
+
+def check_template(current, gh, allow):
+    """Refuse a hub whose template bytes differ from the published revision."""
+    say('3/4', 'template check')
+    try:
+        rev = gist_revision(gh)
+    except subprocess.CalledProcessError as e:
+        print(f'note: cannot read the published revision ({e}); skipping the template check')
+        return
+    published = fetch(raw_url(rev))
+    if not published:
+        print('note: published revision unreachable; skipping the template check')
+        return
+    before, after = template_bytes(published), template_bytes(current)
+    if before == after:
+        print(f'template matches published revision {rev}', flush=True)
+        return
+    offset = next((i for i, (x, y) in enumerate(zip(before, after)) if x != y),
+                  min(len(before), len(after)))
+    message = (f'hand edit outside the sections regen owns\n'
+               f'  published {rev}: template {len(before)} B, local: {len(after)} B, '
+               f'first difference at byte {offset}\n'
+               '  regen copies the page head, title and markup between sections through, '
+               'so this edit would ship unchecked;\n'
+               '  if it is intended, rerun with --allow-template-edits')
+    if allow:
+        print('warning: ' + message, flush=True)
+    else:
+        die(message)
+
+
+def upload(hub, current, gh):
+    say('4/4', 'upload and read-back')
+    try:
+        subprocess.run([gh, 'gist', 'edit', GIST, '-f', FILE, hub], cwd=HERE, check=True)
+        rev = gist_revision(gh)
+    except subprocess.CalledProcessError as e:
+        die('gist upload failed: ' + str(e))
+
+    url = raw_url(rev)
+    got = b''
+    for attempt in range(3):
+        got = fetch(url)
+        if got == current:
+            break
+        if attempt < 2:
+            time.sleep(2)
+    if got != current:
+        die(f'published bytes do not match {os.path.basename(hub)} '
+            f'({len(got)} vs {len(current)} B): {url}')
+
+    print(f'published revision {rev}')
+    print(f'https://gist.githack.com/{USER}/{GIST}/raw/{rev}/{FILE}#p0')
+    print(f'verified read-back  sha256 {hashlib.sha256(current).hexdigest()}  {len(current)} B')
+
+
+def main():
+    flags = {'--dry-run', '--allow-template-edits'}
+    dry = '--dry-run' in sys.argv
+    allow = '--allow-template-edits' in sys.argv
+    args = [a for a in sys.argv[1:] if a not in flags]
+    if len(args) > 1:
+        sys.exit('usage: publish.py [--dry-run] [--allow-template-edits] [hub.html]')
+    hub = os.path.abspath(args[0] if args else os.path.join(HERE, 'hub.html'))
+    if not os.path.exists(hub):
+        sys.exit('no such file: ' + hub)
+    check_data()
+    current = fresh_regen(hub)
+    gh = gh_bin()
+    check_template(current, gh, allow)
+    if dry:
+        print('dry run: gates passed, not uploading')
+        return
+    upload(hub, current, gh)
+
+
+if __name__ == '__main__':
+    main()
