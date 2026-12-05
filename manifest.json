@@ -2,9 +2,9 @@
  "base": "https://raw.githubusercontent.com/GBS-2805/ds-assets/main",
  "brands": {
   "design-syndrome": 318,
-  "lallemand": 8,
+  "lallemand": 9,
   "pixelbuddha": 115,
-  "zuli": 336
+  "zuli": 344
  },
  "entries": [
   {
@@ -84,6 +84,12 @@
    "bytes": 13809,
    "width": null,
    "height": null
+  },
+  {
+   "path": "effects/lallemand/acid-design-gradients/cover.webp",
+   "bytes": 28102,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "effects/zuli/750-color-gradients/Heatmap Color Gradients/1.webp",
@@ -188,6 +194,12 @@
    "height": null
   },
   {
+   "path": "effects/zuli/crtpixel-lite-plugin/cover.webp",
+   "bytes": 40714,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "effects/zuli/futuristic-grunge-text-effect/01.webp",
    "bytes": 3771002,
    "width": 4000,
@@ -248,6 +260,12 @@
    "height": null
   },
   {
+   "path": "effects/zuli/gradient-map-500/cover.webp",
+   "bytes": 24762,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "effects/zuli/heatmap-color-gradients/1F.grd",
    "bytes": 4890,
    "width": null,
@@ -296,10 +314,22 @@
    "height": null
   },
   {
+   "path": "effects/zuli/plastisol-effects/cover.webp",
+   "bytes": 30274,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "effects/zuli/y2k-color-gradients/20 Y2k Color Gradients.grd",
    "bytes": 24250,
    "width": null,
    "height": null
+  },
+  {
+   "path": "effects/zuli/y2k-color-gradients/cover.webp",
+   "bytes": 21824,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "effects/zuli/y2k-image-effects/README.md",
@@ -4586,6 +4616,12 @@
    "height": null
   },
   {
+   "path": "type/zuli/luter/cover.webp",
+   "bytes": 38124,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "type/zuli/tunr/TUN┬«-Bold.otf",
    "bytes": 144760,
    "width": null,
@@ -4634,6 +4670,12 @@
    "height": null
   },
   {
+   "path": "type/zuli/tunr/cover.webp",
+   "bytes": 46918,
+   "width": 1600,
+   "height": 1200
+  },
+  {
    "path": "type/zuli/wixu/Wixu.otf",
    "bytes": 13604,
    "width": null,
@@ -4656,6 +4698,12 @@
    "bytes": 7140,
    "width": null,
    "height": null
+  },
+  {
+   "path": "type/zuli/wixu/cover.webp",
+   "bytes": 28082,
+   "width": 1600,
+   "height": 1200
   },
   {
    "path": "type/zuli/y2k-typeface/Y2K Typeface/Kilo/Kilo.otf",
@@ -4698,6 +4746,12 @@
    "bytes": 84300,
    "width": null,
    "height": null
+  },
+  {
+   "path": "type/zuli/y2k-typeface/cover.webp",
+   "bytes": 37684,
+   "width": 1600,
+   "height": 1200
   }
  ],
  "files": [
@@ -4714,6 +4768,7 @@
   "effects/lallemand/acid-design-gradients/How to install.txt",
   "effects/lallemand/acid-design-gradients/README.md",
   "effects/lallemand/acid-design-gradients/acid-design-gradients.grd",
+  "effects/lallemand/acid-design-gradients/cover.webp",
   "effects/zuli/750-color-gradients/Heatmap Color Gradients/1.webp",
   "effects/zuli/750-color-gradients/Heatmap Color Gradients/HeatMap Color Gradients.grd",
   "effects/zuli/750-color-gradients/Holographic Color Gradients/1.webp",
@@ -4731,6 +4786,7 @@
   "effects/zuli/crtpixel-lite-plugin/CRTPixel Lite Plugin.ccx",
   "effects/zuli/crtpixel-lite-plugin/Guidelines.pdf",
   "effects/zuli/crtpixel-lite-plugin/License Agreement.pdf",
+  "effects/zuli/crtpixel-lite-plugin/cover.webp",
   "effects/zuli/futuristic-grunge-text-effect/01.webp",
   "effects/zuli/futuristic-grunge-text-effect/Font/Enfonix-DEMO.otf",
   "effects/zuli/futuristic-grunge-text-effect/README.md",
@@ -4741,6 +4797,7 @@
   "effects/zuli/futuristic-grunge-text-effect/Textures/5.webp",
   "effects/zuli/futuristic-grunge-text-effect/cover.webp",
   "effects/zuli/gradient-map-500/1.grd",
+  "effects/zuli/gradient-map-500/cover.webp",
   "effects/zuli/heatmap-color-gradients/1F.grd",
   "effects/zuli/heatmap-color-gradients/SAMPLES.webp",
   "effects/zuli/metal-scratches-brushes/FRee Pack.abr",
@@ -4749,7 +4806,9 @@
   "effects/zuli/plastisol-effects/Patterns Textures.pat",
   "effects/zuli/plastisol-effects/Plastisol Color Gradients.grd",
   "effects/zuli/plastisol-effects/Plastisol Effects Pack [FREE].atn",
+  "effects/zuli/plastisol-effects/cover.webp",
   "effects/zuli/y2k-color-gradients/20 Y2k Color Gradients.grd",
+  "effects/zuli/y2k-color-gradients/cover.webp",
   "effects/zuli/y2k-image-effects/README.md",
   "effects/zuli/y2k-image-effects/cover.webp",
   "elements/design-syndrome/assembly/DESIGN-SYNDROME..jpg",
@@ -5464,6 +5523,7 @@
   "type/zuli/luter/Luter.otf",
   "type/zuli/luter/Luter.ttf",
   "type/zuli/luter/READ.txt",
+  "type/zuli/luter/cover.webp",
   "type/zuli/tunr/TUN┬«-Bold.otf",
   "type/zuli/tunr/TUN┬«-Bold.ttf",
   "type/zuli/tunr/TUN┬«-Light.otf",
@@ -5472,31 +5532,34 @@
   "type/zuli/tunr/TUN┬«-Outline.ttf",
   "type/zuli/tunr/TUN┬«-Regular.otf",
   "type/zuli/tunr/TUN┬«-Regular.ttf",
+  "type/zuli/tunr/cover.webp",
   "type/zuli/wixu/Wixu.otf",
   "type/zuli/wixu/Wixu.ttf",
   "type/zuli/wixu/WixuDefault.otf",
   "type/zuli/wixu/WixuDefault.ttf",
+  "type/zuli/wixu/cover.webp",
   "type/zuli/y2k-typeface/Y2K Typeface/Kilo/Kilo.otf",
   "type/zuli/y2k-typeface/Y2K Typeface/Kilo/LICENSE.txt",
   "type/zuli/y2k-typeface/Y2K Typeface/READ ME.txt",
   "type/zuli/y2k-typeface/Y2K Typeface/Roadam/LICENSE.txt",
   "type/zuli/y2k-typeface/Y2K Typeface/Roadam/Roadam.otf",
   "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/LICENSE.txt",
-  "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf"
+  "type/zuli/y2k-typeface/Y2K Typeface/Vanosky/Vanosky.otf",
+  "type/zuli/y2k-typeface/cover.webp"
  ],
  "generated_from_commit": "68745aa42fed954fde18cc51db42b94641d4e5c8",
  "layout": "type-first: <type>/<brand>/<pack>/<file>",
  "repo": "https://github.com/GBS-2805/ds-assets",
  "totals": {
-  "bytes": 1725023906,
-  "files": 782
+  "bytes": 1725320390,
+  "files": 791
  },
  "types": {
-  "effects": 47,
+  "effects": 52,
   "elements": 440,
   "mockups": 21,
   "overlays": 36,
   "textures": 211,
-  "type": 22
+  "type": 26
  }
 }
