@@ -213,3 +213,17 @@ Manifest 491 -> 574 files.
 - Manifest 816 -> 782 entries, 2,719,266,135 -> 1,725,021,299 bytes, zuli 371 -> 336, zero `.psd` rows, `generated_from_commit` = `a342952`. The hub followed: 411 of 782 rows, 0 `.psd` links, 5 "PSD masters (Release)" rows, gist revision `519dc716`.
 - STILL PINNED: GitHub keeps `refs/pull/1/head` (`68260da`) permanently, even after the branch is deleted, so the 15 blobs it carries - all 5 glass-displacement and all 10 plastic-textures-map PSDs, 424,813,119 B (~0.26 GiB) - stay reachable. That caps the saving near 0.35 GiB; expect GitHub's size to settle around 1.7 GB, not the 1.4 the shallow-clone rehearsal projected. The API read 2,628,677 KB right after the push, before its own GC ran.
 - Only route to the rest: rebuild the repository from a bare clone of the rewritten history - new repo, same name, no pull-request refs - which costs PR #1's record and a re-upload of the release.
+
+## Running claim total (all brands) - Dec 9, 2026
+
+Total items claimed under the Wajo alias email: 142.
+
+Source of record: asset_db.html in Drive (file 19d6zYBMpXjCRP8fmCfmGJYdTIGVN0iGX, synced Dec 8 5:45 PM EST), PACKS array, 262 rows across 9 brands. Row states (the db's own legend): 0 = to claim (120), 1 = claimed (85), 2 = pulled (57). Claimed + pulled = 142; pulled implies claimed and pulled into the store at some point (some pulled packs later left store-index in the PSD-masters rewrite).
+
+By brand: zuli 83, Design Syndrome 25, lallemand 13, ILLKARAH 7, artmoreink 7, sick again 3, jammed 2, GIO 1, grapxly 1.
+
+Caveats: (1) the Wixu row (eybzhp) sits at "pulled" but the Dec 3 sweep log recorded Wixu sold out with no claim; if that row is a bookkeeping slip the true count is 141. (2) Pixelbuddha's Y2K Icons Collection was claimed through the Pixelbuddha account, not Gumroad, and has no db row (+1). The two roughly cancel; 142 is the working total.
+
+Recount recipe: load asset_db.html, parse the PACKS JSON array, count rows with st in (1,2).
+
+Keep this current: whenever the claim sweep or the mail watcher claims a pack (db row st flips 0 to 1 or 2), bump the total and date lines above.
