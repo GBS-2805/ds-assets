@@ -1,7 +1,5 @@
 {
- "pending": {
-  "750colorgradients": 1796866938
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -21,6 +19,7 @@
  },
  "done": {
   "logoelementsv3": 1796866909,
-  "socialmediatemplatsv2": 1796866936
+  "socialmediatemplatsv2": 1796866936,
+  "750colorgradients": 1796866949
  }
 }
