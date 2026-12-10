@@ -1,7 +1,5 @@
 {
- "pending": {
-  "scannedprintereffects": 1796867089
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -24,6 +22,7 @@
   "socialmediatemplatsv2": 1796866936,
   "750colorgradients": 1796866949,
   "y2kchrome": 1796866985,
-  "pscdmockup": 1796867068
+  "pscdmockup": 1796867068,
+  "scannedprintereffects": 1796867121
  }
 }
