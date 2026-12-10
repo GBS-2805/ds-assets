@@ -1,7 +1,5 @@
 {
- "pending": {
-  "grungetexteffect": 1796866652
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -13,7 +11,8 @@
   "polomockup": "no download link",
   "pscdmockup": "no download link",
   "designeffectstoolkit": "no download link",
-  "scannedprintereffects": "no download link"
+  "scannedprintereffects": "no download link",
+  "grungetexteffect": "no download link"
  },
  "done": {}
 }
