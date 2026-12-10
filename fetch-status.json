@@ -1,12 +1,11 @@
 {
- "pending": {
-  "y2kchrome": 1796866588
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
   "750colorgradients": "no download link",
-  "halftoneeffect": "no download link"
+  "halftoneeffect": "no download link",
+  "y2kchrome": "no download link"
  },
  "done": {}
 }
