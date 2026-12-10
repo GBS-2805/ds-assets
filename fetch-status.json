@@ -1,7 +1,5 @@
 {
- "pending": {
-  "cgcoz": 1796868553
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -55,6 +53,7 @@
   "qvdzed": 1796868456,
   "kcdqr": 1796868470,
   "ufylxv": 1796868509,
-  "uaidq": 1796868551
+  "uaidq": 1796868551,
+  "cgcoz": 1796868566
  }
 }
