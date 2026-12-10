@@ -1,7 +1,5 @@
 {
- "pending": {
-  "zkdxp": 1796868568
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -56,6 +54,7 @@
   "kcdqr": 1796868470,
   "ufylxv": 1796868509,
   "uaidq": 1796868551,
-  "cgcoz": 1796868566
+  "cgcoz": 1796868566,
+  "zkdxp": 1796868581
  }
 }
