@@ -1,7 +1,5 @@
 {
- "pending": {
-  "jgofd": 1796870312
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -77,6 +75,7 @@
   "wtlzo": 1796870254,
   "mqkpf": 1796870269,
   "uosfn": 1796870283,
-  "bfoel": 1796870310
+  "bfoel": 1796870310,
+  "jgofd": 1796870325
  }
 }
