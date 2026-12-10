@@ -1,7 +1,5 @@
 {
- "pending": {
-  "grungetexteffect": 1796867123
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -14,7 +12,7 @@
   "pscdmockup": "no download link",
   "designeffectstoolkit": "oversize (111 MB)",
   "scannedprintereffects": "no download link",
-  "grungetexteffect": "no download link",
+  "grungetexteffect": "oversize (195 MB)",
   "metalbrush": "no download link",
   "vhs": "no download link",
   "y2keffect": "no download link"
