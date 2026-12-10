@@ -1,7 +1,5 @@
 {
- "pending": {
-  "htjtg": 1796867187
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -26,6 +24,7 @@
   "y2kchrome": 1796866985,
   "pscdmockup": 1796867068,
   "scannedprintereffects": 1796867121,
-  "metalbrush": 1796867150
+  "metalbrush": 1796867150,
+  "htjtg": 1796867206
  }
 }
