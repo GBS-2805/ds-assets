@@ -1,7 +1,5 @@
 {
- "pending": {
-  "duyfq": 1796867663
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -19,7 +17,8 @@
   "vhs": "oversize (268 MB)",
   "y2keffect": "oversize (233 MB)",
   "inuri": "oversize (172 MB)",
-  "msjaf": "no download link"
+  "msjaf": "no download link",
+  "duyfq": "oversize (108 MB)"
  },
  "done": {
   "logoelementsv3": 1796866909,
