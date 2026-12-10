@@ -1,7 +1,5 @@
 {
- "pending": {
-  "qnlbf": 1796870327
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -28,7 +26,8 @@
   "hcldl": "oversize (165 MB)",
   "xlfve": "oversize (137 MB)",
   "nycykk": "oversize (132 MB)",
-  "pzksw": "oversize (196 MB)"
+  "pzksw": "oversize (196 MB)",
+  "qnlbf": "oversize (100 MB)"
  },
  "done": {
   "logoelementsv3": 1796866909,
