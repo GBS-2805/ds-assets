@@ -1,7 +1,5 @@
 {
- "pending": {
-  "gdyuz": 1796867720
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -23,7 +21,8 @@
   "duyfq": "oversize (108 MB)",
   "gpqhg": "oversize (140 MB)",
   "cweub": "oversize (247 MB)",
-  "szqgud": "oversize (263 MB)"
+  "szqgud": "oversize (263 MB)",
+  "gdyuz": "drive-hosted: https://drive.google.com/drive/folders/1WvQdBJ08ocoQ2b3f-K9mXY-_jVVAhPtL"
  },
  "done": {
   "logoelementsv3": 1796866909,
