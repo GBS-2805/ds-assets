@@ -1,14 +1,13 @@
 {
- "pending": {
-  "shortsmockup": 1796866606
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
   "750colorgradients": "no download link",
   "halftoneeffect": "no download link",
   "y2kchrome": "no download link",
-  "nokiacrt": "no download link"
+  "nokiacrt": "no download link",
+  "shortsmockup": "no download link"
  },
  "done": {}
 }
