@@ -1,7 +1,5 @@
 {
- "pending": {
-  "mjtlb": 1796868693
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -58,6 +56,7 @@
   "uaidq": 1796868551,
   "cgcoz": 1796868566,
   "zkdxp": 1796868581,
-  "pjuqj": 1796868616
+  "pjuqj": 1796868616,
+  "mjtlb": 1796868709
  }
 }
