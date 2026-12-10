@@ -1,7 +1,5 @@
 {
- "pending": {
-  "shortsmockup": 1796867004
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -9,7 +7,7 @@
   "halftoneeffect": "oversize (139 MB)",
   "y2kchrome": "no download link",
   "nokiacrt": "oversize (184 MB)",
-  "shortsmockup": "no download link",
+  "shortsmockup": "oversize (197 MB)",
   "polomockup": "no download link",
   "pscdmockup": "no download link",
   "designeffectstoolkit": "no download link",
