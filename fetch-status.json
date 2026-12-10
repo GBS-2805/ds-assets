@@ -1,14 +1,12 @@
 {
- "pending": {
-  "nokiacrt": 1796866987
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
   "750colorgradients": "no download link",
   "halftoneeffect": "oversize (139 MB)",
   "y2kchrome": "no download link",
-  "nokiacrt": "no download link",
+  "nokiacrt": "oversize (184 MB)",
   "shortsmockup": "no download link",
   "polomockup": "no download link",
   "pscdmockup": "no download link",
