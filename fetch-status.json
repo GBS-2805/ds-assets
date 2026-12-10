@@ -1,7 +1,5 @@
 {
- "pending": {
-  "pscdmockup": 1796867043
- },
+ "pending": {},
  "fail": {
   "logoelementsv3": "no download link",
   "socialmediatemplatsv2": "no download link",
@@ -23,6 +21,7 @@
   "logoelementsv3": 1796866909,
   "socialmediatemplatsv2": 1796866936,
   "750colorgradients": 1796866949,
-  "y2kchrome": 1796866985
+  "y2kchrome": 1796866985,
+  "pscdmockup": 1796867068
  }
 }
